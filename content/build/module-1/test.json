@@ -1,0 +1,147 @@
+{
+  "id": "m1-test",
+  "title": "Module 1 test",
+  "pass_mark": 0.8,
+  "instructions": "Accents required. Use the keyboard or the Beta-Code shortcuts.",
+  "items": [
+    {
+      "type": "mcq",
+      "q": "ὁ Κύκλωψ τὸν λίθον φέρει. Which word is the subject?",
+      "options": [
+        "ὁ Κύκλωψ",
+        "τὸν λίθον",
+        "φέρει"
+      ],
+      "a": 0
+    },
+    {
+      "type": "parse",
+      "gr": "τοῖς ἑταίροις",
+      "answer": {
+        "case": "dat",
+        "number": "pl",
+        "gender": "m"
+      }
+    },
+    {
+      "type": "parse",
+      "gr": "τῶν ναυτῶν",
+      "answer": {
+        "case": "gen",
+        "number": "pl",
+        "gender": "m"
+      }
+    },
+    {
+      "type": "parse",
+      "gr": "ἐστέ",
+      "answer": {
+        "person": 2,
+        "number": "pl",
+        "lemma": "εἰμί"
+      }
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "ὁ Κύκλωψ οὐ φιλεῖ τοὺς ξένους.",
+      "model": "The Cyclops does not like the strangers."
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "οἱ ἑταῖροι ἐν τῷ ἄντρῳ μένουσιν.",
+      "model": "The companions stay in the cave."
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "ἐγὼ τὸν οἶνον φέρω, σὺ δὲ τὸν μοχλὸν παρασκευάζῃ.",
+      "model": "I bring the wine, but you prepare the stake (for yourself)."
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "τί βοᾷς, ὦ φίλε; οὐδείς σε βλάπτει.",
+      "model": "Why are you shouting, friend? No one is hurting you."
+    },
+    {
+      "type": "translate_en_gr",
+      "en": "The companions see the cave.",
+      "accepted": [
+        "οἱ ἑταῖροι τὸ ἄντρον ὁρῶσιν.",
+        "οἱ ἑταῖροι τὸ ἄντρον ὁρῶσι."
+      ],
+      "order": "free"
+    },
+    {
+      "type": "translate_en_gr",
+      "en": "The Cyclops comes into the cave.",
+      "accepted": [
+        "ὁ Κύκλωψ εἰς τὸ ἄντρον ἔρχεται."
+      ],
+      "order": "free"
+    },
+    {
+      "type": "translate_en_gr",
+      "en": "Odysseus himself hides himself.",
+      "accepted": [
+        "αὐτὸς ὁ Ὀδυσσεὺς ἑαυτὸν κρύπτει.",
+        "ὁ Ὀδυσσεὺς αὐτὸς ἑαυτὸν κρύπτει."
+      ],
+      "order": "free"
+    },
+    {
+      "type": "stem_id",
+      "form": "νυκτός",
+      "stem": "νυκτ-",
+      "ending": "-ος"
+    },
+    {
+      "type": "fill_blank",
+      "q": "ὁ ἑταῖρος βλέπει ___ θύραν.",
+      "options": [
+        "τὸν",
+        "τὴν",
+        "τό"
+      ],
+      "a": 1
+    },
+    {
+      "type": "mcq",
+      "q": "ἄνθρωπός τις: what does τις mean?",
+      "options": [
+        "who?",
+        "a certain / some"
+      ],
+      "a": 1
+    },
+    {
+      "type": "mcq",
+      "q": "ὁ καλὸς οἶνος means …",
+      "options": [
+        "the fine wine",
+        "the wine is fine"
+      ],
+      "a": 0
+    },
+    {
+      "type": "mcq",
+      "q": "μάχονται is …",
+      "options": [
+        "active",
+        "middle (deponent)"
+      ],
+      "a": 1
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "τρεῖς ἑταῖροι ὑπὸ τῷ κριῷ εἰσιν.",
+      "model": "Three companions are under the ram."
+    },
+    {
+      "type": "comprehension",
+      "q": "Why does the trick with the name 'Nobody' work?",
+      "a": "The other Cyclopes hear that 'no one' is hurting Polyphemus, so they do not help.",
+      "must_include": [
+        "no one"
+      ]
+    }
+  ]
+}

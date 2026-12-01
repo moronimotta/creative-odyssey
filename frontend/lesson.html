@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lesson — A Creative Odyssey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=GFS+Didot&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="voyage" data-auth="required">
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container banner-row">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><a href="module.html">Module 1 · The Cyclops</a><span>/</span><span data-crumb>Lesson</span>
+        </nav>
+        <h1 data-title>Loading lesson…</h1>
+        <p class="greek banner-greek" lang="grc" data-greek-title></p>
+        <p class="banner-meta" data-meta></p>
+      </div>
+      <div class="text-size" role="group" aria-label="Text size">
+        <button type="button" data-text-size="-1" aria-label="Smaller text">A−</button>
+        <button type="button" data-text-size="1" aria-label="Larger text">A+</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container course-layout">
+    <aside class="lesson-side">
+      <nav class="card lesson-nav" aria-label="Lessons in this module">
+        <h2>Module 1 lessons</h2>
+        <ol data-lesson-list></ol>
+      </nav>
+      <nav class="card lesson-nav toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol data-toc></ol>
+      </nav>
+    </aside>
+    <div class="lesson-main" data-lesson-main>
+      <p class="muted">Loading…</p>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/greek.js"></script>
+  <script src="assets/js/exercises.js"></script>
+  <script src="assets/js/lesson.js"></script>
+</body>
+</html>

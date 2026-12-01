@@ -1,0 +1,607 @@
+{
+  "id": "m1",
+  "title": "Module 1 — The Cyclops",
+  "subtitle": "Odyssey 9: Odysseus, the cave, the wine, and 'Nobody'",
+  "lessons": [
+    "m1-l0",
+    "m1-l1",
+    "m1-l2",
+    "m1-l3",
+    "m1-l4",
+    "m1-l5",
+    "m1-l6",
+    "m1-l7"
+  ],
+  "story_recap_en": "Odysseus is telling his own story to the king of the Phaeacians. After ten years of war at Troy, he and his men are trying to sail home to Ithaca. They have landed on a strange island where giant one-eyed shepherds, the Cyclopes, live. Odysseus and twelve companions walk into a cave full of cheese and sheep. The cave belongs to Polyphemus, a Cyclops who has no respect for guests or gods. (In the poem this story is told as a flashback in Books 9–12, after the events of Books 5–8.)\n",
+  "lesson_summaries": [
+    {
+      "id": "m1-l0",
+      "n": 0,
+      "title": "Letters and Sounds",
+      "greek_title": "Γράμματα",
+      "est_minutes": 60,
+      "odyssey_ref": "Names throughout the poem",
+      "story_context": "Before we meet Odysseus, we meet his name, and the names of the people and places in his story. You will learn to read and write them in Greek letters.\n"
+    },
+    {
+      "id": "m1-l1",
+      "n": 1,
+      "title": "Odysseus and the Cave",
+      "greek_title": "Ὁ Ὀδυσσεὺς καὶ τὸ ἄντρον",
+      "est_minutes": 75,
+      "odyssey_ref": "Od. 9.181–215 (approx.)",
+      "story_context": "Odysseus has landed on the island of the Cyclopes. He has chosen twelve men and a skin of strong wine and gone to look at a cave near the shore. The cave is full of cheese and sheep, but nobody is home.\n",
+      "grammar_focus": [
+        "present 3rd singular",
+        "nominative and accusative (2nd declension)",
+        "article ὁ τό",
+        "predicate adjective",
+        "negation"
+      ]
+    },
+    {
+      "id": "m1-l2",
+      "n": 2,
+      "title": "The Companions",
+      "greek_title": "Οἱ ἑταῖροι",
+      "est_minutes": 90,
+      "odyssey_ref": "Od. 9.216–232 (approx.)",
+      "story_context": "The empty cave is full of food. The men want to steal the cheeses and run for the ship. Odysseus refuses: he wants to meet the owner and, by the custom of hospitality, receive a gift. They go in and wait.\n",
+      "grammar_focus": [
+        "present 3rd plural",
+        "imperative and infinitive",
+        "2nd declension: all cases, singular and plural",
+        "genitive and dative",
+        "prepositions",
+        "neuter plural + singular verb"
+      ]
+    },
+    {
+      "id": "m1-l3",
+      "n": 3,
+      "title": "The Cyclops Returns",
+      "greek_title": "Ὁ Κύκλωψ",
+      "est_minutes": 90,
+      "odyssey_ref": "Od. 9.233–280 (approx.)",
+      "story_context": "Evening comes. The Cyclops drives his sheep into the cave and seals the door with a huge stone. He sees the strangers and asks who they are. Odysseus answers politely and offers wine. The Cyclops replies with a boast.\n",
+      "grammar_focus": [
+        "present: all persons",
+        "εἰμί",
+        "1st declension feminines and masculines",
+        "adjective agreement",
+        "irregular μέγας, πολύς",
+        "personal pronouns (nominative)"
+      ]
+    },
+    {
+      "id": "m1-l4",
+      "n": 4,
+      "title": "The Cyclops Eats",
+      "greek_title": "Ὁ Κύκλωψ ἐσθίει",
+      "est_minutes": 90,
+      "odyssey_ref": "Od. 9.287–316 (approx.)",
+      "story_context": "The Cyclops sees the strangers and, without a word, eats two of the companions. Odysseus is tempted to kill him in his sleep but realises the huge stone would trap them all in the cave. He needs a plan, and he has a skin of very strong wine.\n",
+      "grammar_focus": [
+        "contract verbs in -αω and -εω",
+        "αὐτός",
+        "oblique forms of ἐγώ, σύ, ἡμεῖς, ὑμεῖς",
+        "attributive and predicate position"
+      ]
+    },
+    {
+      "id": "m1-l5",
+      "n": 5,
+      "title": "The Wine",
+      "greek_title": "Ὁ οἶνος",
+      "est_minutes": 90,
+      "odyssey_ref": "Od. 9.318–359 (approx.)",
+      "story_context": "The next evening the Cyclops comes home again, and again he takes two men. This time Odysseus has a plan. He offers the Cyclops the strong wine. The giant drinks, enjoys it, drinks more, and falls asleep. The companions prepare a sharpened stake of olive wood.\n",
+      "grammar_focus": [
+        "middle voice",
+        "deponent verbs",
+        "elision",
+        "uses of the dative"
+      ]
+    },
+    {
+      "id": "m1-l6",
+      "n": 6,
+      "title": "Nobody",
+      "greek_title": "Οὖτις",
+      "est_minutes": 100,
+      "odyssey_ref": "Od. 9.360–414 (approx.)",
+      "story_context": "The Cyclops asks the name of the man who gave him such good wine. Odysseus answers \"Nobody.\" The giant promises Nobody a \"gift\": he will be eaten last. Then he sleeps, the stake is heated, and the men drive it into the Cyclops's one eye. When the other Cyclopes come to see what is wrong, the trick works perfectly.\n",
+      "grammar_focus": [
+        "3rd declension (consonant stems)",
+        "reflexive pronouns",
+        "τίς and τις",
+        "οὐδείς",
+        "substantive adjectives"
+      ]
+    },
+    {
+      "id": "m1-l7",
+      "n": 7,
+      "title": "Under the Sheep",
+      "greek_title": "Ὑπὸ τοῖς προβάτοις",
+      "est_minutes": 100,
+      "odyssey_ref": "Od. 9.425–542 (approx.)",
+      "story_context": "The blind Cyclops lets his sheep out in the morning, running his hands over their backs to be sure no man leaves with them. Odysseus ties his men under the rams and clings under the biggest ram himself. Once he is safe on the ship, he cannot resist shouting his real name. The Cyclops calls on his father Poseidon. This module ends there; the next begins with Poseidon's anger.\n",
+      "grammar_focus": [
+        "numbers 1–10",
+        "prepositions with ὑπό and ἐπί",
+        "Homeric Greek vs Attic"
+      ]
+    }
+  ],
+  "paradigms": {
+    "m1l1-verb-phero": {
+      "id": "m1l1-verb-phero",
+      "kind": "verb",
+      "lemma": "φέρω",
+      "stem": "φερ-",
+      "cells": {
+        "3sg": "φέρει"
+      },
+      "lesson": "m1-l1"
+    },
+    "m1l1-noun-anthropos": {
+      "id": "m1l1-noun-anthropos",
+      "kind": "noun",
+      "lemma": "ἄνθρωπος",
+      "gender": "m",
+      "stem": "ἀνθρωπ-",
+      "cells": {
+        "nom_sg": "ὁ ἄνθρωπος",
+        "acc_sg": "τὸν ἄνθρωπον"
+      },
+      "lesson": "m1-l1"
+    },
+    "m1l1-noun-doron": {
+      "id": "m1l1-noun-doron",
+      "kind": "noun",
+      "lemma": "δῶρον",
+      "gender": "n",
+      "stem": "δωρ-",
+      "cells": {
+        "nom_sg": "τὸ δῶρον",
+        "acc_sg": "τὸ δῶρον"
+      },
+      "lesson": "m1-l1"
+    },
+    "m1l2-verb-phero-imp": {
+      "id": "m1l2-verb-phero-imp",
+      "kind": "verb",
+      "lemma": "φέρω",
+      "stem": "φερ-",
+      "cells": {
+        "3sg": "φέρει",
+        "3pl": "φέρουσι(ν)",
+        "imp2sg": "φέρε",
+        "imp2pl": "φέρετε",
+        "inf": "φέρειν"
+      },
+      "lesson": "m1-l2"
+    },
+    "m1l2-noun-hetairos": {
+      "id": "m1l2-noun-hetairos",
+      "kind": "noun",
+      "lemma": "ἑταῖρος",
+      "gender": "m",
+      "stem": "ἑταιρ-",
+      "cells": {
+        "nom_sg": "ὁ ἑταῖρος",
+        "gen_sg": "τοῦ ἑταίρου",
+        "dat_sg": "τῷ ἑταίρῳ",
+        "acc_sg": "τὸν ἑταῖρον",
+        "voc_sg": "ἑταῖρε",
+        "nom_pl": "οἱ ἑταῖροι",
+        "gen_pl": "τῶν ἑταίρων",
+        "dat_pl": "τοῖς ἑταίροις",
+        "acc_pl": "τοὺς ἑταίρους",
+        "voc_pl": "ἑταῖροι"
+      },
+      "lesson": "m1-l2"
+    },
+    "m1l2-noun-probaton": {
+      "id": "m1l2-noun-probaton",
+      "kind": "noun",
+      "lemma": "πρόβατον",
+      "gender": "n",
+      "stem": "προβατ-",
+      "cells": {
+        "nom_sg": "τὸ πρόβατον",
+        "gen_sg": "τοῦ προβάτου",
+        "dat_sg": "τῷ προβάτῳ",
+        "acc_sg": "τὸ πρόβατον",
+        "nom_pl": "τὰ πρόβατα",
+        "gen_pl": "τῶν προβάτων",
+        "dat_pl": "τοῖς προβάτοις",
+        "acc_pl": "τὰ πρόβατα"
+      },
+      "lesson": "m1-l2"
+    },
+    "m1l3-verb-phero": {
+      "id": "m1l3-verb-phero",
+      "kind": "verb",
+      "lemma": "φέρω",
+      "stem": "φερ-",
+      "cells": {
+        "1sg": "φέρω",
+        "2sg": "φέρεις",
+        "3sg": "φέρει",
+        "1pl": "φέρομεν",
+        "2pl": "φέρετε",
+        "3pl": "φέρουσι(ν)"
+      },
+      "lesson": "m1-l3"
+    },
+    "m1l3-verb-eimi": {
+      "id": "m1l3-verb-eimi",
+      "kind": "verb",
+      "lemma": "εἰμί",
+      "stem": "",
+      "cells": {
+        "1sg": "εἰμί",
+        "2sg": "εἶ",
+        "3sg": "ἐστί(ν)",
+        "1pl": "ἐσμέν",
+        "2pl": "ἐστέ",
+        "3pl": "εἰσί(ν)"
+      },
+      "lesson": "m1-l3"
+    },
+    "m1l3-noun-hemera": {
+      "id": "m1l3-noun-hemera",
+      "kind": "noun",
+      "lemma": "ἡμέρα",
+      "gender": "f",
+      "stem": "ἡμερ-",
+      "cells": {
+        "nom_sg": "ἡ ἡμέρα",
+        "gen_sg": "τῆς ἡμέρας",
+        "dat_sg": "τῇ ἡμέρᾳ",
+        "acc_sg": "τὴν ἡμέραν",
+        "nom_pl": "αἱ ἡμέραι",
+        "gen_pl": "τῶν ἡμερῶν",
+        "dat_pl": "ταῖς ἡμέραις",
+        "acc_pl": "τὰς ἡμέρας"
+      },
+      "lesson": "m1-l3"
+    },
+    "m1l3-noun-phone": {
+      "id": "m1l3-noun-phone",
+      "kind": "noun",
+      "lemma": "φωνή",
+      "gender": "f",
+      "stem": "φων-",
+      "cells": {
+        "nom_sg": "ἡ φωνή",
+        "gen_sg": "τῆς φωνῆς",
+        "dat_sg": "τῇ φωνῇ",
+        "acc_sg": "τὴν φωνήν",
+        "nom_pl": "αἱ φωναί",
+        "gen_pl": "τῶν φωνῶν",
+        "dat_pl": "ταῖς φωναῖς",
+        "acc_pl": "τὰς φωνάς"
+      },
+      "lesson": "m1-l3"
+    },
+    "m1l3-noun-nautes": {
+      "id": "m1l3-noun-nautes",
+      "kind": "noun",
+      "lemma": "ναύτης",
+      "gender": "m",
+      "stem": "ναυτ-",
+      "cells": {
+        "nom_sg": "ὁ ναύτης",
+        "gen_sg": "τοῦ ναύτου",
+        "dat_sg": "τῷ ναύτῃ",
+        "acc_sg": "τὸν ναύτην",
+        "nom_pl": "οἱ ναῦται",
+        "gen_pl": "τῶν ναυτῶν",
+        "dat_pl": "τοῖς ναύταις",
+        "acc_pl": "τοὺς ναύτας"
+      },
+      "lesson": "m1-l3"
+    },
+    "m1l3-adj-kalos": {
+      "id": "m1l3-adj-kalos",
+      "kind": "adjective",
+      "lemma": "καλός",
+      "cells": {
+        "nom_sg_m": "καλός",
+        "nom_sg_f": "καλή",
+        "nom_sg_n": "καλόν",
+        "acc_sg_m": "καλόν",
+        "acc_sg_f": "καλήν",
+        "acc_sg_n": "καλόν",
+        "nom_pl_m": "καλοί",
+        "nom_pl_f": "καλαί",
+        "nom_pl_n": "καλά",
+        "acc_pl_m": "καλούς",
+        "acc_pl_f": "καλάς",
+        "acc_pl_n": "καλά"
+      },
+      "lesson": "m1-l3"
+    },
+    "m1l4-verb-poieo": {
+      "id": "m1l4-verb-poieo",
+      "kind": "verb",
+      "lemma": "ποιέω",
+      "stem": "ποιε-",
+      "cells": {
+        "1sg": "ποιῶ",
+        "2sg": "ποιεῖς",
+        "3sg": "ποιεῖ",
+        "1pl": "ποιοῦμεν",
+        "2pl": "ποιεῖτε",
+        "3pl": "ποιοῦσι(ν)",
+        "imp2sg": "ποίει",
+        "imp2pl": "ποιεῖτε",
+        "inf": "ποιεῖν"
+      },
+      "lesson": "m1-l4"
+    },
+    "m1l4-verb-horao": {
+      "id": "m1l4-verb-horao",
+      "kind": "verb",
+      "lemma": "ὁράω",
+      "stem": "ὁρα-",
+      "cells": {
+        "1sg": "ὁρῶ",
+        "2sg": "ὁρᾷς",
+        "3sg": "ὁρᾷ",
+        "1pl": "ὁρῶμεν",
+        "2pl": "ὁρᾶτε",
+        "3pl": "ὁρῶσι(ν)",
+        "imp2sg": "ὅρα",
+        "imp2pl": "ὁρᾶτε",
+        "inf": "ὁρᾶν"
+      },
+      "lesson": "m1-l4"
+    },
+    "m1l4-verb-phileo": {
+      "id": "m1l4-verb-phileo",
+      "kind": "verb",
+      "lemma": "φιλέω",
+      "stem": "φιλε-",
+      "cells": {
+        "1sg": "φιλῶ",
+        "2sg": "φιλεῖς",
+        "3sg": "φιλεῖ",
+        "1pl": "φιλοῦμεν",
+        "2pl": "φιλεῖτε",
+        "3pl": "φιλοῦσι(ν)",
+        "imp2sg": "φίλει",
+        "imp2pl": "φιλεῖτε",
+        "inf": "φιλεῖν"
+      },
+      "lesson": "m1-l4"
+    },
+    "m1l4-pron-autos": {
+      "id": "m1l4-pron-autos",
+      "kind": "pronoun",
+      "lemma": "αὐτός",
+      "cells": {
+        "nom_sg_m": "αὐτός",
+        "nom_sg_f": "αὐτή",
+        "nom_sg_n": "αὐτό",
+        "gen_sg_m": "αὐτοῦ",
+        "gen_sg_f": "αὐτῆς",
+        "gen_sg_n": "αὐτοῦ",
+        "dat_sg_m": "αὐτῷ",
+        "dat_sg_f": "αὐτῇ",
+        "dat_sg_n": "αὐτῷ",
+        "acc_sg_m": "αὐτόν",
+        "acc_sg_f": "αὐτήν",
+        "acc_sg_n": "αὐτό",
+        "nom_pl_m": "αὐτοί",
+        "nom_pl_f": "αὐταί",
+        "nom_pl_n": "αὐτά",
+        "gen_pl": "αὐτῶν",
+        "dat_pl_m": "αὐτοῖς",
+        "dat_pl_f": "αὐταῖς",
+        "dat_pl_n": "αὐτοῖς",
+        "acc_pl_m": "αὐτούς",
+        "acc_pl_f": "αὐτάς",
+        "acc_pl_n": "αὐτά"
+      },
+      "lesson": "m1-l4"
+    },
+    "m1l5-verb-erchomai": {
+      "id": "m1l5-verb-erchomai",
+      "kind": "verb",
+      "voice": "middle",
+      "lemma": "ἔρχομαι",
+      "stem": "ἐρχ-",
+      "cells": {
+        "1sg": "ἔρχομαι",
+        "2sg": "ἔρχῃ",
+        "3sg": "ἔρχεται",
+        "1pl": "ἐρχόμεθα",
+        "2pl": "ἔρχεσθε",
+        "3pl": "ἔρχονται",
+        "imp2sg": "ἔρχου",
+        "imp2pl": "ἔρχεσθε",
+        "inf": "ἔρχεσθαι"
+      },
+      "lesson": "m1-l5"
+    },
+    "m1l5-verb-paraskeuazomai": {
+      "id": "m1l5-verb-paraskeuazomai",
+      "kind": "verb",
+      "voice": "middle",
+      "lemma": "παρασκευάζομαι",
+      "stem": "παρασκευαζ-",
+      "cells": {
+        "1sg": "παρασκευάζομαι",
+        "2sg": "παρασκευάζῃ",
+        "3sg": "παρασκευάζεται",
+        "1pl": "παρασκευαζόμεθα",
+        "2pl": "παρασκευάζεσθε",
+        "3pl": "παρασκευάζονται",
+        "imp2sg": "παρασκευάζου",
+        "imp2pl": "παρασκευάζεσθε",
+        "inf": "παρασκευάζεσθαι"
+      },
+      "lesson": "m1-l5"
+    },
+    "m1l5-verb-phobeomai": {
+      "id": "m1l5-verb-phobeomai",
+      "kind": "verb",
+      "voice": "middle",
+      "lemma": "φοβέομαι",
+      "stem": "φοβε-",
+      "cells": {
+        "1sg": "φοβοῦμαι",
+        "2sg": "φοβεῖ",
+        "3sg": "φοβεῖται",
+        "1pl": "φοβούμεθα",
+        "2pl": "φοβεῖσθε",
+        "3pl": "φοβοῦνται",
+        "imp2sg": "φοβοῦ",
+        "imp2pl": "φοβεῖσθε",
+        "inf": "φοβεῖσθαι"
+      },
+      "lesson": "m1-l5"
+    },
+    "m1l6-noun-aner": {
+      "id": "m1l6-noun-aner",
+      "kind": "noun",
+      "lemma": "ἀνήρ",
+      "gender": "m",
+      "stem": "ἀνδρ-",
+      "cells": {
+        "nom_sg": "ὁ ἀνήρ",
+        "gen_sg": "τοῦ ἀνδρός",
+        "dat_sg": "τῷ ἀνδρί",
+        "acc_sg": "τὸν ἄνδρα",
+        "nom_pl": "οἱ ἄνδρες",
+        "gen_pl": "τῶν ἀνδρῶν",
+        "dat_pl": "τοῖς ἀνδράσι(ν)",
+        "acc_pl": "τοὺς ἄνδρας"
+      },
+      "lesson": "m1-l6"
+    },
+    "m1l6-noun-nyx": {
+      "id": "m1l6-noun-nyx",
+      "kind": "noun",
+      "lemma": "νύξ",
+      "gender": "f",
+      "stem": "νυκτ-",
+      "cells": {
+        "nom_sg": "ἡ νύξ",
+        "gen_sg": "τῆς νυκτός",
+        "dat_sg": "τῇ νυκτί",
+        "acc_sg": "τὴν νύκτα",
+        "nom_pl": "αἱ νύκτες",
+        "gen_pl": "τῶν νυκτῶν",
+        "dat_pl": "ταῖς νυξί(ν)",
+        "acc_pl": "τὰς νύκτας"
+      },
+      "lesson": "m1-l6"
+    },
+    "m1l6-noun-pais": {
+      "id": "m1l6-noun-pais",
+      "kind": "noun",
+      "lemma": "παῖς",
+      "gender": "m",
+      "stem": "παιδ-",
+      "cells": {
+        "nom_sg": "ὁ παῖς",
+        "gen_sg": "τοῦ παιδός",
+        "dat_sg": "τῷ παιδί",
+        "acc_sg": "τὸν παῖδα",
+        "nom_pl": "οἱ παῖδες",
+        "gen_pl": "τῶν παίδων",
+        "dat_pl": "τοῖς παισί(ν)",
+        "acc_pl": "τοὺς παῖδας"
+      },
+      "lesson": "m1-l6"
+    },
+    "m1l6-noun-kyklops": {
+      "id": "m1l6-noun-kyklops",
+      "kind": "noun",
+      "lemma": "Κύκλωψ",
+      "gender": "m",
+      "stem": "Κυκλωπ-",
+      "cells": {
+        "nom_sg": "ὁ Κύκλωψ",
+        "gen_sg": "τοῦ Κύκλωπος",
+        "dat_sg": "τῷ Κύκλωπι",
+        "acc_sg": "τὸν Κύκλωπα",
+        "nom_pl": "οἱ Κύκλωπες",
+        "gen_pl": "τῶν Κυκλώπων",
+        "dat_pl": "τοῖς Κύκλωψι(ν)",
+        "acc_pl": "τοὺς Κύκλωπας"
+      },
+      "lesson": "m1-l6"
+    },
+    "m1l6-noun-onoma": {
+      "id": "m1l6-noun-onoma",
+      "kind": "noun",
+      "lemma": "ὄνομα",
+      "gender": "n",
+      "stem": "ὀνοματ-",
+      "cells": {
+        "nom_sg": "τὸ ὄνομα",
+        "gen_sg": "τοῦ ὀνόματος",
+        "dat_sg": "τῷ ὀνόματι",
+        "acc_sg": "τὸ ὄνομα",
+        "nom_pl": "τὰ ὀνόματα",
+        "gen_pl": "τῶν ὀνομάτων",
+        "dat_pl": "τοῖς ὀνόμασι(ν)",
+        "acc_pl": "τὰ ὀνόματα"
+      },
+      "lesson": "m1-l6"
+    },
+    "m1l7-numbers": {
+      "id": "m1l7-numbers",
+      "kind": "list",
+      "items": [
+        [
+          "εἷς, μία, ἕν",
+          "1"
+        ],
+        [
+          "δύο",
+          "2"
+        ],
+        [
+          "τρεῖς, τρία",
+          "3"
+        ],
+        [
+          "τέτταρες, τέτταρα",
+          "4"
+        ],
+        [
+          "πέντε",
+          "5"
+        ],
+        [
+          "ἕξ",
+          "6"
+        ],
+        [
+          "ἑπτά",
+          "7"
+        ],
+        [
+          "ὀκτώ",
+          "8"
+        ],
+        [
+          "ἐννέα",
+          "9"
+        ],
+        [
+          "δέκα",
+          "10"
+        ]
+      ],
+      "lesson": "m1-l7"
+    }
+  }
+}

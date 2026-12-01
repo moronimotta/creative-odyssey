@@ -1,0 +1,644 @@
+{
+  "n": 2,
+  "heading": "The Companions (Οἱ ἑταῖροι)",
+  "vocab": [
+    {
+      "gr": "ἀκούει / ἀκούουσι(ν)",
+      "lemma": "ἀκούω",
+      "en": "hears, listens to",
+      "pos": "v",
+      "id": "m1-l2-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "λέγει / λέγουσι(ν)",
+      "lemma": "λέγω",
+      "en": "says, tells, speaks",
+      "pos": "v",
+      "id": "m1-l2-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "μένει / μένουσι(ν)",
+      "lemma": "μένω",
+      "en": "stays, waits, remains",
+      "pos": "v",
+      "id": "m1-l2-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "σπεύδει / σπεύδουσι(ν)",
+      "lemma": "σπεύδω",
+      "en": "hurries",
+      "pos": "v",
+      "id": "m1-l2-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κελεύει / κελεύουσι(ν)",
+      "lemma": "κελεύω",
+      "en": "orders (+ acc. + infinitive)",
+      "pos": "v",
+      "id": "m1-l2-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "εἰσβαίνει / εἰσβαίνουσι(ν)",
+      "lemma": "εἰσβαίνω",
+      "en": "goes in, enters",
+      "pos": "v",
+      "id": "m1-l2-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐκβαίνει / ἐκβαίνουσι(ν)",
+      "lemma": "ἐκβαίνω",
+      "en": "goes out",
+      "pos": "v",
+      "id": "m1-l2-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ θεός, -οῦ",
+      "en": "god",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l2-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ ξένος, -ου",
+      "en": "stranger, guest, host",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l2-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ φίλος, -ου",
+      "en": "friend",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l2-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ ἀγρός, -οῦ",
+      "en": "field, countryside",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l2-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ οἶκος, -ου",
+      "en": "house, home",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l2-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "εἰς + acc.",
+      "en": "into, to",
+      "pos": "prep",
+      "id": "m1-l2-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐκ, ἐξ + gen.",
+      "en": "out of, from",
+      "pos": "prep",
+      "note": "ἐξ before a vowel",
+      "id": "m1-l2-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐν + dat.",
+      "en": "in, on",
+      "pos": "prep",
+      "id": "m1-l2-v14",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πρός + acc.",
+      "en": "to, toward",
+      "pos": "prep",
+      "id": "m1-l2-v15",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἀπό + gen.",
+      "en": "from, away from",
+      "pos": "prep",
+      "id": "m1-l2-v16",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "σύν + dat.",
+      "en": "with, together with",
+      "pos": "prep",
+      "id": "m1-l2-v17",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐνθάδε",
+      "en": "here, to this place",
+      "pos": "adv",
+      "id": "m1-l2-v18",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐκεῖ",
+      "en": "there",
+      "pos": "adv",
+      "id": "m1-l2-v19",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἔνδον",
+      "en": "inside, within",
+      "pos": "adv",
+      "id": "m1-l2-v20",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἔξω (+ gen.)",
+      "en": "outside, out of",
+      "pos": "adv",
+      "id": "m1-l2-v21",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὦ",
+      "en": "O (used before a name or title when addressing someone)",
+      "pos": "part",
+      "id": "m1-l2-v22",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "μή",
+      "en": "not (with an imperative: 'don't …')",
+      "pos": "adv",
+      "id": "m1-l2-v23",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ἐν τῷ ἄντρῳ",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ὁ Ὀδυσσεὺς καὶ οἱ ἑταῖροι εἰς τὸ ἄντρον εἰσβαίνουσιν.",
+        "en": "Odysseus and the companions go into the cave."
+      },
+      {
+        "n": 2,
+        "gr": "ἐν τῷ ἄντρῳ τοὺς τυροὺς καὶ τὰ πρόβατα εὑρίσκουσιν.",
+        "en": "In the cave they find the cheeses and the sheep."
+      },
+      {
+        "n": 3,
+        "gr": "οἱ ἑταῖροι λέγουσιν· «σπεῦδε, ὦ Ὀδυσσεῦ· φέρε τοὺς τυροὺς εἰς τὸ πλοῖον.»",
+        "en": "The companions say: “Hurry, Odysseus! Carry the cheeses to the ship.”"
+      },
+      {
+        "n": 4,
+        "gr": "ὁ δὲ Ὀδυσσεὺς οὐ σπεύδει, ἀλλὰ κελεύει τοὺς ἑταίρους μένειν ἐνθάδε.",
+        "en": "But Odysseus does not hurry; instead he orders the companions to stay here."
+      },
+      {
+        "n": 5,
+        "gr": "οἱ οὖν ἑταῖροι ἐν τῷ ἄντρῳ μένουσι καὶ τοὺς τυροὺς ἐσθίουσιν.",
+        "en": "So the companions stay in the cave and eat the cheeses."
+      },
+      {
+        "n": 6,
+        "gr": "ἔξω τοῦ ἄντρου ἀκούουσι τὰ πρόβατα.",
+        "en": "Outside the cave they hear the sheep."
+      },
+      {
+        "n": 7,
+        "gr": "οἱ ἑταῖροι λέγουσιν· «ὁ Κύκλωψ ἐκεῖ ἐστιν!»",
+        "en": "The companions say: “The Cyclops is there!”"
+      }
+    ]
+  },
+  "word_study": {
+    "items": [
+      {
+        "word": "theology",
+        "parts": "θεός + λόγος",
+        "a": "the study of God (or the gods)"
+      },
+      {
+        "word": "philosophy",
+        "parts": "φίλος + σοφία ('wisdom')",
+        "a": "love of wisdom"
+      },
+      {
+        "word": "xenophobia",
+        "parts": "ξένος + φόβος ('fear')",
+        "a": "fear of strangers"
+      },
+      {
+        "word": "agronomy",
+        "parts": "ἀγρός + νόμος ('management')",
+        "a": "the science of managing fields (crops, soil)"
+      },
+      {
+        "word": "exodus",
+        "parts": "ἐξ + ὁδός ('way')",
+        "a": "a way out; a going out"
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l2-verb-phero-imp",
+      "kind": "verb",
+      "lemma": "φέρω",
+      "stem": "φερ-",
+      "cells": {
+        "3sg": "φέρει",
+        "3pl": "φέρουσι(ν)",
+        "imp2sg": "φέρε",
+        "imp2pl": "φέρετε",
+        "inf": "φέρειν"
+      }
+    },
+    {
+      "id": "m1l2-noun-hetairos",
+      "kind": "noun",
+      "lemma": "ἑταῖρος",
+      "gender": "m",
+      "stem": "ἑταιρ-",
+      "cells": {
+        "nom_sg": "ὁ ἑταῖρος",
+        "gen_sg": "τοῦ ἑταίρου",
+        "dat_sg": "τῷ ἑταίρῳ",
+        "acc_sg": "τὸν ἑταῖρον",
+        "voc_sg": "ἑταῖρε",
+        "nom_pl": "οἱ ἑταῖροι",
+        "gen_pl": "τῶν ἑταίρων",
+        "dat_pl": "τοῖς ἑταίροις",
+        "acc_pl": "τοὺς ἑταίρους",
+        "voc_pl": "ἑταῖροι"
+      }
+    },
+    {
+      "id": "m1l2-noun-probaton",
+      "kind": "noun",
+      "lemma": "πρόβατον",
+      "gender": "n",
+      "stem": "προβατ-",
+      "cells": {
+        "nom_sg": "τὸ πρόβατον",
+        "gen_sg": "τοῦ προβάτου",
+        "dat_sg": "τῷ προβάτῳ",
+        "acc_sg": "τὸ πρόβατον",
+        "nom_pl": "τὰ πρόβατα",
+        "gen_pl": "τῶν προβάτων",
+        "dat_pl": "τοῖς προβάτοις",
+        "acc_pl": "τὰ πρόβατα"
+      }
+    }
+  ],
+  "grammar_html": "<p><strong>1. Third person plural.</strong> stem + <strong>-<span lang=\"grc\" class=\"greek\">ουσι(ν)</span></strong>. The final <strong><span lang=\"grc\" class=\"greek\">ν</span></strong> is &quot;movable&quot;: write it before a vowel or at the end of a sentence (<span lang=\"grc\" class=\"greek\">εἰσβαίνουσιν</span>.), and usually leave it out before a consonant (<span lang=\"grc\" class=\"greek\">μένουσι καί</span> …). Both spellings are correct; the grader accepts either.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><th scope=\"row\">3rd</th><td><span lang=\"grc\" class=\"greek\">φέρει</span></td><td><span lang=\"grc\" class=\"greek\">φέρουσι(ν)</span></td></tr></tbody></table></div>\n<p><strong>2. Imperative (command) and infinitive.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Stem</th><th>2nd sg. command</th><th>2nd pl. command</th><th>Infinitive</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">φερ</span>-</th><td><span lang=\"grc\" class=\"greek\">φέρε</span></td><td><span lang=\"grc\" class=\"greek\">φέρετε</span></td><td><span lang=\"grc\" class=\"greek\">φέρειν</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">μεν</span>-</th><td><span lang=\"grc\" class=\"greek\">μένε</span></td><td><span lang=\"grc\" class=\"greek\">μένετε</span></td><td><span lang=\"grc\" class=\"greek\">μένειν</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">σπευδ</span>-</th><td><span lang=\"grc\" class=\"greek\">σπεῦδε</span></td><td><span lang=\"grc\" class=\"greek\">σπεύδετε</span></td><td><span lang=\"grc\" class=\"greek\">σπεύδειν</span></td></tr></tbody></table></div>\n<ul><li>A negative command uses <strong><span lang=\"grc\" class=\"greek\">μή</span></strong>: <span lang=\"grc\" class=\"greek\">μὴ σπεῦδε, ὦ Ὀδυσσεῦ</span>.</li><li>Address a person with <strong><span lang=\"grc\" class=\"greek\">ὦ</span></strong> + vocative. For -<span lang=\"grc\" class=\"greek\">ος</span> nouns the vocative ends in <strong>-<span lang=\"grc\" class=\"greek\">ε</span></strong> (<span lang=\"grc\" class=\"greek\">ὦ φίλε</span>); in the plural it is the same as the nominative (<span lang=\"grc\" class=\"greek\">ὦ φίλοι</span>). <span lang=\"grc\" class=\"greek\">Ὀδυσσεύς</span> has the vocative <span lang=\"grc\" class=\"greek\">Ὀδυσσεῦ</span>.</li><li>The infinitive often follows verbs like <span lang=\"grc\" class=\"greek\">κελεύει</span>: <span lang=\"grc\" class=\"greek\">κελεύει τοὺς ἑταίρους</span> <strong><span lang=\"grc\" class=\"greek\">μένειν</span></strong> <em>he orders the companions to stay</em> (the person ordered goes in the accusative).</li></ul>\n<p><strong>3. Second declension: all cases.</strong> (Stem + case ending. The stem of <span lang=\"grc\" class=\"greek\">ἑταῖρος</span> is <span lang=\"grc\" class=\"greek\">ἑταιρ</span>-.)</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><th scope=\"row\">Nominative</th><td><span lang=\"grc\" class=\"greek\">ὁ ἑταῖρος</span></td><td><span lang=\"grc\" class=\"greek\">οἱ ἑταῖροι</span></td></tr><tr><th scope=\"row\">Genitive</th><td><span lang=\"grc\" class=\"greek\">τοῦ ἑταίρου</span></td><td><span lang=\"grc\" class=\"greek\">τῶν ἑταίρων</span></td></tr><tr><th scope=\"row\">Dative</th><td><span lang=\"grc\" class=\"greek\">τῷ ἑταίρῳ</span></td><td><span lang=\"grc\" class=\"greek\">τοῖς ἑταίροις</span></td></tr><tr><th scope=\"row\">Accusative</th><td><span lang=\"grc\" class=\"greek\">τὸν ἑταῖρον</span></td><td><span lang=\"grc\" class=\"greek\">τοὺς ἑταίρους</span></td></tr><tr><th scope=\"row\">Vocative</th><td><span lang=\"grc\" class=\"greek\">ὦ ἑταῖρε</span></td><td><span lang=\"grc\" class=\"greek\">ὦ ἑταῖροι</span></td></tr></tbody></table></div>\n<p>Neuter (<span lang=\"grc\" class=\"greek\">πρόβατον</span>): sg. <span lang=\"grc\" class=\"greek\">πρόβατον, προβάτου, προβάτῳ, πρόβατον</span>; pl. <span lang=\"grc\" class=\"greek\">πρόβατα, προβάτων, προβάτοις, πρόβατα</span>. Article neuter: <span lang=\"grc\" class=\"greek\">τό, τοῦ, τῷ, τό</span>; pl. <span lang=\"grc\" class=\"greek\">τά, τῶν, τοῖς, τά</span>.</p>\n<p><strong>Notice (accent):</strong> the accent stays on the <em>same syllable</em> as in the nominative when it can (<span lang=\"grc\" class=\"greek\">ἑταῖρος</span> → <span lang=\"grc\" class=\"greek\">ἑταίρου</span>), but a circumflex becomes an acute when the last syllable is long.</p>\n<p><strong>4. What the cases do.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Case</th><th>Main uses</th><th>Example from the reading</th></tr></thead><tbody><tr><th scope=\"row\">Nominative</th><td>subject; predicate</td><td><span lang=\"grc\" class=\"greek\">οἱ ἑταῖροι μένουσιν</span></td></tr><tr><th scope=\"row\">Genitive</th><td><strong>of</strong>; possession; &quot;away from&quot; after <span lang=\"grc\" class=\"greek\">ἐκ</span>/<span lang=\"grc\" class=\"greek\">ἀπό</span></td><td><span lang=\"grc\" class=\"greek\">ἔξω τοῦ ἄντρου</span></td></tr><tr><th scope=\"row\">Dative</th><td><strong>to / for</strong> (indirect object); <strong>in</strong> (with <span lang=\"grc\" class=\"greek\">ἐν</span>); <strong>with</strong> (<span lang=\"grc\" class=\"greek\">σύν</span>)</td><td><span lang=\"grc\" class=\"greek\">τοῖς ἑταίροις λέγει</span></td></tr><tr><th scope=\"row\">Accusative</th><td>direct object; &quot;toward / into&quot; after <span lang=\"grc\" class=\"greek\">εἰς</span>/<span lang=\"grc\" class=\"greek\">πρός</span></td><td><span lang=\"grc\" class=\"greek\">εἰς τὸ πλοῖον</span></td></tr><tr><th scope=\"row\">Vocative</th><td>addressing someone</td><td><span lang=\"grc\" class=\"greek\">ὦ Ὀδυσσεῦ</span></td></tr></tbody></table></div>\n<p><strong>5. Prepositions.</strong> Each preposition takes a particular case: <strong><span lang=\"grc\" class=\"greek\">εἰς, πρός</span></strong> + accusative; <strong><span lang=\"grc\" class=\"greek\">ἐκ, ἀπό</span></strong> + genitive; <strong><span lang=\"grc\" class=\"greek\">ἐν, σύν</span></strong> + dative. <span lang=\"grc\" class=\"greek\">ἐν τῷ ἄντρῳ</span> <em>in the cave</em>; <span lang=\"grc\" class=\"greek\">ἐκ τοῦ ἄντρου</span> <em>out of the cave</em>; <span lang=\"grc\" class=\"greek\">εἰς τὸ ἄντρον</span> <em>into the cave</em>.</p>\n<p><strong>6. Neuter plural subject, singular verb.</strong> A neuter plural subject normally takes a <strong>singular</strong> verb: <span lang=\"grc\" class=\"greek\">τὰ δῶρα καλά ἐστιν</span> <em>the gifts are fine.</em></p>",
+  "exercises": [
+    {
+      "id": "m1l2-ex1",
+      "type": "match",
+      "title": "Vocabulary",
+      "generate_from": "vocab"
+    },
+    {
+      "id": "m1l2-ex2",
+      "type": "decline",
+      "title": "Decline",
+      "paradigm": [
+        "m1l2-noun-hetairos",
+        "m1l2-noun-probaton"
+      ]
+    },
+    {
+      "id": "m1l2-ex3",
+      "type": "parse",
+      "title": "Case and number",
+      "instructions": "Give case and number (and gender). Where two cases are possible, give both.",
+      "items": [
+        {
+          "gr": "τοῖς ἑταίροις",
+          "answer": {
+            "case": "dat",
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "τοῦ ἄντρου",
+          "answer": {
+            "case": "gen",
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "τοὺς τυρούς",
+          "answer": {
+            "case": "acc",
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "τῷ λίθῳ",
+          "answer": {
+            "case": "dat",
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "τῶν θεῶν",
+          "answer": {
+            "case": "gen",
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "τὰ πρόβατα",
+          "answer": {
+            "case": "nom/acc",
+            "number": "pl"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1l2-ex4",
+      "type": "translate_gr_en",
+      "title": "Translate into English",
+      "items": [
+        {
+          "gr": "ὁ οἶνος τοῦ ἑταίρου καλός ἐστιν.",
+          "model": "The companion's wine is fine."
+        },
+        {
+          "gr": "ὁ Ὀδυσσεὺς τοῖς ἑταίροις τὸν οἶνον φέρει.",
+          "model": "Odysseus brings the wine to the companions."
+        },
+        {
+          "gr": "οἱ ἑταῖροι ἐκ τοῦ πλοίου εἰς τὸ ἄντρον σπεύδουσιν.",
+          "model": "The companions hurry out of the ship into the cave."
+        },
+        {
+          "gr": "ὁ Κύκλωψ σὺν τοῖς προβάτοις ἐν τῷ ἀγρῷ μένει.",
+          "model": "The Cyclops stays in the field with the sheep."
+        },
+        {
+          "gr": "οἱ ἄνθρωποι τοὺς λίθους φέρουσιν.",
+          "model": "The men carry the stones."
+        },
+        {
+          "gr": "τὰ δῶρα τῶν θεῶν καλά ἐστιν.",
+          "model": "The gifts of the gods are fine."
+        }
+      ]
+    },
+    {
+      "id": "m1l2-ex5",
+      "type": "translate_en_gr",
+      "title": "Translate into Greek",
+      "grading": "accents_optional",
+      "items": [
+        {
+          "en": "The companions carry the cheeses into the cave.",
+          "accepted": [
+            "οἱ ἑταῖροι τοὺς τυροὺς εἰς τὸ ἄντρον φέρουσιν."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Odysseus speaks to the companions.",
+          "accepted": [
+            "ὁ Ὀδυσσεὺς λέγει τοῖς ἑταίροις."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Don't hurry, Odysseus!",
+          "accepted": [
+            "μὴ σπεῦδε, ὦ Ὀδυσσεῦ."
+          ],
+          "order": "fixed"
+        },
+        {
+          "en": "The companions stay outside the cave.",
+          "accepted": [
+            "οἱ ἑταῖροι ἔξω τοῦ ἄντρου μένουσιν."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l2-ex6",
+      "type": "translate_en_gr",
+      "title": "Change the number",
+      "instructions": "Rewrite each sentence with the subject in the other number.",
+      "grading": "accents_optional",
+      "items": [
+        {
+          "prompt": "ὁ ἑταῖρος ἐσθίει τὸν τυρόν. → plural",
+          "accepted": [
+            "οἱ ἑταῖροι ἐσθίουσι τοὺς τυρούς.",
+            "οἱ ἑταῖροι ἐσθίουσιν τοὺς τυρούς."
+          ],
+          "order": "free"
+        },
+        {
+          "prompt": "οἱ ἄνθρωποι τὸν λίθον φέρουσιν. → singular",
+          "accepted": [
+            "ὁ ἄνθρωπος τὸν λίθον φέρει."
+          ],
+          "order": "free"
+        },
+        {
+          "prompt": "ὁ ἑταῖρος τὸ πρόβατον ἄγει. → plural",
+          "accepted": [
+            "οἱ ἑταῖροι τὰ πρόβατα ἄγουσι.",
+            "οἱ ἑταῖροι τὰ πρόβατα ἄγουσιν."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l2-ex7",
+      "type": "fill_blank",
+      "title": "Right case after the preposition",
+      "items": [
+        {
+          "q": "εἰς ___ ἄντρον",
+          "options": [
+            "τὸ",
+            "τοῦ",
+            "τῷ"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἐκ ___ πλοίου",
+          "options": [
+            "τὸ",
+            "τοῦ",
+            "τῷ"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ἐν ___ ἀγρῷ",
+          "options": [
+            "τὸν",
+            "τοῦ",
+            "τῷ"
+          ],
+          "a": 2
+        },
+        {
+          "q": "σὺν ___ ἑταίροις",
+          "options": [
+            "τοὺς",
+            "τῶν",
+            "τοῖς"
+          ],
+          "a": 2
+        },
+        {
+          "q": "πρὸς ___ οἶκον",
+          "options": [
+            "τὸν",
+            "τοῦ",
+            "τῷ"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "m1l2-ex8",
+      "type": "conjugate",
+      "title": "Present, imperative, infinitive",
+      "paradigm": [
+        "m1l2-verb-phero-imp"
+      ],
+      "instructions": "Give 3sg, 3pl, the two commands, and the infinitive of μένω and ἄγω as well (generated from stems)."
+    },
+    {
+      "id": "m1l2-ex9",
+      "type": "stem_id",
+      "title": "Stem and ending",
+      "items": [
+        {
+          "form": "μένουσι",
+          "stem": "μεν-",
+          "ending": "-ουσι"
+        },
+        {
+          "form": "λέγουσιν",
+          "stem": "λεγ-",
+          "ending": "-ουσιν"
+        },
+        {
+          "form": "μένετε",
+          "stem": "μεν-",
+          "ending": "-ετε"
+        },
+        {
+          "form": "ἀκούειν",
+          "stem": "ἀκου-",
+          "ending": "-ειν"
+        }
+      ]
+    },
+    {
+      "id": "m1l2-ex10",
+      "type": "word_study",
+      "items_from": "word_study"
+    },
+    {
+      "id": "m1l2-ex11",
+      "type": "comprehension",
+      "items": [
+        {
+          "q": "What do the companions want Odysseus to do?",
+          "a": "Hurry and carry the cheeses to the ship.",
+          "must_include": [
+            "cheese"
+          ]
+        },
+        {
+          "q": "What does Odysseus order?",
+          "a": "That they stay here (in the cave).",
+          "must_include": [
+            "stay"
+          ]
+        },
+        {
+          "q": "What do the men hear outside the cave?",
+          "a": "the sheep",
+          "must_include": [
+            "sheep"
+          ]
+        }
+      ]
+    }
+  ],
+  "wisdom": {
+    "text": "πάντα χωρεῖ καὶ οὐδὲν μένει.",
+    "gloss": {
+      "πάντα": "all things",
+      "χωρεῖ": "move on, make room",
+      "οὐδέν": "nothing",
+      "μένει": "stays"
+    },
+    "en": "Everything moves on and nothing stays.",
+    "attribution": "Plato, Cratylus 402a, reporting the saying of Heraclitus"
+  },
+  "nt": {
+    "ref": "John 1:1b",
+    "text": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν.",
+    "gloss": {
+      "ἦν": "was (a form of 'to be' you will learn later)",
+      "λόγος": "word",
+      "πρός": "toward, with (+ acc.)",
+      "θεός": "God"
+    },
+    "en": "And the Word was with God.",
+    "note": "Find the preposition and say which case it takes. Find the accusative article.",
+    "mounce_chapters": "Ch. 8 (prepositions) — further reading",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "Xenia: the rule of hospitality",
+    "text": "The Greeks believed that strangers and guests were under the protection of Zeus. A host was expected to give food, a bath and a gift, and a guest was expected to behave politely and not to steal. This custom is called xenia, from the word ξένος, which means both \"guest\" and \"host\". Odysseus walks into the Cyclops' cave expecting xenia. As you will see, the Cyclops follows none of the rules.\n"
+  },
+  "mastery_html": "<p>80% on ex3, ex5, ex7; decline both nouns without help.</p>",
+  "id": "m1-l2",
+  "title": "The Companions",
+  "greek_title": "Οἱ ἑταῖροι",
+  "est_minutes": 90,
+  "story_context": "The empty cave is full of food. The men want to steal the cheeses and run for the ship. Odysseus refuses: he wants to meet the owner and, by the custom of hospitality, receive a gift. They go in and wait.\n",
+  "odyssey_ref": "Od. 9.216–232 (approx.)",
+  "caption": {
+    "gr": "ὁ Ὀδυσσεὺς τοῖς ἑταίροις λέγει.",
+    "en": "Odysseus speaks to the companions."
+  },
+  "grammar_focus": [
+    "present 3rd plural",
+    "imperative and infinitive",
+    "2nd declension: all cases, singular and plural",
+    "genitive and dative",
+    "prepositions",
+    "neuter plural + singular verb"
+  ],
+  "athenaze_ref": "Ch. 2–3",
+  "mounce_ref": "Ch. 7–8, 16"
+}

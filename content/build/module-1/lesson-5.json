@@ -1,0 +1,532 @@
+{
+  "n": 5,
+  "heading": "The Wine (Ὁ οἶνος)",
+  "vocab": [
+    {
+      "gr": "ἔρχεται",
+      "lemma": "ἔρχομαι",
+      "en": "comes, goes",
+      "pos": "v",
+      "note": "deponent",
+      "id": "m1-l5-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "δέχεται",
+      "lemma": "δέχομαι",
+      "en": "receives, welcomes",
+      "pos": "v",
+      "note": "deponent",
+      "id": "m1-l5-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "μάχεται",
+      "lemma": "μάχομαι",
+      "en": "fights (+ dat.)",
+      "pos": "v",
+      "note": "deponent",
+      "id": "m1-l5-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πορεύεται",
+      "lemma": "πορεύομαι",
+      "en": "travels, goes, marches",
+      "pos": "v",
+      "note": "deponent",
+      "id": "m1-l5-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἥδεται",
+      "lemma": "ἥδομαι",
+      "en": "is pleased, enjoys",
+      "pos": "v",
+      "note": "deponent",
+      "id": "m1-l5-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "φοβεῖται",
+      "lemma": "φοβέομαι",
+      "en": "fears, is afraid (of)",
+      "pos": "v",
+      "note": "deponent, contracts like ποιέω",
+      "id": "m1-l5-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "γίγνεται",
+      "lemma": "γίγνομαι",
+      "en": "becomes, happens",
+      "pos": "v",
+      "note": "deponent",
+      "id": "m1-l5-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "βούλεται",
+      "lemma": "βούλομαι",
+      "en": "wants, wishes",
+      "pos": "v",
+      "note": "deponent; + infinitive",
+      "id": "m1-l5-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "παρασκευάζεται",
+      "lemma": "παρασκευάζομαι",
+      "en": "prepares (for oneself)",
+      "pos": "v",
+      "note": "middle; the active παρασκευάζει = prepares (for others)",
+      "id": "m1-l5-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "καθεύδει",
+      "lemma": "καθεύδω",
+      "en": "sleeps",
+      "pos": "v",
+      "id": "m1-l5-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ μοχλός, -οῦ",
+      "en": "stake, bar",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l5-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "μακρός, -ά, -όν",
+      "en": "long, tall",
+      "pos": "adj",
+      "id": "m1-l5-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πάλιν",
+      "en": "again, back",
+      "pos": "adv",
+      "id": "m1-l5-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἔπειτα",
+      "en": "then, next",
+      "pos": "adv",
+      "id": "m1-l5-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἔτι",
+      "en": "still, yet",
+      "pos": "adv",
+      "id": "m1-l5-v14",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ὁ οἶνος",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ἑσπέρα πάλιν ἐστίν· ὁ Κύκλωψ ἐκ τοῦ ἀγροῦ εἰς τὸ ἄντρον ἔρχεται.",
+        "en": "It is evening again. The Cyclops comes from the field into the cave."
+      },
+      {
+        "n": 2,
+        "gr": "ὁ δὲ Ὀδυσσεὺς δέχεται αὐτὸν καὶ λέγει· «δέχου τὸν οἶνον, ὦ Κύκλωψ.»",
+        "en": "Odysseus welcomes him and says: “Receive the wine, Cyclops.”"
+      },
+      {
+        "n": 3,
+        "gr": "ὁ Κύκλωψ πίνει καὶ ἥδεται· πάλιν πίνει καὶ πολὺν οἶνον πίνει.",
+        "en": "The Cyclops drinks and is pleased. He drinks again, and drinks a lot of wine."
+      },
+      {
+        "n": 4,
+        "gr": "ἔπειτα καθεύδει.",
+        "en": "Then he sleeps."
+      },
+      {
+        "n": 5,
+        "gr": "οἱ δὲ ἑταῖροι τὸν μοχλὸν παρασκευάζονται.",
+        "en": "The companions prepare the stake (for themselves)."
+      },
+      {
+        "n": 6,
+        "gr": "ὁ μοχλὸς μακρός ἐστι καὶ ἰσχυρός.",
+        "en": "The stake is long and strong."
+      },
+      {
+        "n": 7,
+        "gr": "οἱ ἑταῖροι φοβοῦνται, ἀλλὰ μάχονται.",
+        "en": "The companions are afraid, but they fight."
+      },
+      {
+        "n": 8,
+        "gr": "ἀλλ᾽ ὁ Κύκλωψ ἔτι καθεύδει.",
+        "en": "But the Cyclops is still asleep."
+      }
+    ]
+  },
+  "word_study": {
+    "items": [
+      {
+        "word": "symposium",
+        "parts": "σύν + πίνω (from the root 'drink')",
+        "a": "a 'drinking together'; a drinking party; a conference"
+      },
+      {
+        "word": "hedonism",
+        "parts": "ἥδομαι",
+        "a": "the pursuit of pleasure"
+      },
+      {
+        "word": "metropolis",
+        "parts": "μήτηρ + πόλις ('city')",
+        "a": "'mother city'"
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l5-verb-erchomai",
+      "kind": "verb",
+      "voice": "middle",
+      "lemma": "ἔρχομαι",
+      "stem": "ἐρχ-",
+      "cells": {
+        "1sg": "ἔρχομαι",
+        "2sg": "ἔρχῃ",
+        "3sg": "ἔρχεται",
+        "1pl": "ἐρχόμεθα",
+        "2pl": "ἔρχεσθε",
+        "3pl": "ἔρχονται",
+        "imp2sg": "ἔρχου",
+        "imp2pl": "ἔρχεσθε",
+        "inf": "ἔρχεσθαι"
+      }
+    },
+    {
+      "id": "m1l5-verb-paraskeuazomai",
+      "kind": "verb",
+      "voice": "middle",
+      "lemma": "παρασκευάζομαι",
+      "stem": "παρασκευαζ-",
+      "cells": {
+        "1sg": "παρασκευάζομαι",
+        "2sg": "παρασκευάζῃ",
+        "3sg": "παρασκευάζεται",
+        "1pl": "παρασκευαζόμεθα",
+        "2pl": "παρασκευάζεσθε",
+        "3pl": "παρασκευάζονται",
+        "imp2sg": "παρασκευάζου",
+        "imp2pl": "παρασκευάζεσθε",
+        "inf": "παρασκευάζεσθαι"
+      }
+    },
+    {
+      "id": "m1l5-verb-phobeomai",
+      "kind": "verb",
+      "voice": "middle",
+      "lemma": "φοβέομαι",
+      "stem": "φοβε-",
+      "cells": {
+        "1sg": "φοβοῦμαι",
+        "2sg": "φοβεῖ",
+        "3sg": "φοβεῖται",
+        "1pl": "φοβούμεθα",
+        "2pl": "φοβεῖσθε",
+        "3pl": "φοβοῦνται",
+        "imp2sg": "φοβοῦ",
+        "imp2pl": "φοβεῖσθε",
+        "inf": "φοβεῖσθαι"
+      }
+    }
+  ],
+  "grammar_html": "<p><strong>1. Voice.</strong> A verb has a <strong>voice</strong>: in the <strong>active</strong>, the subject does the action (<span lang=\"grc\" class=\"greek\">λύει</span>, <em>he looses</em>). In the <strong>middle</strong>, the subject acts on or for itself or is closely involved (<span lang=\"grc\" class=\"greek\">λύεται</span>, <em>he looses for himself</em>). The <strong>passive</strong> (subject is acted on) shares its present-tense forms with the middle; you will meet it in Module 2.</p>\n<p><strong>2. Middle endings</strong> (present): <strong>-<span lang=\"grc\" class=\"greek\">ομαι, -ῃ</span> (-<span lang=\"grc\" class=\"greek\">ει</span>), -<span lang=\"grc\" class=\"greek\">εται, -όμεθα, -εσθε, -ονται</span></strong>; command <strong>-<span lang=\"grc\" class=\"greek\">ου, -εσθε</span></strong>; infinitive <strong>-<span lang=\"grc\" class=\"greek\">εσθαι</span></strong>.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th><span lang=\"grc\" class=\"greek\">ἔρχομαι</span> (come, go)</th><th><span lang=\"grc\" class=\"greek\">παρασκευάζομαι</span> (prepare)</th><th><span lang=\"grc\" class=\"greek\">φοβέομαι</span> (fear)</th></tr></thead><tbody><tr><th scope=\"row\">1st sg.</th><td><span lang=\"grc\" class=\"greek\">ἔρχομαι</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζομαι</span></td><td><span lang=\"grc\" class=\"greek\">φοβοῦμαι</span></td></tr><tr><th scope=\"row\">2nd sg.</th><td><span lang=\"grc\" class=\"greek\">ἔρχῃ</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζῃ</span></td><td><span lang=\"grc\" class=\"greek\">φοβεῖ</span></td></tr><tr><th scope=\"row\">3rd sg.</th><td><span lang=\"grc\" class=\"greek\">ἔρχεται</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζεται</span></td><td><span lang=\"grc\" class=\"greek\">φοβεῖται</span></td></tr><tr><th scope=\"row\">1st pl.</th><td><span lang=\"grc\" class=\"greek\">ἐρχόμεθα</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευαζόμεθα</span></td><td><span lang=\"grc\" class=\"greek\">φοβούμεθα</span></td></tr><tr><th scope=\"row\">2nd pl.</th><td><span lang=\"grc\" class=\"greek\">ἔρχεσθε</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζεσθε</span></td><td><span lang=\"grc\" class=\"greek\">φοβεῖσθε</span></td></tr><tr><th scope=\"row\">3rd pl.</th><td><span lang=\"grc\" class=\"greek\">ἔρχονται</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζονται</span></td><td><span lang=\"grc\" class=\"greek\">φοβοῦνται</span></td></tr><tr><th scope=\"row\">Command sg./pl.</th><td><span lang=\"grc\" class=\"greek\">ἔρχου, ἔρχεσθε</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζου, παρασκευάζεσθε</span></td><td><span lang=\"grc\" class=\"greek\">φοβοῦ, φοβεῖσθε</span></td></tr><tr><th scope=\"row\">Infinitive</th><td><span lang=\"grc\" class=\"greek\">ἔρχεσθαι</span></td><td><span lang=\"grc\" class=\"greek\">παρασκευάζεσθαι</span></td><td><span lang=\"grc\" class=\"greek\">φοβεῖσθαι</span></td></tr></tbody></table></div>\n<p><strong>3. Three kinds of middle.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Kind</th><th>Idea</th><th>Example</th></tr></thead><tbody><tr><th scope=\"row\">Reflexive</th><td>acts on itself</td><td>(rare in the present; learn as vocabulary)</td></tr><tr><th scope=\"row\">For oneself</th><td>acts for its own benefit</td><td><span lang=\"grc\" class=\"greek\">παρασκευάζεται τὸν μοχλόν</span> <em>he prepares the stake for himself</em></td></tr><tr><th scope=\"row\"><strong>Deponent</strong></th><td>only middle forms, active meaning</td><td><span lang=\"grc\" class=\"greek\">ἔρχεται, δέχεται, μάχεται, πορεύεται, ἥδεται, φοβεῖται, γίγνεται, βούλεται</span></td></tr></tbody></table></div>\n<p>Learn deponents by the <strong>-<span lang=\"grc\" class=\"greek\">ομαι</span> form</strong>: <span lang=\"grc\" class=\"greek\">ἔρχομαι</span> <em>I come</em>, not &quot;<span lang=\"grc\" class=\"greek\">ἔρχω</span>&quot;.</p>\n<p><strong>4. Uses of the dative</strong> (reviewed and extended).</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Use</th><th>Example</th></tr></thead><tbody><tr><th scope=\"row\">Indirect object (to, for)</th><td><span lang=\"grc\" class=\"greek\">λέγει τοῖς ἑταίροις</span></td></tr><tr><th scope=\"row\">Place where (with <span lang=\"grc\" class=\"greek\">ἐν</span>)</th><td><span lang=\"grc\" class=\"greek\">ἐν τῷ ἄντρῳ</span></td></tr><tr><th scope=\"row\">Accompaniment (with <span lang=\"grc\" class=\"greek\">σύν</span>)</th><td><span lang=\"grc\" class=\"greek\">σὺν τοῖς ἑταίροις</span></td></tr><tr><th scope=\"row\">Means or instrument</th><td><span lang=\"grc\" class=\"greek\">τῷ μοχλῷ</span> <em>with the stake</em></td></tr><tr><th scope=\"row\">After some verbs</th><td><span lang=\"grc\" class=\"greek\">μάχεται τοῖς ἀνθρώποις</span> <em>he fights the men</em></td></tr></tbody></table></div>\n<p><strong>5. Elision.</strong> A short vowel at the end of a word (<span lang=\"grc\" class=\"greek\">α, ε, ι, ο</span>) may be dropped before a word that starts with a vowel; an apostrophe marks it. <span lang=\"grc\" class=\"greek\">ἀλλά</span> + <span lang=\"grc\" class=\"greek\">ὁ</span> → <strong><span lang=\"grc\" class=\"greek\">ἀλλ᾽ ὁ</span></strong>; <span lang=\"grc\" class=\"greek\">δέ</span> + <span lang=\"grc\" class=\"greek\">ἐκεῖ</span> → <strong><span lang=\"grc\" class=\"greek\">δ᾽ ἐκεῖ</span></strong>; <span lang=\"grc\" class=\"greek\">ἀπό</span> + <span lang=\"grc\" class=\"greek\">αὐτῶν</span> → <strong><span lang=\"grc\" class=\"greek\">ἀπ᾽ αὐτῶν</span></strong>. Before a rough breathing the consonant softens to its aspirated partner: <span lang=\"grc\" class=\"greek\">ἀπό</span> + <span lang=\"grc\" class=\"greek\">ἡμῶν</span> → <strong><span lang=\"grc\" class=\"greek\">ἀφ᾽ ἡμῶν</span></strong>. Not every word elides, but <span lang=\"grc\" class=\"greek\">ἀλλά, δέ</span> and most prepositions do.</p>",
+  "exercises": [
+    {
+      "id": "m1l5-ex1",
+      "type": "match",
+      "generate_from": "vocab"
+    },
+    {
+      "id": "m1l5-ex2",
+      "type": "conjugate",
+      "title": "Middle and deponent verbs",
+      "paradigm": [
+        "m1l5-verb-erchomai",
+        "m1l5-verb-paraskeuazomai",
+        "m1l5-verb-phobeomai"
+      ]
+    },
+    {
+      "id": "m1l5-ex3",
+      "type": "parse",
+      "title": "Person, number, voice",
+      "items": [
+        {
+          "gr": "ἔρχεσθε",
+          "answer": {
+            "person": 2,
+            "number": "pl",
+            "voice": "middle/deponent",
+            "mood": "indicative"
+          },
+          "accept_alt": [
+            "imperative"
+          ]
+        },
+        {
+          "gr": "μάχονται",
+          "answer": {
+            "person": 3,
+            "number": "pl",
+            "voice": "middle/deponent"
+          }
+        },
+        {
+          "gr": "δέχου",
+          "answer": {
+            "person": 2,
+            "number": "sg",
+            "voice": "middle/deponent",
+            "mood": "imperative"
+          }
+        },
+        {
+          "gr": "πορεύεται",
+          "answer": {
+            "person": 3,
+            "number": "sg",
+            "voice": "middle/deponent"
+          }
+        },
+        {
+          "gr": "βούλῃ",
+          "answer": {
+            "person": 2,
+            "number": "sg",
+            "voice": "middle/deponent"
+          }
+        },
+        {
+          "gr": "ἐρχόμεθα",
+          "answer": {
+            "person": 1,
+            "number": "pl",
+            "voice": "middle/deponent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1l5-ex4",
+      "type": "translate_gr_en",
+      "items": [
+        {
+          "gr": "ὁ Κύκλωψ εἰς τὸ ἄντρον ἔρχεται.",
+          "model": "The Cyclops comes into the cave."
+        },
+        {
+          "gr": "οἱ ἑταῖροι τὸν οἶνον δέχονται.",
+          "model": "The companions receive the wine."
+        },
+        {
+          "gr": "μάχονται οἱ ἄνθρωποι.",
+          "model": "The men fight."
+        },
+        {
+          "gr": "πορεύου πρὸς τὸν οἶκον, ὦ φίλε.",
+          "model": "Go to the house, friend."
+        },
+        {
+          "gr": "ἡμεῖς τὸν μοχλὸν παρασκευαζόμεθα.",
+          "model": "We prepare the stake for ourselves."
+        },
+        {
+          "gr": "ὁ Κύκλωψ ἔτι καθεύδει.",
+          "model": "The Cyclops is still sleeping."
+        }
+      ]
+    },
+    {
+      "id": "m1l5-ex5",
+      "type": "translate_en_gr",
+      "items": [
+        {
+          "en": "The companions come into the cave.",
+          "accepted": [
+            "οἱ ἑταῖροι εἰς τὸ ἄντρον ἔρχονται."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "I receive the gift.",
+          "accepted": [
+            "τὸ δῶρον δέχομαι.",
+            "ἐγὼ τὸ δῶρον δέχομαι."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "You (sg.) fight well.",
+          "accepted": [
+            "καλῶς μάχῃ.",
+            "σὺ καλῶς μάχῃ."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Go into the cave, friends!",
+          "accepted": [
+            "πορεύεσθε εἰς τὸ ἄντρον, ὦ φίλοι.",
+            "ἔρχεσθε εἰς τὸ ἄντρον, ὦ φίλοι."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l5-ex6",
+      "type": "mcq",
+      "title": "Which use of the dative?",
+      "options_shared": [
+        "indirect object",
+        "place",
+        "accompaniment",
+        "means"
+      ],
+      "items": [
+        {
+          "q": "λέγει τοῖς ἑταίροις.",
+          "a": 0
+        },
+        {
+          "q": "ἐν τῷ ἄντρῳ μένουσιν.",
+          "a": 1
+        },
+        {
+          "q": "σὺν τοῖς ἑταίροις πορεύεται.",
+          "a": 2
+        },
+        {
+          "q": "τῷ μοχλῷ μάχονται.",
+          "a": 3
+        }
+      ]
+    },
+    {
+      "id": "m1l5-ex7",
+      "type": "translate_en_gr",
+      "title": "Restore the elided word",
+      "grading": "strict",
+      "items": [
+        {
+          "prompt": "ἀλλ᾽ ὁ Κύκλωψ → write the full word before ὁ",
+          "accepted": [
+            "ἀλλά"
+          ]
+        },
+        {
+          "prompt": "δ᾽ ἐκεῖ → write the full word",
+          "accepted": [
+            "δέ"
+          ]
+        },
+        {
+          "prompt": "ἀπ᾽ αὐτῶν → write the full preposition",
+          "accepted": [
+            "ἀπό"
+          ]
+        },
+        {
+          "prompt": "ἀφ᾽ ἡμῶν → write the full preposition",
+          "accepted": [
+            "ἀπό"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l5-ex8",
+      "type": "word_study",
+      "items_from": "word_study"
+    },
+    {
+      "id": "m1l5-ex9",
+      "type": "comprehension",
+      "items": [
+        {
+          "q": "How does Odysseus make the Cyclops sleepy?",
+          "a": "He gives him a lot of strong wine to drink.",
+          "must_include": [
+            "wine"
+          ]
+        },
+        {
+          "q": "What do the companions prepare?",
+          "a": "a long, strong stake",
+          "must_include": [
+            "stake"
+          ]
+        },
+        {
+          "q": "How do the companions feel?",
+          "a": "They are afraid but ready to fight.",
+          "must_include": [
+            "afraid"
+          ]
+        }
+      ]
+    }
+  ],
+  "wisdom": {
+    "text": "μέτρον ἄριστον.",
+    "gloss": {
+      "μέτρον": "measure, moderation",
+      "ἄριστον": "best"
+    },
+    "en": "Moderation is best.",
+    "attribution": "Attributed to Cleobulus of Lindos, one of the Seven Sages"
+  },
+  "nt": {
+    "ref": "Luke 7:50 (part)",
+    "text": "πορεύου εἰς εἰρήνην.",
+    "gloss": {
+      "εἰρήνη": "peace (1st declension, fem.)"
+    },
+    "en": "Go in peace.",
+    "note": "Find the middle (deponent) command. Which preposition? Which case follows it?",
+    "mounce_chapters": "Ch. 18 (middle/passive) — further reading",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "Wine and water",
+    "text": "Greeks almost always drank wine mixed with water, often in a large bowl called a krater, and a banquet where everyone drank it undiluted was considered wild. In the poem Odysseus's wine, a gift from a priest named Maron, is so strong that it is normally mixed with twenty parts of water. A Cyclops who has never learned the customs of civilised drinking has no chance.\n"
+  },
+  "mastery_html": "<p>Strict accents; 80% on ex2, ex3, ex5.</p>",
+  "id": "m1-l5",
+  "title": "The Wine",
+  "greek_title": "Ὁ οἶνος",
+  "est_minutes": 90,
+  "story_context": "The next evening the Cyclops comes home again, and again he takes two men. This time Odysseus has a plan. He offers the Cyclops the strong wine. The giant drinks, enjoys it, drinks more, and falls asleep. The companions prepare a sharpened stake of olive wood.\n",
+  "odyssey_ref": "Od. 9.318–359 (approx.)",
+  "caption": {
+    "gr": "ὁ Κύκλωψ ἐν τῷ ἄντρῳ καθεύδει.",
+    "en": "The Cyclops is sleeping in the cave."
+  },
+  "grammar_focus": [
+    "middle voice",
+    "deponent verbs",
+    "elision",
+    "uses of the dative"
+  ],
+  "athenaze_ref": "Ch. 6",
+  "mounce_ref": "Ch. 18"
+}

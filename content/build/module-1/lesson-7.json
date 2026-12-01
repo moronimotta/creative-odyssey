@@ -1,0 +1,498 @@
+{
+  "n": 7,
+  "heading": "Under the Sheep (Ὑπὸ τοῖς προβάτοις)",
+  "vocab": [
+    {
+      "gr": "καθίζει",
+      "lemma": "καθίζω",
+      "en": "sits (down), seats",
+      "pos": "v",
+      "id": "m1-l7-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐξάγει",
+      "lemma": "ἐξάγω",
+      "en": "leads out",
+      "pos": "v",
+      "id": "m1-l7-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ψηλαφᾷ",
+      "lemma": "ψηλαφάω",
+      "en": "feels, gropes",
+      "pos": "v",
+      "note": "contract -αω",
+      "id": "m1-l7-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κρύπτει",
+      "lemma": "κρύπτω",
+      "en": "hides",
+      "pos": "v",
+      "id": "m1-l7-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κολάζει",
+      "lemma": "κολάζω",
+      "en": "punishes",
+      "pos": "v",
+      "id": "m1-l7-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ κριός, -οῦ",
+      "en": "ram",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l7-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τυφλός, -ή, -όν",
+      "en": "blind",
+      "pos": "adj",
+      "id": "m1-l7-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὑπό + dat.",
+      "en": "under (where something is)",
+      "pos": "prep",
+      "id": "m1-l7-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐπί + dat.",
+      "en": "on, at, upon",
+      "pos": "prep",
+      "id": "m1-l7-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "εἷς, μία, ἕν",
+      "en": "one",
+      "pos": "num",
+      "id": "m1-l7-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τρεῖς, τρία",
+      "en": "three",
+      "pos": "num",
+      "id": "m1-l7-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τέτταρες, τέτταρα",
+      "en": "four",
+      "pos": "num",
+      "id": "m1-l7-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πέντε",
+      "en": "five",
+      "pos": "num",
+      "id": "m1-l7-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἕξ",
+      "en": "six",
+      "pos": "num",
+      "id": "m1-l7-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἑπτά",
+      "en": "seven",
+      "pos": "num",
+      "id": "m1-l7-v14",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὀκτώ",
+      "en": "eight",
+      "pos": "num",
+      "id": "m1-l7-v15",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐννέα",
+      "en": "nine",
+      "pos": "num",
+      "id": "m1-l7-v16",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "δέκα",
+      "en": "ten",
+      "pos": "num",
+      "id": "m1-l7-v17",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ὑπὸ τοῖς προβάτοις",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ἡμέρα ἐστίν. ὁ Κύκλωψ τυφλός ἐστι καὶ ἐπὶ τῇ θύρᾳ καθίζει.",
+        "en": "It is day. The Cyclops is blind and sits at the door."
+      },
+      {
+        "n": 2,
+        "gr": "τὰ πρόβατα ἐκ τοῦ ἄντρου ἐξάγει καὶ τῇ χειρὶ ψηλαφᾷ αὐτά.",
+        "en": "He lets the sheep out of the cave and feels them with his hand."
+      },
+      {
+        "n": 3,
+        "gr": "ὁ δὲ Ὀδυσσεὺς κριὸν μέγαν ὁρᾷ.",
+        "en": "But Odysseus sees a big ram."
+      },
+      {
+        "n": 4,
+        "gr": "τοὺς ἑταίρους ὑπὸ τοῖς κριοῖς κρύπτει, ἑαυτὸν δὲ ὑπὸ τῷ μεγάλῳ κριῷ.",
+        "en": "He hides the companions under the rams, and himself under the big ram.",
+        "gloss": {
+          "μεγάλῳ": "big (dative singular; the adjective agrees with κριῷ)",
+          "κριοῖς": "dative plural of κριός"
+        }
+      },
+      {
+        "n": 5,
+        "gr": "ὁ Κύκλωψ τοὺς κριοὺς ψηλαφᾷ, ἀλλ᾽ οὐ ψηλαφᾷ τοὺς ἀνθρώπους ὑπ᾽ αὐτοῖς.",
+        "en": "The Cyclops feels the rams but does not feel the men under them."
+      },
+      {
+        "n": 6,
+        "gr": "οὕτως οἱ ἑταῖροι ἐκ τοῦ ἄντρου ἐκβαίνουσιν.",
+        "en": "In this way the companions go out of the cave."
+      },
+      {
+        "n": 7,
+        "gr": "ἔπειτα εἰς τὸ πλοῖον σπεύδουσι καὶ ἀπὸ τῆς νήσου ἄγουσι τὸ πλοῖον.",
+        "en": "Then they hurry to the ship and steer it away from the island."
+      },
+      {
+        "n": 8,
+        "gr": "ὁ Ὀδυσσεὺς ἀπὸ τοῦ πλοίου βοᾷ· «ὦ Κύκλωψ, οὐκ Οὖτίς εἰμι, ἀλλ᾽ Ὀδυσσεύς.»",
+        "en": "Odysseus shouts from the ship: “Cyclops, I am not Nobody, but Odysseus!”"
+      },
+      {
+        "n": 9,
+        "gr": "ὁ δὲ Κύκλωψ τὸν πατέρα καλεῖ, τὸν Ποσειδῶνα· «ἄκουε, ὦ πάτερ· κόλαζε τὸν Ὀδυσσέα.»",
+        "en": "The Cyclops calls his father, Poseidon: “Listen, father; punish Odysseus.”"
+      },
+      {
+        "n": 10,
+        "gr": "ὁ δὲ Ποσειδῶν ἀκούει.",
+        "en": "And Poseidon hears."
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l7-numbers",
+      "kind": "list",
+      "items": [
+        [
+          "εἷς, μία, ἕν",
+          "1"
+        ],
+        [
+          "δύο",
+          "2"
+        ],
+        [
+          "τρεῖς, τρία",
+          "3"
+        ],
+        [
+          "τέτταρες, τέτταρα",
+          "4"
+        ],
+        [
+          "πέντε",
+          "5"
+        ],
+        [
+          "ἕξ",
+          "6"
+        ],
+        [
+          "ἑπτά",
+          "7"
+        ],
+        [
+          "ὀκτώ",
+          "8"
+        ],
+        [
+          "ἐννέα",
+          "9"
+        ],
+        [
+          "δέκα",
+          "10"
+        ]
+      ]
+    }
+  ],
+  "grammar_html": "<p><strong>1. Numbers 1–10.</strong> Learn these as vocabulary. The first four decline.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>m.</th><th>f.</th><th>n.</th></tr></thead><tbody><tr><th scope=\"row\"><strong>one</strong>, nom.</th><td><span lang=\"grc\" class=\"greek\">εἷς</span></td><td><span lang=\"grc\" class=\"greek\">μία</span></td><td><span lang=\"grc\" class=\"greek\">ἕν</span></td></tr><tr><th scope=\"row\">gen.</th><td><span lang=\"grc\" class=\"greek\">ἑνός</span></td><td><span lang=\"grc\" class=\"greek\">μιᾶς</span></td><td><span lang=\"grc\" class=\"greek\">ἑνός</span></td></tr><tr><th scope=\"row\">dat.</th><td><span lang=\"grc\" class=\"greek\">ἑνί</span></td><td><span lang=\"grc\" class=\"greek\">μιᾷ</span></td><td><span lang=\"grc\" class=\"greek\">ἑνί</span></td></tr><tr><th scope=\"row\">acc.</th><td><span lang=\"grc\" class=\"greek\">ἕνα</span></td><td><span lang=\"grc\" class=\"greek\">μίαν</span></td><td><span lang=\"grc\" class=\"greek\">ἕν</span></td></tr></tbody></table></div>\n<ul><li><strong>two:</strong> <span lang=\"grc\" class=\"greek\">δύο</span> for all genders (gen./dat. <span lang=\"grc\" class=\"greek\">δυοῖν</span>).</li><li><strong>three:</strong> nom. <span lang=\"grc\" class=\"greek\">τρεῖς</span> (m./f.), <span lang=\"grc\" class=\"greek\">τρία</span> (n.); gen. <span lang=\"grc\" class=\"greek\">τριῶν</span>; dat. <span lang=\"grc\" class=\"greek\">τρισί(ν)</span>; acc. <span lang=\"grc\" class=\"greek\">τρεῖς</span> (m./f.), <span lang=\"grc\" class=\"greek\">τρία</span> (n.).</li><li><strong>four:</strong> nom. <span lang=\"grc\" class=\"greek\">τέτταρες</span> (m./f.), <span lang=\"grc\" class=\"greek\">τέτταρα</span> (n.); gen. <span lang=\"grc\" class=\"greek\">τεττάρων</span>; dat. <span lang=\"grc\" class=\"greek\">τέτταρσι(ν)</span>; acc. <span lang=\"grc\" class=\"greek\">τέτταρας</span> (m./f.), <span lang=\"grc\" class=\"greek\">τέτταρα</span> (n.).</li></ul>\n<p>5 <span lang=\"grc\" class=\"greek\">πέντε</span>, 6 <span lang=\"grc\" class=\"greek\">ἕξ</span>, 7 <span lang=\"grc\" class=\"greek\">ἑπτά</span>, 8 <span lang=\"grc\" class=\"greek\">ὀκτώ</span>, 9 <span lang=\"grc\" class=\"greek\">ἐννέα</span>, 10 <span lang=\"grc\" class=\"greek\">δέκα</span> do not change. The numbers agree with their noun: <span lang=\"grc\" class=\"greek\">τρεῖς ἄνδρες, μία ναῦς</span>.</p>\n<p><strong>2. <span lang=\"grc\" class=\"greek\">ὑπό</span> and <span lang=\"grc\" class=\"greek\">ἐπί</span> with the dative.</strong> <span lang=\"grc\" class=\"greek\">ὑπὸ τῷ κριῷ</span> <em>under the ram</em>; <span lang=\"grc\" class=\"greek\">ἐπὶ τῇ θύρᾳ</span> <em>at the door</em>. Both prepositions can take other cases with different meanings (Module 2). <strong>Always learn a preposition together with its case.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Preposition</th><th>+ gen.</th><th>+ dat.</th><th>+ acc.</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἐν</span></th><td></td><td>in, on</td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">εἰς</span></th><td></td><td></td><td>into, to</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἐκ</span> / <span lang=\"grc\" class=\"greek\">ἐξ</span></th><td>out of</td><td></td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἀπό</span></th><td>from, away from</td><td></td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">σύν</span></th><td></td><td>with</td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">πρός</span></th><td></td><td></td><td>to, toward</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ὑπό</span></th><td>(Module 2)</td><td>under (at rest)</td><td>(Module 2)</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἐπί</span></th><td>(Module 2)</td><td>on, at</td><td>(Module 2)</td></tr></tbody></table></div>\n<p><strong>3. Review chart: the three declensions at a glance.</strong> The site&#39;s Reference page builds this chart from all <code>paradigms</code> of Lessons 2, 3 and 6. Add a link here.</p>\n<p><strong>4. From Attic to Homer.</strong> The poet&#39;s Greek is the older Epic dialect. The most important differences you will see in the lines you read:</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Homer</th><th>Attic</th><th>Note</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">μευ</span></th><td><span lang=\"grc\" class=\"greek\">μου</span></td><td>older genitive of <span lang=\"grc\" class=\"greek\">ἐγώ</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἀνθρώποισι, δόλοισιν</span></th><td><span lang=\"grc\" class=\"greek\">ἀνθρώποις, δόλοις</span></td><td>dative plural in -<span lang=\"grc\" class=\"greek\">οισι(ν)</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ὁ, ἡ, τό</span> used as &quot;he, she, it&quot;</th><td>the article</td><td>Homer often has no article, or uses it as a pronoun</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">Ὀδυσεύς, Ὀδυσσῆα</span></th><td><span lang=\"grc\" class=\"greek\">Ὀδυσσεύς, Ὀδυσσέα</span></td><td>spelling varies to fit the metre</td></tr><tr><th scope=\"row\">-<span lang=\"grc\" class=\"greek\">φιν</span> (<span lang=\"grc\" class=\"greek\">βίηφιν</span>)</th><td>-<span lang=\"grc\" class=\"greek\">ᾳ</span></td><td>an old instrumental/locative ending</td></tr><tr><th scope=\"row\"><strong>hexameter</strong></th><td>prose</td><td>six rhythmic units per line; read aloud</td></tr></tbody></table></div>",
+  "exercises": [
+    {
+      "id": "m1l7-ex1",
+      "type": "match",
+      "title": "Numbers",
+      "pairs": [
+        [
+          "εἷς",
+          "1"
+        ],
+        [
+          "δύο",
+          "2"
+        ],
+        [
+          "τρεῖς",
+          "3"
+        ],
+        [
+          "τέτταρες",
+          "4"
+        ],
+        [
+          "πέντε",
+          "5"
+        ],
+        [
+          "ἕξ",
+          "6"
+        ],
+        [
+          "ἑπτά",
+          "7"
+        ],
+        [
+          "ὀκτώ",
+          "8"
+        ],
+        [
+          "ἐννέα",
+          "9"
+        ],
+        [
+          "δέκα",
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "m1l7-ex2",
+      "type": "translate_gr_en",
+      "items": [
+        {
+          "gr": "ὁ τυφλὸς Κύκλωψ ἐπὶ τῇ θύρᾳ καθίζει.",
+          "model": "The blind Cyclops sits at the door."
+        },
+        {
+          "gr": "οἱ ἄνθρωποι ὑπὸ τοῖς προβάτοις κρύπτουσιν ἑαυτούς.",
+          "model": "The men hide themselves under the sheep."
+        },
+        {
+          "gr": "τρεῖς ἑταίρους ὁρῶ.",
+          "model": "I see three companions."
+        },
+        {
+          "gr": "ὁ Ὀδυσσεὺς ἐκ τοῦ ἄντρου ἐκβαίνει καὶ πρὸς τὸ πλοῖον πορεύεται.",
+          "model": "Odysseus goes out of the cave and travels to the ship."
+        },
+        {
+          "gr": "τί ποιεῖς, ὦ Κύκλωψ; οὐδένα ὁρᾷς.",
+          "model": "What are you doing, Cyclops? You see no one."
+        },
+        {
+          "gr": "ἀλλ᾽ ὁ Ποσειδῶν τὸν Ὀδυσσέα οὐ φιλεῖ.",
+          "model": "But Poseidon does not like Odysseus."
+        }
+      ]
+    },
+    {
+      "id": "m1l7-ex3",
+      "type": "translate_en_gr",
+      "items": [
+        {
+          "en": "The Cyclops feels the ram.",
+          "accepted": [
+            "ὁ Κύκλωψ τὸν κριὸν ψηλαφᾷ."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Poseidon sees the Cyclops.",
+          "accepted": [
+            "ὁ Ποσειδῶν τὸν Κύκλωπα βλέπει."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "The companions hurry out of the cave to the ship.",
+          "accepted": [
+            "οἱ ἑταῖροι ἐκ τοῦ ἄντρου πρὸς τὸ πλοῖον σπεύδουσιν.",
+            "οἱ ἑταῖροι ἐκ τοῦ ἄντρου πρὸς τὸ πλοῖον σπεύδουσι."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l7-ex4",
+      "type": "match",
+      "title": "Homer and Attic",
+      "pairs": [
+        [
+          "μευ",
+          "μου"
+        ],
+        [
+          "ἀνθρώποισι",
+          "ἀνθρώποις"
+        ],
+        [
+          "εἴμ᾽",
+          "εἰμί"
+        ],
+        [
+          "ἠδέ",
+          "καί"
+        ]
+      ]
+    },
+    {
+      "id": "m1l7-ex5",
+      "type": "comprehension",
+      "items": [
+        {
+          "q": "How does the Cyclops try to stop the men from escaping?",
+          "a": "He feels the backs of the sheep as they leave.",
+          "must_include": [
+            "sheep"
+          ]
+        },
+        {
+          "q": "Where does Odysseus hide?",
+          "a": "Under the big ram.",
+          "must_include": [
+            "ram"
+          ]
+        },
+        {
+          "q": "What mistake does Odysseus make at the end?",
+          "a": "He shouts his real name.",
+          "must_include": [
+            "name"
+          ]
+        },
+        {
+          "q": "Who does the Cyclops ask for help?",
+          "a": "His father Poseidon.",
+          "must_include": [
+            "Poseidon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l7-ex6",
+      "type": "capstone",
+      "title": "Read the whole story at sight",
+      "instructions": "The site compiles the readings of Lessons 1–7 into one continuous text (headings removed, lines unnumbered, glosses hidden). The learner reads it aloud once, then answers 8 comprehension questions generated from the story outline below.",
+      "compile_from": [
+        "m1-l1",
+        "m1-l2",
+        "m1-l3",
+        "m1-l4",
+        "m1-l5",
+        "m1-l6",
+        "m1-l7"
+      ],
+      "outline_questions": [
+        "Where does Odysseus first find the cheeses?",
+        "Why does Odysseus order the companions to stay?",
+        "What does the Cyclops do when he sees the strangers?",
+        "What does Odysseus bring the Cyclops to drink?",
+        "What name does Odysseus give?",
+        "What do the companions do with the stake?",
+        "What do the other Cyclopes say when Polyphemus cries out?",
+        "How do the men escape from the cave?"
+      ]
+    }
+  ],
+  "homer": {
+    "ref": "Od. 9.1 and 9.39",
+    "source": "Perseus Digital Library (verify licence and attribution before publishing)",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "Τὸν δ᾽ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·"
+      },
+      {
+        "n": 39,
+        "gr": "Ἰλιόθεν με φέρων ἄνεμος Κικόνεσσι πέλασσεν,"
+      }
+    ],
+    "gloss": {
+      "τόν": "him (the article used as a pronoun)",
+      "δ᾽": "and",
+      "ἀπαμειβόμενος": "answering",
+      "προσέφη": "addressed, spoke to",
+      "πολύμητις": "of many plans, resourceful",
+      "Ἰλιόθεν": "from Ilium (Troy)",
+      "με": "me",
+      "φέρων": "carrying",
+      "ἄνεμος": "wind",
+      "Κικόνεσσι": "to the Cicones",
+      "πέλασσεν": "brought near"
+    },
+    "en": "And answering him, resourceful Odysseus said: … The wind carried me from Ilium and brought me to the Cicones.",
+    "task": "Which words are close to words you already know? Where does Homer use the article differently from Attic?"
+  },
+  "nt": {
+    "ref": "Galatians 3:20 (part)",
+    "text": "ὁ δὲ θεὸς εἷς ἐστιν.",
+    "gloss": {
+      "εἷς": "one"
+    },
+    "en": "But God is one.",
+    "note": "Which word is the number? Why is the article on θεός?",
+    "mounce_chapters": "Ch. 8 (εἰμί) — further reading",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "Poseidon's grudge",
+    "text": "Polyphemus is the son of Poseidon, the god of the sea. Odysseus could have escaped quietly, but he could not resist shouting his real name to the blind giant. Polyphemus prays that Odysseus will either never reach home, or reach it late, alone, on someone else's ship, and find trouble waiting. Poseidon hears. The next module starts in the middle of that revenge, as Odysseus tries to leave an island where a goddess is holding him.\n"
+  },
+  "mastery_html": "<p>80% on ex2, ex3; capstone read-aloud completed; Module test passed.</p>",
+  "id": "m1-l7",
+  "title": "Under the Sheep",
+  "greek_title": "Ὑπὸ τοῖς προβάτοις",
+  "est_minutes": 100,
+  "story_context": "The blind Cyclops lets his sheep out in the morning, running his hands over their backs to be sure no man leaves with them. Odysseus ties his men under the rams and clings under the biggest ram himself. Once he is safe on the ship, he cannot resist shouting his real name. The Cyclops calls on his father Poseidon. This module ends there; the next begins with Poseidon's anger.\n",
+  "odyssey_ref": "Od. 9.425–542 (approx.)",
+  "caption": {
+    "gr": "ὁ Ὀδυσσεὺς ὑπὸ τῷ κριῷ κρύπτει ἑαυτόν.",
+    "en": "Odysseus hides himself under the ram."
+  },
+  "grammar_focus": [
+    "numbers 1–10",
+    "prepositions with ὑπό and ἐπί",
+    "Homeric Greek vs Attic"
+  ],
+  "athenaze_ref": "Ch. 8 (numbers); review",
+  "mounce_ref": "Ch. 8; review"
+}

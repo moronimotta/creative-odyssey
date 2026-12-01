@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Whole Story — A Creative Odyssey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=GFS+Didot&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="voyage" data-auth="required">
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container banner-row">
+      <div>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="module.html">Module 1</a><span>/</span>The whole story</nav>
+        <h1>Read the whole story at sight</h1>
+        <p class="greek banner-greek" lang="grc">ὁ Ὀδυσσεὺς καὶ ὁ Κύκλωψ</p>
+      </div>
+      <div class="text-size" role="group" aria-label="Text size">
+        <button type="button" data-text-size="-1" aria-label="Smaller text">A−</button>
+        <button type="button" data-text-size="1" aria-label="Larger text">A+</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container narrow">
+    <section class="card">
+      <p class="muted">Every reading from Lessons 1–7, joined into one text: no numbers, no glosses, no English. Read it aloud once from start to finish. If a word stops you, keep going — the story will carry you.</p>
+      <div class="story-text" lang="grc" data-story></div>
+      <div class="lesson-pager">
+        <button type="button" class="btn btn-primary" data-mark-read>I read it aloud ✓</button>
+        <span class="muted" data-read-status></span>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.5rem">
+      <span class="eyebrow">Then answer</span>
+      <h2>Questions on the story</h2>
+      <p class="muted">Answer in English. There's no answer key here: check yourself against the story, or ask in the Agora.</p>
+      <ol class="outline-qs" data-questions></ol>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener("app:ready", async () => {
+      const lessons = await Content.allLessons();
+      const capstone = lessons.flatMap((l) => l.exercises || []).find((e) => e.type === "capstone");
+      const from = capstone?.compile_from || lessons.filter((l) => l.n > 0).map((l) => l.id);
+      const story = document.querySelector("[data-story]");
+      from.forEach((id) => {
+        const l = lessons.find((x) => x.id === id);
+        if (!l?.reading) return;
+        story.append(el("p", {}, l.reading.lines.map((line) => line.gr).join(" ")));
+      });
+      const qs = document.querySelector("[data-questions]");
+      (capstone?.outline_questions || []).forEach((q) =>
+        qs.append(el("li", {}, el("p", {}, q), el("textarea", { class: "text-input", rows: 2, "aria-label": q })))
+      );
+      const status = document.querySelector("[data-read-status]");
+      const btn = document.querySelector("[data-mark-read]");
+      const sync = () => {
+        if (Progress.lesson("m1-story").readingDone) { status.textContent = "Marked as read ✓"; btn.disabled = true; }
+      };
+      btn.addEventListener("click", () => { Progress.update("m1-story", (r) => (r.readingDone = true)); sync(); });
+      sync();
+    });
+  </script>
+</body>
+</html>

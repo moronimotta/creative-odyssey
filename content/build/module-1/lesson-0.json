@@ -1,0 +1,646 @@
+{
+  "n": 0,
+  "heading": "Letters and Sounds (Γράμματα)",
+  "alphabet": [
+    {
+      "upper": "Α",
+      "lower": "α",
+      "name": "ἄλφα",
+      "sound": "a in \"father\" (long) or \"about\" (short)",
+      "ipa": "a / aː"
+    },
+    {
+      "upper": "Β",
+      "lower": "β",
+      "name": "βῆτα",
+      "sound": "b",
+      "ipa": "b"
+    },
+    {
+      "upper": "Γ",
+      "lower": "γ",
+      "name": "γάμμα",
+      "sound": "g in \"go\"; **n** in \"sing\" before γ κ ξ χ",
+      "ipa": "g / ŋ"
+    },
+    {
+      "upper": "Δ",
+      "lower": "δ",
+      "name": "δέλτα",
+      "sound": "d",
+      "ipa": "d"
+    },
+    {
+      "upper": "Ε",
+      "lower": "ε",
+      "name": "ἒ ψιλόν",
+      "sound": "e in \"pet\" (short)",
+      "ipa": "e"
+    },
+    {
+      "upper": "Ζ",
+      "lower": "ζ",
+      "name": "ζῆτα",
+      "sound": "zd as in \"wisdom\"",
+      "ipa": "zd"
+    },
+    {
+      "upper": "Η",
+      "lower": "η",
+      "name": "ἦτα",
+      "sound": "long e as in \"fair\"",
+      "ipa": "ɛː"
+    },
+    {
+      "upper": "Θ",
+      "lower": "θ",
+      "name": "θῆτα",
+      "sound": "t with a puff of breath",
+      "ipa": "tʰ"
+    },
+    {
+      "upper": "Ι",
+      "lower": "ι",
+      "name": "ἰῶτα",
+      "sound": "i in \"pit\" (short) or \"machine\" (long)",
+      "ipa": "i / iː"
+    },
+    {
+      "upper": "Κ",
+      "lower": "κ",
+      "name": "κάππα",
+      "sound": "k",
+      "ipa": "k"
+    },
+    {
+      "upper": "Λ",
+      "lower": "λ",
+      "name": "λάμβδα",
+      "sound": "l",
+      "ipa": "l"
+    },
+    {
+      "upper": "Μ",
+      "lower": "μ",
+      "name": "μῦ",
+      "sound": "m",
+      "ipa": "m"
+    },
+    {
+      "upper": "Ν",
+      "lower": "ν",
+      "name": "νῦ",
+      "sound": "n",
+      "ipa": "n"
+    },
+    {
+      "upper": "Ξ",
+      "lower": "ξ",
+      "name": "ξῖ",
+      "sound": "x in \"box\"",
+      "ipa": "ks"
+    },
+    {
+      "upper": "Ο",
+      "lower": "ο",
+      "name": "ὂ μικρόν",
+      "sound": "o in \"off\" (short)",
+      "ipa": "o"
+    },
+    {
+      "upper": "Π",
+      "lower": "π",
+      "name": "πῖ",
+      "sound": "p",
+      "ipa": "p"
+    },
+    {
+      "upper": "Ρ",
+      "lower": "ρ",
+      "name": "ῥῶ",
+      "sound": "r (rolled)",
+      "ipa": "r"
+    },
+    {
+      "upper": "Σ",
+      "lower": "σ ς",
+      "name": "σίγμα",
+      "sound": "s in \"sun\" (ς at the end of a word)",
+      "ipa": "s"
+    },
+    {
+      "upper": "Τ",
+      "lower": "τ",
+      "name": "ταῦ",
+      "sound": "t",
+      "ipa": "t"
+    },
+    {
+      "upper": "Υ",
+      "lower": "υ",
+      "name": "ὒ ψιλόν",
+      "sound": "like French *u* / German *ü*",
+      "ipa": "y / yː"
+    },
+    {
+      "upper": "Φ",
+      "lower": "φ",
+      "name": "φῖ",
+      "sound": "p with a puff of breath",
+      "ipa": "pʰ"
+    },
+    {
+      "upper": "Χ",
+      "lower": "χ",
+      "name": "χῖ",
+      "sound": "k with a puff of breath",
+      "ipa": "kʰ"
+    },
+    {
+      "upper": "Ψ",
+      "lower": "ψ",
+      "name": "ψῖ",
+      "sound": "ps in \"lips\"",
+      "ipa": "ps"
+    },
+    {
+      "upper": "Ω",
+      "lower": "ω",
+      "name": "ὦ μέγα",
+      "sound": "long o as in \"saw\"",
+      "ipa": "ɔː"
+    }
+  ],
+  "alphabet_html": "<p>Pronunciation here is the <strong>restored classical Attic</strong> scheme (an approximation, intended to be easy and consistent). The IPA is for reference; the English hints are approximate.</p>\n<p><strong>Long and short vowels.</strong> <span lang=\"grc\" class=\"greek\">ε</span> and <span lang=\"grc\" class=\"greek\">ο</span> are always short; <span lang=\"grc\" class=\"greek\">η</span> and <span lang=\"grc\" class=\"greek\">ω</span> are always long; <span lang=\"grc\" class=\"greek\">α, ι, υ</span> can be either.</p>\n<p><strong>Diphthongs</strong> (two vowels, one syllable): <span lang=\"grc\" class=\"greek\">αι</span> (as in &quot;high&quot;), <span lang=\"grc\" class=\"greek\">ει</span> (as in &quot;they&quot;), <span lang=\"grc\" class=\"greek\">οι</span> (as in &quot;oil&quot;), <span lang=\"grc\" class=\"greek\">υι, αυ</span> (as in &quot;how&quot;), <span lang=\"grc\" class=\"greek\">ευ</span> (e + u run together), <span lang=\"grc\" class=\"greek\">ου</span> (as in &quot;moon&quot;). Note that <span lang=\"grc\" class=\"greek\">ει</span> and <span lang=\"grc\" class=\"greek\">ου</span> stand for single long vowels.</p>\n<p><strong>Iota subscript.</strong> <span lang=\"grc\" class=\"greek\">ᾳ ῃ ῳ</span> are long vowels with a small <span lang=\"grc\" class=\"greek\">ι</span> underneath. It is not pronounced in this course.</p>\n<p><strong>Breathings.</strong> Every word that begins with a vowel (or <span lang=\"grc\" class=\"greek\">ρ</span>) carries a mark: <strong>rough</strong> <span lang=\"grc\" class=\"greek\">῾</span> = an <em>h</em> sound (<span lang=\"grc\" class=\"greek\">ἑταῖρος</span> <em>hetairos</em>); <strong>smooth</strong> <span lang=\"grc\" class=\"greek\">᾿</span> = no <em>h</em> (<span lang=\"grc\" class=\"greek\">ἄνθρωπος</span>). On a diphthong the mark goes on the second vowel (<span lang=\"grc\" class=\"greek\">οὐ, εὐ</span>). Initial <span lang=\"grc\" class=\"greek\">ρ</span> always has a rough breathing: <span lang=\"grc\" class=\"greek\">ῥ</span>.</p>\n<p><strong>Accents.</strong> Acute ´, grave `, circumflex <span lang=\"grc\" class=\"greek\">῀</span>. In this course read a word with a stress on the accented syllable. Learn each word&#39;s accent as part of its spelling; the rules arrive gradually.</p>\n<p><strong>Punctuation.</strong> The Greek question mark is <strong>;</strong> and the raised dot <strong>·</strong> works like an English colon or semicolon.</p>\n<p><strong>Syllables.</strong> One vowel or diphthong per syllable. A single consonant between vowels goes with the following vowel (<span lang=\"grc\" class=\"greek\">Ὀ-δυσ-σεύς</span>: double consonants split).</p>",
+  "vocab": [
+    {
+      "gr": "Ὀδυσσεύς",
+      "en": "Odysseus",
+      "pos": "name",
+      "translit": "o-dus-SEUS",
+      "freq_tier": "extra",
+      "id": "m1-l0-v0"
+    },
+    {
+      "gr": "Κύκλωψ",
+      "en": "Cyclops",
+      "pos": "name",
+      "translit": "KÜ-klōps",
+      "freq_tier": "extra",
+      "id": "m1-l0-v1"
+    },
+    {
+      "gr": "Πολύφημος",
+      "en": "Polyphemus",
+      "pos": "name",
+      "translit": "po-LÜ-phē-mos",
+      "freq_tier": "extra",
+      "id": "m1-l0-v2"
+    },
+    {
+      "gr": "Ζεύς",
+      "en": "Zeus",
+      "pos": "name",
+      "translit": "ZDEUS",
+      "freq_tier": "extra",
+      "id": "m1-l0-v3"
+    },
+    {
+      "gr": "Ἀθηνᾶ",
+      "en": "Athena",
+      "pos": "name",
+      "translit": "a-thē-NAA",
+      "freq_tier": "extra",
+      "id": "m1-l0-v4"
+    },
+    {
+      "gr": "Ποσειδῶν",
+      "en": "Poseidon",
+      "pos": "name",
+      "translit": "po-sei-DŌN",
+      "freq_tier": "extra",
+      "id": "m1-l0-v5"
+    },
+    {
+      "gr": "Τροία",
+      "en": "Troy",
+      "pos": "name",
+      "translit": "TROI-a",
+      "freq_tier": "extra",
+      "id": "m1-l0-v6"
+    },
+    {
+      "gr": "Ἰθάκη",
+      "en": "Ithaca",
+      "pos": "name",
+      "translit": "i-THA-kē",
+      "freq_tier": "extra",
+      "id": "m1-l0-v7"
+    },
+    {
+      "gr": "Πηνελόπη",
+      "en": "Penelope",
+      "pos": "name",
+      "translit": "pē-ne-LO-pē",
+      "freq_tier": "extra",
+      "id": "m1-l0-v8"
+    },
+    {
+      "gr": "Τηλέμαχος",
+      "en": "Telemachus",
+      "pos": "name",
+      "translit": "tē-LE-ma-khos",
+      "freq_tier": "extra",
+      "id": "m1-l0-v9"
+    },
+    {
+      "gr": "Κίρκη",
+      "en": "Circe",
+      "pos": "name",
+      "translit": "KIR-kē",
+      "freq_tier": "extra",
+      "id": "m1-l0-v10"
+    },
+    {
+      "gr": "Καλυψώ",
+      "en": "Calypso",
+      "pos": "name",
+      "translit": "ka-lüp-SŌ",
+      "freq_tier": "extra",
+      "id": "m1-l0-v11"
+    },
+    {
+      "gr": "Ναυσικάα",
+      "en": "Nausicaa",
+      "pos": "name",
+      "translit": "nau-si-KA-a",
+      "freq_tier": "extra",
+      "id": "m1-l0-v12"
+    },
+    {
+      "gr": "Αἴολος",
+      "en": "Aeolus",
+      "pos": "name",
+      "translit": "AI-o-los",
+      "freq_tier": "extra",
+      "id": "m1-l0-v13"
+    },
+    {
+      "gr": "Σειρῆνες",
+      "en": "the Sirens",
+      "pos": "name",
+      "translit": "sei-RĒ-nes",
+      "freq_tier": "extra",
+      "id": "m1-l0-v14"
+    },
+    {
+      "gr": "Σκύλλα",
+      "en": "Scylla",
+      "pos": "name",
+      "translit": "SKÜL-la",
+      "freq_tier": "extra",
+      "id": "m1-l0-v15"
+    },
+    {
+      "gr": "Χάρυβδις",
+      "en": "Charybdis",
+      "pos": "name",
+      "translit": "KHA-rüb-dis",
+      "freq_tier": "extra",
+      "id": "m1-l0-v16"
+    },
+    {
+      "gr": "Ὅμηρος",
+      "en": "Homer",
+      "pos": "name",
+      "translit": "HO-mē-ros",
+      "freq_tier": "extra",
+      "id": "m1-l0-v17"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m1l0-ex1",
+      "type": "match",
+      "title": "Letter names",
+      "instructions": "Match each letter to its name. (Generated from the alphabet table: 24 pairs, shown 8 at a time.)",
+      "generate_from": "alphabet_table"
+    },
+    {
+      "id": "m1l0-ex2",
+      "type": "translate_gr_en",
+      "title": "Greek letters → English spelling",
+      "instructions": "Sound out each name and type the usual English spelling.",
+      "mode": "autograde_exact_set",
+      "items": [
+        {
+          "gr": "Ζεύς",
+          "accepted": [
+            "Zeus"
+          ]
+        },
+        {
+          "gr": "Κίρκη",
+          "accepted": [
+            "Circe",
+            "Kirke"
+          ]
+        },
+        {
+          "gr": "Ἰθάκη",
+          "accepted": [
+            "Ithaca",
+            "Ithake"
+          ]
+        },
+        {
+          "gr": "Τροία",
+          "accepted": [
+            "Troy",
+            "Troia"
+          ]
+        },
+        {
+          "gr": "Σκύλλα",
+          "accepted": [
+            "Scylla",
+            "Skylla"
+          ]
+        },
+        {
+          "gr": "Πηνελόπη",
+          "accepted": [
+            "Penelope"
+          ]
+        },
+        {
+          "gr": "Ἀθηνᾶ",
+          "accepted": [
+            "Athena",
+            "Athene"
+          ]
+        },
+        {
+          "gr": "Σειρῆνες",
+          "accepted": [
+            "Sirens",
+            "Seirenes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex3",
+      "type": "translate_en_gr",
+      "title": "English → Greek letters",
+      "instructions": "Write each name in Greek letters. Accents and breathings are optional in this exercise.",
+      "grading": "marks_optional",
+      "items": [
+        {
+          "en": "Zeus",
+          "accepted": [
+            "Ζεύς"
+          ]
+        },
+        {
+          "en": "Circe",
+          "accepted": [
+            "Κίρκη"
+          ]
+        },
+        {
+          "en": "Troy",
+          "accepted": [
+            "Τροία"
+          ]
+        },
+        {
+          "en": "Homer",
+          "accepted": [
+            "Ὅμηρος"
+          ]
+        },
+        {
+          "en": "Cyclops",
+          "accepted": [
+            "Κύκλωψ"
+          ]
+        },
+        {
+          "en": "Poseidon",
+          "accepted": [
+            "Ποσειδῶν"
+          ]
+        },
+        {
+          "en": "Calypso",
+          "accepted": [
+            "Καλυψώ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex4",
+      "type": "mcq",
+      "title": "Diphthongs and long vowels",
+      "instructions": "Which vowel pair is in the underlined part?",
+      "items": [
+        {
+          "q": "οἶνος: which diphthong?",
+          "options": [
+            "αι",
+            "οι",
+            "ου",
+            "ει"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ναῦς: which diphthong?",
+          "options": [
+            "αυ",
+            "ευ",
+            "ου",
+            "αι"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Ζεύς: which diphthong?",
+          "options": [
+            "αυ",
+            "ευ",
+            "ου",
+            "ει"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ποσειδῶν: which pair makes one long 'e' sound like 'they'?",
+          "options": [
+            "ει",
+            "οι",
+            "αι",
+            "ευ"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Αἴολος: which diphthong?",
+          "options": [
+            "αι",
+            "οι",
+            "ει",
+            "αυ"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Σειρῆνες: which pair is at the start (after Σ)?",
+          "options": [
+            "ει",
+            "αι",
+            "ου",
+            "οι"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex5",
+      "type": "mcq",
+      "title": "Count the syllables",
+      "instructions": "How many syllables? (One per vowel or diphthong.)",
+      "items": [
+        {
+          "q": "Ὀδυσσεύς",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Κύκλωψ",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἑταῖρος",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ἄνθρωπος",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ναυσικάα",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ποσειδῶν",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex6",
+      "type": "mcq",
+      "title": "Breathings",
+      "instructions": "Does the word begin with an h sound?",
+      "items": [
+        {
+          "q": "ἑταῖρος",
+          "options": [
+            "yes (rough)",
+            "no (smooth)"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἄνθρωπος",
+          "options": [
+            "yes (rough)",
+            "no (smooth)"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ὅμηρος",
+          "options": [
+            "yes (rough)",
+            "no (smooth)"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Ἰθάκη",
+          "options": [
+            "yes (rough)",
+            "no (smooth)"
+          ],
+          "a": 1
+        }
+      ]
+    }
+  ],
+  "nt": {
+    "ref": "John 1:1a",
+    "text": "Ἐν ἀρχῇ ἦν ὁ λόγος.",
+    "translit": "en ar-KHĒ ēn ho LO-gos",
+    "gloss": {
+      "ἐν": "in",
+      "ἀρχῇ": "beginning",
+      "ἦν": "was",
+      "ὁ": "the",
+      "λόγος": "word"
+    },
+    "en": "In the beginning was the Word.",
+    "task": "Sound it out. Count the syllables in ἀρχῇ. What is the mark under the η?",
+    "mounce_chapters": "Ch. 3–4 (alphabet, punctuation) — further reading",
+    "source_text": "Westcott–Hort / SBLGNT (identical here)"
+  },
+  "culture": {
+    "title": "Where the letters came from",
+    "text": "The Greeks borrowed their alphabet from the Phoenicians around 800 BC and made a brilliant change: they used some Phoenician consonant signs for vowels. The names alpha and beta come from the first two Phoenician letters, aleph and beth. Homer's poems were first made for the ear and recited from memory; they were written down, perhaps around 700 BC, once the new alphabet existed. When you learn these 24 letters you can read the same signs that the first scribes wrote.\n"
+  },
+  "mastery_html": "<p>Complete ex1–ex6 at 80%; read the 18 names aloud (or with the transliteration hidden).</p>",
+  "id": "m1-l0",
+  "title": "Letters and Sounds",
+  "greek_title": "Γράμματα",
+  "est_minutes": 60,
+  "story_context": "Before we meet Odysseus, we meet his name, and the names of the people and places in his story. You will learn to read and write them in Greek letters.\n",
+  "odyssey_ref": "Names throughout the poem",
+  "caption": {
+    "gr": "Ὀδυσσεύς",
+    "en": "Odysseus",
+    "note": "Image slot: a portrait-style vase painting of Odysseus (public domain). Student sounds out the single word."
+  }
+}
