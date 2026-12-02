@@ -1,3 +1,12 @@
 backend/*.db
 backend/*.db-*
 .DS_Store
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# local secrets (Stripe / Resend keys)
+.env
+*.env
+
+LAUNCH.md

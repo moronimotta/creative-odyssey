@@ -40,6 +40,19 @@ func (s *Server) moduleContent(c *gin.Context) {
 	c.File(path)
 }
 
+// dictionary serves the generated word list (every vocab word with its meaning and origin).
+// It is public: looking up a word shouldn't need an account.
+func (s *Server) dictionary(c *gin.Context) {
+	path := filepath.Join(s.cfg.ContentDir, "dictionary.json")
+	if _, err := os.Stat(path); err != nil {
+		errorJSON(c, http.StatusNotFound, "The dictionary hasn't been built yet. Run ruby tools/build_content.rb.")
+		return
+	}
+	c.Header("Cache-Control", "public, no-cache")
+	c.Header("Content-Type", "application/json; charset=utf-8")
+	c.File(path)
+}
+
 const maxProgressBytes = 256 << 10
 
 func (s *Server) getProgress(c *gin.Context) {

@@ -4,11 +4,14 @@
 // logged-in users, and per-user progress.
 //
 //	cd backend && go run .
+//	cd backend && go run . admin grant you@example.com   (see admin_cmd.go)
 package main
 
 import (
 	"log"
+	"net"
 	"net/http"
+	"os"
 	"time"
 
 	"creativeodyssey/config"
@@ -19,9 +22,17 @@ import (
 func main() {
 	cfg := config.Load()
 
-	database, err := db.Connect(cfg.DatabasePath)
+	database, err := db.Connect(cfg.Database)
 	if err != nil {
 		log.Fatalf("database: %v", err)
+	}
+	if db.IsPostgres(cfg.Database) {
+		log.Println("Database: Postgres (DATABASE_URL)")
+	} else {
+		log.Printf("Database: SQLite file %s", cfg.Database)
+	}
+	if len(os.Args) > 1 {
+		os.Exit(runCommand(database, os.Args[1:]))
 	}
 
 	srv := &http.Server{
@@ -32,6 +43,10 @@ func main() {
 		WriteTimeout:      30 * time.Second,
 		IdleTimeout:       120 * time.Second,
 	}
+	ln, err := net.Listen("tcp", srv.Addr)
+	if err != nil {
+		log.Fatalf("can't listen on port %s (is another copy already running?): %v", cfg.Port, err)
+	}
 	log.Printf("A Creative Odyssey listening on http://localhost:%s", cfg.Port)
-	log.Fatal(srv.ListenAndServe())
+	log.Fatal(srv.Serve(ln))
 }

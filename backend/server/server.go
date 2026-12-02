@@ -5,6 +5,7 @@ import (
 	"net/http"
 	"net/url"
 	"os"
+	"path"
 	"path/filepath"
 	"strings"
 
@@ -18,80 +19,110 @@ type Server struct {
 	db      *gorm.DB
 	cfg     config.Config
 	limiter *rateLimiter
+	// postLimiter slows down floods of forum posts (per user).
+	postLimiter *rateLimiter
+	// emailLimiter caps emails per person (confirmation resends, password resets).
+	emailLimiter *rateLimiter
+	mailer       Mailer
 }
 
 func New(database *gorm.DB, cfg config.Config) *Server {
-	return &Server{db: database, cfg: cfg, limiter: newRateLimiter(10, 15*60)}
-}
-
-// Pages that only make sense for a logged-in learner. The lesson data behind them is
-// protected by the API; redirecting here just saves a round trip.
-var protectedPages = map[string]bool{
-	"/module.html": true,
-	"/lesson.html": true,
-	"/story.html":  true,
-	"/test.html":   true,
+	var mailer Mailer = logMailer{}
+	if cfg.ResendAPIKey != "" {
+		mailer = newResendMailer(cfg.ResendAPIKey, cfg.EmailFrom)
+	}
+	return &Server{
+		db: database, cfg: cfg, mailer: mailer,
+		limiter: newRateLimiter(10, 15*60), postLimiter: newRateLimiter(20, 10*60), emailLimiter: newRateLimiter(3, 60*60),
+	}
 }
 
 func (s *Server) Router() *gin.Engine {
 	r := gin.New()
 	r.Use(gin.Logger(), gin.Recovery())
-	_ = r.SetTrustedProxies(nil) // ClientIP() = the real peer; set proxies here when deploying behind one
+	// ClientIP() feeds the rate limits, so it must be the visitor, not the hosting proxy.
+	// By default it's the direct peer (no forwarding headers believed, so they can't be spoofed).
+	r.TrustedPlatform = s.cfg.ClientIPHeader // e.g. "Fly-Client-IP": a header the host overwrites on every request
+	if err := r.SetTrustedProxies(s.cfg.TrustedProxies); err != nil {
+		log.Fatalf("TRUSTED_PROXIES: %v", err)
+	}
 
 	api := r.Group("/api", sameOriginWrites())
 	api.GET("/me", s.me)
 	api.POST("/auth/signup", s.signup)
 	api.POST("/auth/login", s.login)
 	api.POST("/auth/logout", s.logout)
+	api.POST("/auth/verify", s.verifyEmail)
+	api.POST("/auth/forgot", s.forgotPassword)
+	api.POST("/auth/reset", s.resetPassword)
+	api.GET("/dictionary", s.dictionary) // public, so anyone can look words up
+	api.GET("/donate", s.donateStatus)
+	api.POST("/donate", s.createDonation)
+	api.GET("/donate/session/:id", s.donationSession)
+	api.GET("/forum/categories", s.forumCategories)
+	api.GET("/forum/threads", s.listThreads)
+	api.GET("/forum/threads/:id", s.getThread)
 
 	authed := api.Group("", s.requireUser)
 	authed.GET("/modules/:module/:file", s.moduleContent)
 	authed.GET("/progress", s.getProgress)
 	authed.PUT("/progress", s.putProgress)
+	authed.POST("/auth/resend-verification", s.resendVerification)
+	authed.POST("/forum/threads", requireVerified, s.createThread)
+	authed.POST("/forum/threads/:id/replies", requireVerified, s.createReply)
+	authed.PUT("/forum/threads/:id", s.editThread)
+	authed.PUT("/forum/replies/:id", s.editReply)
+	authed.DELETE("/forum/threads/:id", s.deleteThread)
+	authed.DELETE("/forum/replies/:id", s.deleteReply)
+	authed.POST("/forum/libations", requireVerified, s.toggleLibation)
+	authed.POST("/forum/admin/delete", requireAdmin, s.adminDelete)
 
 	r.NoRoute(s.static)
 	return r
 }
 
-// static serves the front end. Directories are never listed.
+// static serves the built React app (frontend/dist).
+//   - real files are served as-is; Vite's hashed /assets/* are cached for a year
+//   - paths without a file extension (/module-1/lesson-3) get index.html, and React
+//     Router shows the right page (or its own "Lost at sea" page)
+//   - missing files with an extension are a real 404; directories are never listed
+//
+// Lesson data is never in dist: it is only reachable through the authenticated API.
 func (s *Server) static(c *gin.Context) {
 	p := c.Request.URL.Path
 	if strings.HasPrefix(p, "/api/") {
 		errorJSON(c, http.StatusNotFound, "not found")
 		return
 	}
-	if p == "/" {
-		p = "/index.html"
-	}
-	if protectedPages[p] {
-		if _, ok := s.currentUser(c); !ok {
-			next := strings.TrimPrefix(p, "/")
-			if q := c.Request.URL.RawQuery; q != "" {
-				next += "?" + q
-			}
-			c.Redirect(http.StatusFound, "/login.html?next="+url.QueryEscape(next))
-			return
-		}
-	}
-
 	root, err := filepath.Abs(s.cfg.FrontendDir)
 	if err != nil {
 		serverError(c, err)
 		return
 	}
-	full := filepath.Join(root, filepath.FromSlash(filepath.Clean("/"+p)))
-	info, err := os.Stat(full)
-	if err != nil || info.IsDir() {
-		page, readErr := os.ReadFile(filepath.Join(root, "404.html"))
-		if readErr != nil {
-			page = []byte("Not found")
+	clean := filepath.Clean("/" + p)
+	full := filepath.Join(root, filepath.FromSlash(clean))
+	if info, err := os.Stat(full); err == nil && !info.IsDir() {
+		if strings.HasPrefix(clean, "/assets/") {
+			c.Header("Cache-Control", "public, max-age=31536000, immutable")
+		} else {
+			c.Header("Cache-Control", "no-cache")
 		}
-		c.Data(http.StatusNotFound, "text/html; charset=utf-8", page)
+		http.ServeFile(c.Writer, c.Request, full)
 		return
 	}
-	// Always revalidate, so a deploy is picked up on the next page load.
+	if path.Ext(clean) != "" || strings.HasSuffix(p, "/") && clean != "/" {
+		c.Data(http.StatusNotFound, "text/plain; charset=utf-8", []byte("Not found"))
+		return
+	}
+	index := filepath.Join(root, "index.html")
+	if _, err := os.Stat(index); err != nil {
+		c.Data(http.StatusServiceUnavailable, "text/plain; charset=utf-8",
+			[]byte("The front end hasn't been built yet. Run: cd frontend && npm install && npm run build"))
+		return
+	}
+	// Always revalidate index.html, so a deploy is picked up on the next page load.
 	c.Header("Cache-Control", "no-cache")
-	http.ServeFile(c.Writer, c.Request, full)
+	c.File(index)
 }
 
 // sameOriginWrites is the CSRF guard for the cookie session: state-changing API calls
