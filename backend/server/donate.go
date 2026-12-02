@@ -85,7 +85,9 @@ func (s *Server) createDonation(c *gin.Context) {
 		URL string `json:"url"`
 	}
 	if err := s.stripe(http.MethodPost, "/v1/checkout/sessions", form, &session); err != nil || session.URL == "" {
-		log.Printf("ERROR stripe checkout: %v", err)
+		// Stripe's reason is in err (e.g. a bad key, a missing permission on a restricted key,
+		// or a return URL it refuses). Visitors only see the friendly message below.
+		log.Printf("ERROR stripe checkout (return URL %s): %v", s.cfg.PublicURL, err)
 		errorJSON(c, http.StatusBadGateway, "We couldn't reach the payment page just now. Please try again in a moment.")
 		return
 	}

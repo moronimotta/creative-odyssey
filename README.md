@@ -105,7 +105,7 @@ file to start fresh).
 | `FRONTEND_DIR` | `../frontend/dist` | the built React app |
 | `CONTENT_DIR` | – | lesson JSON folder; by default the copy built into the server (`backend/content`) |
 | `COOKIE_SECURE` | `false` | **set `true` in production** (HTTPS) |
-| `PUBLIC_URL` | `http://localhost:$PORT` | the site's address; Stripe sends donors back here |
+| `SITE_URL` | on Vercel: the production domain (previews: their own URL); else `http://localhost:$PORT` | the site's address for email links and Stripe's return links; logged at start-up (the old name `PUBLIC_URL` still works) |
 | `RESEND_API_KEY` | – | [Resend](https://resend.com) key for emails; when unset, emails are printed to the server log (handy locally) |
 | `EMAIL_FROM` | `A Creative Odyssey <onboarding@resend.dev>` | sender; its domain must be verified in Resend |
 | `CLIENT_IP_HEADER` | – | header your host sets with the visitor's IP (Fly.io: `Fly-Client-IP`, Cloudflare: `CF-Connecting-IP`) |
@@ -172,7 +172,7 @@ docker build -t creative-odyssey .
 On the host, set these as secrets/environment variables (never in git):
 
 - `DATABASE_URL`: the Neon **pooled** URL
-- `PUBLIC_URL=https://acreativeodyssey.com`
+- `SITE_URL=https://www.acreativeodyssey.com`
 - `RESEND_API_KEY`, `EMAIL_FROM="A Creative Odyssey <hello@acreativeodyssey.com>"`
 - `STRIPE_SECRET_KEY`: live secret or restricted key (Checkout Sessions: Write)
 - **Real visitor IPs** (rate limits need them): `CLIENT_IP_HEADER=Fly-Client-IP` on Fly.io, or `TRUSTED_PROXIES` with your
@@ -186,7 +186,7 @@ The server listens on `$PORT` (8080 in the image). Admin commands use the same b
 `vercel.json` deploys two services from this repo: **frontend** (the Vite app, public at `/`) and **backend** (the Go
 server, public at `/api/*`). The browser calls `/api/...` on the same domain, so the services never call each other and
 no bindings are needed. On Vercel the server turns on secure cookies, release mode and the visitor-IP header by itself;
-set `DATABASE_URL`, `PUBLIC_URL`, `RESEND_API_KEY`, `EMAIL_FROM` and `STRIPE_SECRET_KEY` in the project's Environment
+set `DATABASE_URL`, `SITE_URL`, `RESEND_API_KEY`, `EMAIL_FROM` and `STRIPE_SECRET_KEY` in the project's Environment
 Variables. Run admin commands from your own machine with `DATABASE_URL` pointing at the same database.
 
 On Vercel each request may start a fresh server process, so the server starts instantly: it doesn't contact the

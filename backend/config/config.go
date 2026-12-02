@@ -36,7 +36,7 @@ type Config struct {
 	ClientIPHeader string
 	TrustedProxies []string
 	// Hosts whose pages may send POST/PUT/DELETE to the API, besides the request's own Host:
-	// PUBLIC_URL's host, plus this deployment's Vercel URLs when running on Vercel.
+	// SITE_URL's host, plus this deployment's Vercel URLs when running on Vercel.
 	AllowedOrigins []string
 	// OnVercel is true when Vercel runs the server (it sets VERCEL=1).
 	OnVercel bool
@@ -51,13 +51,14 @@ func Load() Config {
 		CookieSecure: envBool("COOKIE_SECURE", onVercel()), // Vercel is always HTTPS
 		SessionTTL:   30 * 24 * time.Hour,
 	}
-	cfg.PublicURL = strings.TrimRight(env("PUBLIC_URL", "http://localhost:"+cfg.Port), "/")
-	cfg.StripeSecretKey = strings.TrimSpace(os.Getenv("STRIPE_SECRET_KEY"))
+	cfg.PublicURL = publicURL(cfg.Port)
+	log.Printf("Public URL (email links, Stripe return links): %s", cfg.PublicURL)
+	cfg.StripeSecretKey = env("STRIPE_SECRET_KEY", "")
 	cfg.StripeAPIBase = "https://api.stripe.com"
-	cfg.ResendAPIKey = strings.TrimSpace(os.Getenv("RESEND_API_KEY"))
+	cfg.ResendAPIKey = env("RESEND_API_KEY", "")
 	cfg.EmailFrom = env("EMAIL_FROM", "A Creative Odyssey <onboarding@resend.dev>")
 	cfg.OnVercel = onVercel()
-	cfg.ClientIPHeader = strings.TrimSpace(os.Getenv("CLIENT_IP_HEADER"))
+	cfg.ClientIPHeader = env("CLIENT_IP_HEADER", "")
 	if cfg.ClientIPHeader == "" && cfg.OnVercel {
 		cfg.ClientIPHeader = "X-Real-IP" // set by Vercel's edge to the visitor's IP
 	}
@@ -101,11 +102,41 @@ func Load() Config {
 	return cfg
 }
 
+// env reads a setting, forgiving how it was pasted: surrounding spaces and quotes are removed,
+// since a .env line like KEY='value' copied into a hosting dashboard keeps its quotes there.
 func env(key, fallback string) string {
-	if v := os.Getenv(key); v != "" {
-		return v
+	v := strings.TrimSpace(os.Getenv(key))
+	for len(v) >= 2 && (v[0] == '\'' && v[len(v)-1] == '\'' || v[0] == '"' && v[len(v)-1] == '"') {
+		v = strings.TrimSpace(v[1 : len(v)-1])
 	}
-	return fallback
+	if v == "" {
+		return fallback
+	}
+	return v
+}
+
+// publicURL is the site's address for links in emails and Stripe's return links.
+// SITE_URL wins (PUBLIC_URL is read too, its old name; Vercel won't let PUBLIC_* variables be
+// marked sensitive, which confused things). On Vercel without it, the production domain (or this preview's own URL)
+// is used, so links never point at localhost.
+func publicURL(port string) string {
+	if v := env("SITE_URL", env("PUBLIC_URL", "")); v != "" {
+		if !strings.Contains(v, "://") {
+			v = "https://" + v // "acreativeodyssey.com" → "https://acreativeodyssey.com"
+		}
+		return strings.TrimRight(v, "/")
+	}
+	if onVercel() {
+		if env("VERCEL_ENV", "") == "production" {
+			if h := env("VERCEL_PROJECT_PRODUCTION_URL", ""); h != "" {
+				return "https://" + h
+			}
+		}
+		if h := env("VERCEL_BRANCH_URL", env("VERCEL_URL", "")); h != "" {
+			return "https://" + h
+		}
+	}
+	return "http://localhost:" + port
 }
 
 func envBool(key string, fallback bool) bool {
