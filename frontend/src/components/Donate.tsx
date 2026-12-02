@@ -23,10 +23,13 @@ export function DonateForm({ compact = false }: { compact?: boolean }) {
   const [custom, setCustom] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);
 
-  useEffect(() => {
-    loadStatus().then(setStatus, () => setStatus({ enabled: false, test_mode: false, min_cents: 100, max_cents: 100000 }));
-  }, []);
+  const load = () => {
+    setLoadFailed(false);
+    loadStatus().then(setStatus, () => setLoadFailed(true));
+  };
+  useEffect(load, []);
 
   const dollars = preset ?? Number(custom.replace(/[^0-9.]/g, ""));
   const cents = Number.isFinite(dollars) ? Math.round(dollars * 100) : 0;
@@ -49,6 +52,15 @@ export function DonateForm({ compact = false }: { compact?: boolean }) {
   }
 
   const off = status !== null && !status.enabled;
+
+  if (loadFailed) {
+    return (
+      <div className="donate">
+        <p className="donate-note">We couldn't load the donation form just now.</p>
+        <button type="button" className="btn btn-ghost-dark btn-sm donate-submit" onClick={load}>Try again</button>
+      </div>
+    );
+  }
 
   return (
     <form className={`donate${compact ? " donate-compact" : ""}`} onSubmit={submit}>

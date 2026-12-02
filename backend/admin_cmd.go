@@ -18,12 +18,28 @@ import (
 )
 
 const usage = `Usage:
+  go run . migrate              create or update the database tables (run before deploying schema changes)
   go run . admin grant EMAIL    make an account an admin (creates the account if it doesn't exist)
   go run . admin revoke EMAIL   take admin rights away
   go run . admin list           show all admins`
 
 // runCommand handles command-line tasks instead of starting the server. Returns the exit code.
 func runCommand(database *gorm.DB, args []string) int {
+	if len(args) == 1 && args[0] == "migrate" {
+		if err := db.Migrate(database); err != nil {
+			fmt.Fprintln(os.Stderr, "error:", err)
+			return 1
+		}
+		fmt.Println("Tables are up to date.")
+		return 0
+	}
+	if args[0] == "admin" {
+		// Admin commands may be the first thing run against a fresh database.
+		if err := db.Migrate(database); err != nil {
+			fmt.Fprintln(os.Stderr, "error:", err)
+			return 1
+		}
+	}
 	if len(args) < 2 || args[0] != "admin" {
 		fmt.Fprintln(os.Stderr, usage)
 		return 2

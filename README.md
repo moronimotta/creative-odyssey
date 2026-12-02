@@ -189,7 +189,15 @@ no bindings are needed. On Vercel the server turns on secure cookies, release mo
 set `DATABASE_URL`, `PUBLIC_URL`, `RESEND_API_KEY`, `EMAIL_FROM` and `STRIPE_SECRET_KEY` in the project's Environment
 Variables. Run admin commands from your own machine with `DATABASE_URL` pointing at the same database.
 
-Rate limits are kept in memory, so on Vercel each running instance counts separately (looser limits than on one server).
+On Vercel each request may start a fresh server process, so the server starts instantly: it doesn't contact the
+database or update tables at start-up. **After changing the database models, run the migration once before deploying:**
+
+```bash
+cd backend && set -a && source .env && set +a && go run . migrate
+```
+
+Rate limits are stored in the database (`rate_hits`), so they hold across those processes. The start-up log line
+"Visitor IP: from the X-Real-IP header" confirms visitors' real IPs are used; set `CLIENT_IP_HEADER` yourself if not.
 
 ## Contributing and licences
 

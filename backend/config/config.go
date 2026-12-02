@@ -48,7 +48,7 @@ func Load() Config {
 		Database:     env("DATABASE_URL", env("DATABASE_PATH", "odyssey.db")),
 		FrontendDir:  env("FRONTEND_DIR", "../frontend/dist"),
 		ContentDir:   os.Getenv("CONTENT_DIR"),
-		CookieSecure: envBool("COOKIE_SECURE", os.Getenv("VERCEL") == "1"), // Vercel is always HTTPS
+		CookieSecure: envBool("COOKIE_SECURE", onVercel()), // Vercel is always HTTPS
 		SessionTTL:   30 * 24 * time.Hour,
 	}
 	cfg.PublicURL = strings.TrimRight(env("PUBLIC_URL", "http://localhost:"+cfg.Port), "/")
@@ -56,7 +56,7 @@ func Load() Config {
 	cfg.StripeAPIBase = "https://api.stripe.com"
 	cfg.ResendAPIKey = strings.TrimSpace(os.Getenv("RESEND_API_KEY"))
 	cfg.EmailFrom = env("EMAIL_FROM", "A Creative Odyssey <onboarding@resend.dev>")
-	cfg.OnVercel = os.Getenv("VERCEL") == "1"
+	cfg.OnVercel = onVercel()
 	cfg.ClientIPHeader = strings.TrimSpace(os.Getenv("CLIENT_IP_HEADER"))
 	if cfg.ClientIPHeader == "" && cfg.OnVercel {
 		cfg.ClientIPHeader = "X-Real-IP" // set by Vercel's edge to the visitor's IP
@@ -73,6 +73,12 @@ func Load() Config {
 		if p = strings.TrimSpace(p); p != "" {
 			cfg.TrustedProxies = append(cfg.TrustedProxies, p)
 		}
+	}
+	switch {
+	case cfg.ClientIPHeader != "":
+		log.Printf("Visitor IP: from the %s header (on Vercel: %v)", cfg.ClientIPHeader, cfg.OnVercel)
+	case len(cfg.TrustedProxies) > 0:
+		log.Printf("Visitor IP: X-Forwarded-For from trusted proxies %v", cfg.TrustedProxies)
 	}
 	if cfg.CookieSecure && cfg.ClientIPHeader == "" && len(cfg.TrustedProxies) == 0 {
 		log.Println("WARNING: neither CLIENT_IP_HEADER nor TRUSTED_PROXIES is set. Behind a hosting proxy, every visitor " +
@@ -108,4 +114,15 @@ func envBool(key string, fallback bool) bool {
 		return fallback
 	}
 	return v
+}
+
+// onVercel reports whether Vercel runs this process. Checks several of the variables Vercel sets,
+// since not every runtime gets all of them.
+func onVercel() bool {
+	for _, k := range []string{"VERCEL", "VERCEL_ENV", "VERCEL_URL", "VERCEL_REGION", "VERCEL_DEPLOYMENT_ID"} {
+		if os.Getenv(k) != "" {
+			return true
+		}
+	}
+	return false
 }

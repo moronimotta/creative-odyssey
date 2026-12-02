@@ -7,11 +7,11 @@ import (
 	"encoding/hex"
 	"errors"
 	"log"
+	mrand "math/rand/v2"
 	"net/http"
 	"net/mail"
 	"strconv"
 	"strings"
-	"sync"
 	"time"
 	"unicode/utf8"
 
@@ -234,35 +234,40 @@ func validEmail(e string) bool {
 	return err == nil && addr.Address == e
 }
 
-// rateLimiter allows `limit` attempts per key in a sliding window. In-memory, so it
-// resets on restart and is per instance — enough to slow down password guessing.
+// rateLimiter allows `limit` attempts per key per fixed window. The counts live in the
+// database (rate_hits), so they hold across restarts and across the many short-lived server
+// processes a serverless host runs. If the database can't be reached it lets the request
+// through (and logs it) rather than locking everyone out.
 type rateLimiter struct {
-	mu     sync.Mutex
+	db     *gorm.DB
+	name   string
 	limit  int
 	window time.Duration
-	hits   map[string][]time.Time
 }
 
-func newRateLimiter(limit int, windowSeconds int) *rateLimiter {
-	return &rateLimiter{limit: limit, window: time.Duration(windowSeconds) * time.Second, hits: map[string][]time.Time{}}
+func newRateLimiter(database *gorm.DB, name string, limit int, windowSeconds int) *rateLimiter {
+	return &rateLimiter{db: database, name: name, limit: limit, window: time.Duration(windowSeconds) * time.Second}
 }
 
 func (r *rateLimiter) allow(key string) bool {
-	r.mu.Lock()
-	defer r.mu.Unlock()
 	now := time.Now()
-	recent := r.hits[key][:0]
-	for _, t := range r.hits[key] {
-		if now.Sub(t) < r.window {
-			recent = append(recent, t)
-		}
+	start := now.Unix() / int64(r.window.Seconds())
+	bucket := r.name + ":" + key
+	if len(bucket) > 200 {
+		bucket = bucket[:200]
 	}
-	if len(recent) >= r.limit {
-		r.hits[key] = recent
-		return false
+	var hits int
+	err := r.db.Raw(`INSERT INTO rate_hits (bucket, window_start, hits, expires_at) VALUES (?, ?, 1, ?)
+		ON CONFLICT (bucket, window_start) DO UPDATE SET hits = rate_hits.hits + 1
+		RETURNING hits`, bucket, start, now.Add(2*r.window)).Scan(&hits).Error
+	if err != nil {
+		log.Printf("ERROR rate limit %s: %v", r.name, err)
+		return true
 	}
-	r.hits[key] = append(recent, now)
-	return true
+	if mrand.IntN(100) == 0 { // now and then, tidy old windows
+		r.db.Where("expires_at < ?", now).Delete(&db.RateHit{})
+	}
+	return hits <= r.limit
 }
 
 // POST /api/auth/verify {token}: the link from the confirmation email.

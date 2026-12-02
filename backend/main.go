@@ -5,6 +5,7 @@
 //
 //	cd backend && go run .
 //	cd backend && go run . admin grant you@example.com   (see admin_cmd.go)
+//	cd backend && go run . migrate                       (create/update tables; needed before deploying schema changes to Vercel)
 package main
 
 import (
@@ -27,7 +28,17 @@ func main() {
 		gin.SetMode(gin.ReleaseMode)
 	}
 
-	database, err := db.Connect(cfg.Database)
+	// On Vercel every request may start a fresh process, so start-up must be instant: don't contact
+	// the database (Neon may be asleep) or re-check the tables. Run `go run . migrate` after schema changes.
+	migrate := !cfg.OnVercel || os.Getenv("MIGRATE_ON_START") == "true"
+	if len(os.Args) > 1 {
+		migrate = false // commands decide for themselves
+	}
+	open := db.Open
+	if migrate {
+		open = db.Connect
+	}
+	database, err := open(cfg.Database)
 	if err != nil {
 		log.Fatalf("database: %v", err)
 	}
