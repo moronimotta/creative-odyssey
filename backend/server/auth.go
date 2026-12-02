@@ -6,8 +6,10 @@ import (
 	"encoding/base64"
 	"encoding/hex"
 	"errors"
+	"log"
 	"net/http"
 	"net/mail"
+	"strconv"
 	"strings"
 	"sync"
 	"time"
@@ -23,12 +25,16 @@ import (
 const sessionCookie = "co_session"
 
 type userJSON struct {
-	ID    uint   `json:"id"`
-	Name  string `json:"name"`
-	Email string `json:"email"`
+	ID            uint   `json:"id"`
+	Name          string `json:"name"`
+	Email         string `json:"email"`
+	IsAdmin       bool   `json:"is_admin"`
+	EmailVerified bool   `json:"email_verified"`
 }
 
-func toJSON(u db.User) userJSON { return userJSON{ID: u.ID, Name: u.Name, Email: u.Email} }
+func toJSON(u db.User) userJSON {
+	return userJSON{ID: u.ID, Name: u.Name, Email: u.Email, IsAdmin: u.IsAdmin, EmailVerified: u.EmailVerifiedAt != nil}
+}
 
 type credentials struct {
 	Name     string `json:"name"`
@@ -83,6 +89,10 @@ func (s *Server) signup(c *gin.Context) {
 		}
 		serverError(c, err)
 		return
+	}
+	// The account works right away; the confirmation email unlocks posting in the Agora.
+	if err := s.sendVerification(s.db, user); err != nil {
+		log.Printf("ERROR verification email for user %d: %v", user.ID, err)
 	}
 	if err := s.startSession(c, user.ID); err != nil {
 		serverError(c, err)
@@ -156,6 +166,15 @@ func (s *Server) requireUser(c *gin.Context) {
 		return
 	}
 	c.Set("user", user)
+	c.Next()
+}
+
+// requireAdmin runs after requireUser and allows only admins.
+func requireAdmin(c *gin.Context) {
+	if !c.MustGet("user").(db.User).IsAdmin {
+		errorJSON(c, http.StatusForbidden, "Only admins can do that.")
+		return
+	}
 	c.Next()
 }
 
@@ -244,4 +263,140 @@ func (r *rateLimiter) allow(key string) bool {
 	}
 	r.hits[key] = append(recent, now)
 	return true
+}
+
+// POST /api/auth/verify {token}: the link from the confirmation email.
+// A POST (made by the /verify-email page) rather than a GET, so mail scanners that
+// open links can't use up the token.
+func (s *Server) verifyEmail(c *gin.Context) {
+	var req struct {
+		Token string `json:"token"`
+	}
+	_ = c.ShouldBindJSON(&req)
+	var user db.User
+	ok := false
+	err := s.db.Transaction(func(tx *gorm.DB) error {
+		user, ok = useEmailToken(tx, req.Token, purposeVerify)
+		if !ok || user.EmailVerifiedAt != nil {
+			return nil
+		}
+		now := time.Now()
+		user.EmailVerifiedAt = &now
+		return tx.Model(&db.User{}).Where("id = ?", user.ID).Update("email_verified_at", now).Error
+	})
+	if err != nil {
+		serverError(c, err)
+		return
+	}
+	if !ok {
+		errorJSON(c, http.StatusBadRequest, "This confirmation link has expired or was already used. Log in and ask for a new one.")
+		return
+	}
+	c.JSON(http.StatusOK, gin.H{"user": toJSON(user)})
+}
+
+// POST /api/auth/resend-verification: a fresh confirmation email (logged-in users).
+func (s *Server) resendVerification(c *gin.Context) {
+	user := c.MustGet("user").(db.User)
+	if user.EmailVerifiedAt != nil {
+		c.JSON(http.StatusOK, gin.H{"user": toJSON(user)})
+		return
+	}
+	if !s.emailLimiter.allow("verify:" + strconv.FormatUint(uint64(user.ID), 10)) {
+		errorJSON(c, http.StatusTooManyRequests, "We've sent a few emails already. Please check your spam folder, or try again in an hour.")
+		return
+	}
+	if err := s.sendVerification(s.db, user); err != nil {
+		serverError(c, err)
+		return
+	}
+	c.Status(http.StatusNoContent)
+}
+
+// POST /api/auth/forgot {email}: emails a reset link if the account exists.
+// The answer is the same either way, so it can't be used to find out who has an account.
+func (s *Server) forgotPassword(c *gin.Context) {
+	var req struct {
+		Email string `json:"email"`
+	}
+	_ = c.ShouldBindJSON(&req)
+	email := normaliseEmail(req.Email)
+	if !validEmail(email) {
+		errorJSON(c, http.StatusBadRequest, "Please enter a valid email address.")
+		return
+	}
+	if !s.limiter.allow("forgot:"+c.ClientIP()) || !s.emailLimiter.allow("forgot:"+email) {
+		errorJSON(c, http.StatusTooManyRequests, "Too many attempts. Please wait a while and try again.")
+		return
+	}
+	var user db.User
+	if err := s.db.Where("email = ?", email).First(&user).Error; err == nil {
+		if err := s.sendPasswordReset(s.db, user); err != nil {
+			log.Printf("ERROR reset email for user %d: %v", user.ID, err)
+		}
+	}
+	c.JSON(http.StatusOK, gin.H{"message": "If an account uses that email, a reset link is on its way. It works for 1 hour."})
+}
+
+// POST /api/auth/reset {token, password}: sets a new password, signs out every other
+// device, and logs this browser in. It also confirms the email (the link proved it).
+func (s *Server) resetPassword(c *gin.Context) {
+	if !s.limiter.allow("reset:" + c.ClientIP()) {
+		errorJSON(c, http.StatusTooManyRequests, "Too many attempts. Please wait a few minutes and try again.")
+		return
+	}
+	var req struct {
+		Token    string `json:"token"`
+		Password string `json:"password"`
+	}
+	_ = c.ShouldBindJSON(&req)
+	if len(req.Password) < 8 || len(req.Password) > 72 {
+		errorJSON(c, http.StatusBadRequest, "Your password needs 8 to 72 characters.")
+		return
+	}
+	hash, err := bcrypt.GenerateFromPassword([]byte(req.Password), bcrypt.DefaultCost)
+	if err != nil {
+		serverError(c, err)
+		return
+	}
+	var user db.User
+	ok := false
+	err = s.db.Transaction(func(tx *gorm.DB) error {
+		user, ok = useEmailToken(tx, req.Token, purposeReset)
+		if !ok {
+			return nil
+		}
+		now := time.Now()
+		updates := map[string]any{"password_hash": string(hash)}
+		if user.EmailVerifiedAt == nil {
+			updates["email_verified_at"] = now
+			user.EmailVerifiedAt = &now
+		}
+		if err := tx.Model(&db.User{}).Where("id = ?", user.ID).Updates(updates).Error; err != nil {
+			return err
+		}
+		return tx.Where("user_id = ?", user.ID).Delete(&db.Session{}).Error
+	})
+	if err != nil {
+		serverError(c, err)
+		return
+	}
+	if !ok {
+		errorJSON(c, http.StatusBadRequest, "This reset link has expired or was already used. Ask for a new one.")
+		return
+	}
+	if err := s.startSession(c, user.ID); err != nil {
+		serverError(c, err)
+		return
+	}
+	c.JSON(http.StatusOK, gin.H{"user": toJSON(user)})
+}
+
+// requireVerified runs after requireUser: posting in the Agora needs a confirmed email.
+func requireVerified(c *gin.Context) {
+	if c.MustGet("user").(db.User).EmailVerifiedAt == nil {
+		errorJSON(c, http.StatusForbidden, "Please confirm your email address first. We sent you a link when you signed up.")
+		return
+	}
+	c.Next()
 }

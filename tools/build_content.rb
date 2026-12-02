@@ -174,3 +174,39 @@ lessons.each do |l|
   ex = (l["exercises"] || []).size
   puts "  lesson #{l['n']}: #{l['title']} — vocab #{(l['vocab'] || []).size}, reading #{(l.dig('reading', 'lines') || []).size} lines, exercises #{ex}"
 end
+
+# ---------- dictionary (public): every vocab word, merged across lessons, with its origin ----------
+
+ORIGINS = YAML.safe_load(File.read(File.join(ROOT, "content", "dictionary-origins.yaml"), encoding: "UTF-8")) || {}
+
+# "ὁ ἑταῖρος, -ου" → "ἑταῖρος";  "ἔξω (+ gen.)" → "ἔξω";  "τίς; τί;" → "τίς"
+def headword(v)
+  s = (v["lemma"] || v["gr"]).sub(/\A(?:ὁ \/ ἡ|ὁ|ἡ|τὸ|οἱ)\s+/, "")
+  s.split(/[,;\/(]| \+/).first.strip
+end
+
+entries = {}
+lessons.each do |l|
+  (l["vocab"] || []).each do |v|
+    hw = headword(v)
+    e = entries[hw] ||= { "id" => hw, "headword" => hw, "lessons" => [] }
+    e["lessons"] |= [l["n"]]
+    # Keep the fullest dictionary form and gloss (later lessons add the genitive etc.).
+    e["forms"] = v["gr"] if e["forms"].nil? || v["gr"].length > e["forms"].length
+    e["en"] = v["en"] if e["en"].nil? || v["en"].length > e["en"].length
+    %w[pos gender note].each { |k| e[k] ||= v[k] if v[k] }
+    e["pos"] = v["pos"] if e["pos"] == "name" && v["pos"] == "n"
+  end
+end
+
+missing = entries.keys - ORIGINS.keys
+warn "Dictionary: no origin written for #{missing.join(', ')}" unless missing.empty?
+entries.each_value do |e|
+  o = ORIGINS[e["headword"]] or next
+  e["origin"] = o["origin"]
+  e["english"] = o["english"] || []
+end
+
+DICT = File.join(ROOT, "content", "build", "dictionary.json")
+File.write(DICT, JSON.pretty_generate(entries.values))
+puts "Dictionary: #{entries.size} headwords → #{DICT}"

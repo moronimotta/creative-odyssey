@@ -1,0 +1,496 @@
+# Word origins for the dictionary page.
+#
+# Keyed by headword: the verb's lemma, or the noun/adjective without its article
+# (tools/build_content.rb shows any headword that has no entry here).
+#   origin:  where the word comes from (short, plain English)
+#   english: English words that come from it
+#
+# Etymologies marked "uncertain" are honestly uncertain. Proofread before public release.
+
+# ---- names ----
+"Ὀδυσσεύς":
+  origin: Uncertain, probably older than Greek. Homer links it to ὀδύσσομαι “to be angry at, to hate” (Odyssey 19.407). The Latin form Ulixes gives English “Ulysses”.
+  english: [odyssey, Ulysses]
+"Κύκλωψ":
+  origin: κύκλος “circle, wheel” + ὤψ “eye, face”, so “round-eye”.
+  english: [cyclops, cyclopean, cycle, bicycle, optic]
+"Πολύφημος":
+  origin: πολύς “much” + φήμη “speech, report, fame”, so “much talked of, famous” (or “many-voiced”).
+  english: [polyphony, fame]
+"Ζεύς":
+  origin: From Proto-Indo-European *dyēus “sky, daylight” (genitive Διός). Related to Latin Iuppiter (“sky father”) and diēs “day”.
+  english: [Jupiter, Jovian]
+"Ἀθηνᾶ":
+  origin: Unknown, probably older than Greek. Closely tied to the city Ἀθῆναι, Athens.
+  english: [Athens, athenaeum]
+"Ποσειδῶν":
+  origin: Uncertain. Often explained as πόσις “lord, husband” + Δᾶ, an old word for earth, so “husband of the earth”. Already in Mycenaean as po-se-da-o.
+  english: [Poseidon]
+"Τροία":
+  origin: Named after the legendary king Tros (Τρώς).
+  english: [Trojan]
+"Ἰθάκη":
+  origin: Unknown; an old place name from before Greek.
+  english: [Ithaca]
+"Πηνελόπη":
+  origin: Uncertain. Ancient writers linked it to πηνέλοψ, a kind of duck; others to πήνη “thread on a bobbin”, fitting for the weaver.
+  english: [Penelope]
+"Τηλέμαχος":
+  origin: τῆλε “far away” + μάχη “battle”, so “fighting far off”, probably a nod to his father at Troy.
+  english: [telephone, telescope, television]
+"Κίρκη":
+  origin: Possibly from κίρκος “hawk”, a word that also meant “ring”.
+  english: [Circe]
+"Καλυψώ":
+  origin: From καλύπτω “to cover, to hide”, so “she who conceals”.
+  english: [apocalypse, eucalyptus]
+"Ναυσικάα":
+  origin: The first part is ναῦς “ship”; the second part is debated.
+  english: [nautical]
+"Αἴολος":
+  origin: From αἰόλος “quick-moving, shifting, many-coloured”, fitting for the keeper of the winds.
+  english: [aeolian]
+"Σειρῆνες":
+  origin: Uncertain. Sometimes linked to σειρά “cord, rope”, as if “those who bind”.
+  english: [siren]
+"Σκύλλα":
+  origin: Often linked to σκύλαξ “puppy”; Homer says her voice sounds like a young dog's.
+  english: [“between Scylla and Charybdis”]
+"Χάρυβδις":
+  origin: Unknown, probably older than Greek.
+  english: [“between Scylla and Charybdis”]
+"Ὅμηρος":
+  origin: As a common noun, ὅμηρος means “hostage, pledge”. How the poet got the name is debated.
+  english: [Homeric]
+"Ἀχαιοί":
+  origin: One of Homer's names for the Greeks, along with Danaans and Argives. Hittite texts probably call them Ahhiyawa.
+  english: [Achaean]
+
+# ---- verbs ----
+"ἄγω":
+  origin: Proto-Indo-European *h₂eǵ- “to drive”; same root as Latin agō “drive, do”.
+  english: [pedagogue, synagogue, demagogue, agent]
+"βλέπω":
+  origin: Uncertain; no sure relatives outside Greek. Still the everyday word for “see” in Modern Greek.
+  english: [ablepsia]
+"ἔχω":
+  origin: Proto-Indo-European *seǵʰ- “to hold”. The lost s shows up as the rough breathing of the future ἕξω.
+  english: [epoch, scheme, hectic]
+"εὑρίσκω":
+  origin: Root εὑρ-. Its perfect εὕρηκα “I have found (it)!” is what Archimedes is said to have shouted.
+  english: [eureka, heuristic]
+"ἐσθίω":
+  origin: Proto-Indo-European *h₁ed- “to eat”, the same root as English “eat” and Latin edō. Its aorist ἔφαγον gives the -phag- words.
+  english: [esophagus, sarcophagus]
+"πίνω":
+  origin: Proto-Indo-European *peh₃- “to drink”. The root πο- appears in συμπόσιον “a drinking together”.
+  english: [symposium, potion]
+"φέρω":
+  origin: Proto-Indo-European *bʰer- “to carry”, the same root as English “bear” and Latin ferō.
+  english: [metaphor, euphoria, phosphorus, Christopher]
+"χαίρω":
+  origin: Related to χάρις “grace, favour”. Its imperative χαῖρε is the everyday Greek greeting.
+  english: [charisma, Eucharist]
+"εἰμί":
+  origin: Proto-Indo-European *h₁es- “to be”, the same root as English “is” and Latin est. Its participle ὤν, ὄντος gives “onto-”.
+  english: [ontology]
+"ἀκούω":
+  origin: Related to ἀκοή “hearing”.
+  english: [acoustic, acoustics]
+"λέγω":
+  origin: Proto-Indo-European *leǵ- “to gather, pick out”; Latin legō “gather, read”. Related to λόγος “word, reason” and λέξις “speech”.
+  english: [logic, dialogue, lexicon, -logy]
+"μένω":
+  origin: Proto-Indo-European *men- “to stay”; Latin maneō.
+  english: [remain, permanent]
+"σπεύδω":
+  origin: Related to σπουδή “haste, zeal, seriousness”.
+  english: []
+"κελεύω":
+  origin: Related to κέλομαι “to urge on, command”.
+  english: []
+"εἰσβαίνω":
+  origin: εἰς “into” + βαίνω “to step, go”. βαίνω comes from Proto-Indo-European *gʷem-, the same root as English “come” and Latin veniō.
+  english: [basis, acrobat]
+"ἐκβαίνω":
+  origin: ἐκ “out of” + βαίνω “to step, go”.
+  english: [basis]
+"φράττω":
+  origin: Root φραγ-, as in φραγμός “fence”.
+  english: [diaphragm]
+"ὁράω":
+  origin: Proto-Indo-European *wer- “to watch out for”, the same root as English “ward” and “wary”. Its noun ὅραμα means “sight, vision”.
+  english: [panorama]
+"ποιέω":
+  origin: Root ποιε- “make”; ποίημα “something made”, ποιητής “maker, poet”.
+  english: [poem, poet, onomatopoeia]
+"φιλέω":
+  origin: From φίλος “dear, friend”.
+  english: [philosophy, philanthropy, Philadelphia, bibliophile]
+"καλέω":
+  origin: Proto-Indo-European *kelh₁- “to call”. ἐκκλησία, “those called out”, is an assembly, and in the New Testament the church.
+  english: [ecclesiastical, Paraclete]
+"σκοπέω":
+  origin: Root σκεπ-/σκοπ- “look”; σκοπός “watcher, target”, ἐπίσκοπος “overseer”.
+  english: [telescope, microscope, scope, skeptic, bishop]
+"τιμάω":
+  origin: From τιμή “honour, worth, price”.
+  english: [Timothy, timocracy]
+"νικάω":
+  origin: From νίκη “victory”.
+  english: [Nike, Nicholas, Nicaea]
+"ἐρωτάω":
+  origin: Related to ἔρομαι “to ask”. Not related to ἔρως “love”, despite the look.
+  english: [erotetic]
+"βοάω":
+  origin: From βοή “a shout”, probably imitating the sound.
+  english: []
+"γελάω":
+  origin: From γέλως “laughter”.
+  english: [gelotology]
+"λαμβάνω":
+  origin: Root λαβ-/ληβ-; λῆμμα “something taken”, συλλαβή “what is taken together”, ἐπίληψις “a seizure”.
+  english: [lemma, dilemma, syllable, epilepsy]
+"κλαίω":
+  origin: Root κλαF- (with the lost letter digamma).
+  english: []
+"ἔρχομαι":
+  origin: Its other tenses come from different roots (aorist ἦλθον). The root ἐλυθ- gives προσήλυτος “one who has come over”.
+  english: [proselyte]
+"δέχομαι":
+  origin: Proto-Indo-European *deḱ- “to take, accept”. συνεκδοχή is “understanding one thing with another”.
+  english: [synecdoche]
+"μάχομαι":
+  origin: From μάχη “battle”.
+  english: [Telemachus, Andromache, logomachy]
+"πορεύομαι":
+  origin: From πόρος “passage, way”; Proto-Indo-European *per- “to cross over”, the same root as English “fare” and “ferry”. ἔμπορος is a traveller or merchant.
+  english: [pore, emporium]
+"ἥδομαι":
+  origin: Related to ἡδύς “sweet” and ἡδονή “pleasure”; Proto-Indo-European *sweh₂d-, the same root as English “sweet”.
+  english: [hedonism]
+"φοβέομαι":
+  origin: From φόβος, which in Homer means “panic, flight” and later “fear”.
+  english: [phobia, claustrophobia]
+"γίγνομαι":
+  origin: Proto-Indo-European *ǵenh₁- “to be born, beget”; Latin gignō and genus. γένεσις means “origin, birth”.
+  english: [genesis, genealogy, gene]
+"βούλομαι":
+  origin: Related to βουλή “plan, will, council”. The Athenian council was the Βουλή.
+  english: [abulia]
+"παρασκευάζομαι":
+  origin: παρά “beside” + σκευάζω “to equip” (σκεῦος “equipment, vessel”). παρασκευή, “preparation day”, is the day before the Sabbath in the Gospels (Mark 15:42) and still the Greek word for Friday.
+  english: []
+"καθεύδω":
+  origin: κατά “down” + εὕδω “to sleep”.
+  english: []
+"βλάπτω":
+  origin: Uncertain. Possibly the first part of βλασφημία “speaking harm”, but that is disputed.
+  english: [blasphemy (possibly)]
+"ἐμβάλλω":
+  origin: ἐν “in” + βάλλω “to throw”. ἔμβλημα is “something put in”; διάβολος, from διαβάλλω, is a slanderer.
+  english: [emblem, symbol, problem, ballistics, devil]
+"θερμαίνω":
+  origin: From θερμός “hot”.
+  english: [thermal, thermometer, thermos]
+"καθίζω":
+  origin: κατά “down” + ἵζω “to sit”; Proto-Indo-European *sed-, the same root as English “sit”. καθέδρα is a seat.
+  english: [cathedral]
+"ἐξάγω":
+  origin: ἐκ “out of” + ἄγω “to lead”.
+  english: []
+"ψηλαφάω":
+  origin: Uncertain. In the New Testament, “that they might feel after him” (Acts 17:27), “handle me and see” (Luke 24:39).
+  english: []
+"κρύπτω":
+  origin: Root κρυφ-/κρυβ-; κρυπτός “hidden”.
+  english: [crypt, cryptic, cryptography, Apocrypha]
+"κολάζω":
+  origin: From κόλος “docked, cut short”, so first “to prune, check”, then “to punish”. Compare κόλασις (Matthew 25:46).
+  english: []
+
+# ---- nouns ----
+"ἄνθρωπος":
+  origin: Uncertain. Ancient writers guessed at fanciful explanations; no one is sure.
+  english: [anthropology, philanthropy, misanthrope]
+"ἑταῖρος":
+  origin: Probably related to ἔτης “kinsman, clansman”.
+  english: [hetaera]
+"λίθος":
+  origin: Unknown.
+  english: [monolith, lithography, Neolithic]
+"οἶνος":
+  origin: Originally ϝοῖνος (with digamma), related to Latin vīnum and English “wine”, probably borrowed from a Mediterranean language.
+  english: [oenology, oenophile]
+"τυρός":
+  origin: Uncertain. βούτυρον “cow-cheese” went through Latin butyrum into English.
+  english: [butter, butyric]
+"ἄντρον":
+  origin: Uncertain.
+  english: [antrum]
+"δῶρον":
+  origin: From the root of δίδωμι “to give”; Proto-Indo-European *deh₃-, as in Latin dōnum.
+  english: [Dorothy, Theodore]
+"πλοῖον":
+  origin: From πλέω “to sail”; Proto-Indo-European *plew- “to float, flow”, the same root as English “flow” and “fleet”.
+  english: []
+"πρόβατον":
+  origin: πρό “forward” + the root of βαίνω “to step”, so “the animal that walks forward”, livestock on the move. John 5:2 mentions the Sheep Gate (ἡ προβατική).
+  english: [probatic]
+"θεός":
+  origin: Debated. Not related to Latin deus, despite the resemblance.
+  english: [theology, atheist, enthusiasm, Theodore]
+"ξένος":
+  origin: Uncertain. ξενία, the bond between guest and host, is what the Cyclops violates.
+  english: [xenophobia, xenon]
+"φίλος":
+  origin: Uncertain.
+  english: [philosophy, philanthropy, bibliophile]
+"ἀγρός":
+  origin: Proto-Indo-European *h₂éǵros “field”; Latin ager and English “acre”.
+  english: [agronomy, agriculture]
+"οἶκος":
+  origin: Originally ϝοῖκος; Proto-Indo-European *weyḱ- “settlement”, as in Latin vīcus. οἰκονομία is household management; οἰκουμένη is the inhabited world.
+  english: [economy, ecology, ecumenical]
+"ἡμέρα":
+  origin: Uncertain. ἐφήμερος means “lasting a day”.
+  english: [ephemeral]
+"ἑσπέρα":
+  origin: Proto-Indo-European *wesperos “evening”, the same root as Latin vesper.
+  english: [vespers, Hesperides, Hesperus]
+"θύρα":
+  origin: Proto-Indo-European *dʰwer-, the same root as English “door” and Latin forēs. θυρεός, a door-shaped shield, gives “thyroid”.
+  english: [thyroid]
+"χώρα":
+  origin: Uncertain. ἀναχωρέω “to withdraw (into the country)” gives ἀναχωρητής, a hermit.
+  english: [anchorite]
+"γῆ":
+  origin: Uncertain. γεωργός “earth-worker” is a farmer.
+  english: [geography, geology, geometry, George]
+"φωνή":
+  origin: From the root φα-/φη- “to speak, say”.
+  english: [phone, telephone, symphony, phonetics]
+"νῆσος":
+  origin: Uncertain. Πελοπόννησος is “the island of Pelops”.
+  english: [Peloponnese, Polynesia, Indonesia]
+"ναύτης":
+  origin: From ναῦς “ship”.
+  english: [nautical, astronaut, Argonaut]
+"μοχλός":
+  origin: Uncertain; any bar or lever.
+  english: []
+"ἀνήρ":
+  origin: Proto-Indo-European *h₂nḗr “man”. Ἀνδρέας means “manly”.
+  english: [android, polyandry, Andrew, philanderer]
+"πατήρ":
+  origin: Proto-Indo-European *ph₂tḗr, the same root as English “father” and Latin pater.
+  english: [patriarch, patriot, patronymic]
+"μήτηρ":
+  origin: Proto-Indo-European *méh₂tēr, the same root as English “mother” and Latin māter. μητρόπολις is a mother city.
+  english: [metropolis]
+"παῖς":
+  origin: Uncertain. παιδεία is education; παιδαγωγός was the slave who walked a boy to school.
+  english: [pediatrics, pedagogue, encyclopedia]
+"νύξ":
+  origin: Proto-Indo-European *nókʷts, the same root as English “night” and Latin nox.
+  english: [nyctophobia]
+"ὄνομα":
+  origin: Proto-Indo-European *h₁nómn̥, the same root as English “name” and Latin nōmen.
+  english: [onomatopoeia, anonymous, synonym, pseudonym]
+"πῦρ":
+  origin: Proto-Indo-European *péh₂wr̥, the same root as English “fire”.
+  english: [pyre, pyromaniac, pyrotechnics]
+"χείρ":
+  origin: Uncertain. χειρουργία, “handiwork”, gives “surgery”.
+  english: [surgery, chiropractor]
+"ναῦς":
+  origin: Proto-Indo-European *neh₂us “boat”; Latin nāvis. ναυσία, seasickness, gives “nausea”.
+  english: [nautical, nausea, navy]
+"ὀφθαλμός":
+  origin: Built on the root ὀπ- “see”, as in ὤψ “eye” and ὄψομαι “I will see”.
+  english: [ophthalmology]
+"κριός":
+  origin: Uncertain.
+  english: []
+
+# ---- adjectives ----
+"μέγας":
+  origin: Proto-Indo-European *meǵh₂- “great”, the same root as Latin magnus and English “much”.
+  english: [megaphone, megalith, megalomania]
+"ἰσχυρός":
+  origin: From ἰσχύς “strength”.
+  english: []
+"κακός":
+  origin: Uncertain.
+  english: [cacophony]
+"καλός":
+  origin: Uncertain. καλλιγραφία is beautiful writing; a kaleidoscope shows “beautiful forms”.
+  english: [calligraphy, kaleidoscope]
+"ἀγαθός":
+  origin: Uncertain.
+  english: [Agatha]
+"σοφός":
+  origin: Uncertain. σοφία is wisdom.
+  english: [philosophy, sophisticated, sophomore, Sophia]
+"μικρός":
+  origin: Uncertain; older form σμικρός.
+  english: [microscope, microbe, micro-]
+"πολύς":
+  origin: Proto-Indo-European *pelh₁- “to fill”, the same root as English “full” and Latin plūs.
+  english: [polygon, polytheism, poly-]
+"μακρός":
+  origin: Proto-Indo-European *meh₂ḱ- “long, thin”; Latin macer.
+  english: [macro-, macron, macrobiotic]
+"ἄλλος":
+  origin: Proto-Indo-European *h₂élyos “other”, the same root as Latin alius and English “else”.
+  english: [allegory, allergy]
+"τυφλός":
+  origin: Probably related to τῦφος “smoke, mist”, so “befogged”.
+  english: [typhlology]
+
+# ---- pronouns ----
+"ἐγώ":
+  origin: Proto-Indo-European *eǵ-, the same root as Latin ego and English “I”.
+  english: [ego, egotism]
+"σύ":
+  origin: Proto-Indo-European *tú, the same root as Latin tū and English “thou”.
+  english: []
+"ἡμεῖς":
+  origin: Inherited from Proto-Indo-European plural pronouns.
+  english: []
+"ὑμεῖς":
+  origin: Inherited from Proto-Indo-European plural pronouns.
+  english: []
+"τίς":
+  origin: Proto-Indo-European *kʷis “who?”, the same root as Latin quis.
+  english: []
+"τις":
+  origin: The unaccented (enclitic) partner of τίς “who?”.
+  english: []
+"αὐτός":
+  origin: Uncertain. αὐτοψία is “seeing for oneself”.
+  english: [autograph, automatic, autonomy, autopsy]
+"οὐδείς":
+  origin: οὐδέ “not even” + εἷς “one”, so “not even one”.
+  english: []
+"ἐμαυτόν":
+  origin: ἐμέ “me” + αὐτόν “self”; likewise σε-αυτόν and ἑ-αυτόν.
+  english: []
+
+# ---- numbers ----
+"δύο":
+  origin: Proto-Indo-European *dwóh₁, the same root as English “two” and Latin duo.
+  english: [dyad]
+"εἷς":
+  origin: Proto-Indo-European *sem- “one”, the same root as English “same”. ὑφ’ ἕν “under one” gives “hyphen”.
+  english: [hyphen, henotheism]
+"τρεῖς":
+  origin: Proto-Indo-European *tréyes, the same root as English “three” and Latin trēs.
+  english: [tripod, trilogy]
+"τέτταρες":
+  origin: Proto-Indo-European *kʷetwóres, the same root as English “four” and Latin quattuor.
+  english: [tetrahedron, tetrarch, Tetragrammaton]
+"πέντε":
+  origin: Proto-Indo-European *pénkʷe, the same root as English “five”. πεντηκοστή is “the fiftieth (day)”.
+  english: [pentagon, Pentateuch, Pentecost]
+"ἕξ":
+  origin: Proto-Indo-European *swéḱs, the same root as English “six”. Homer's metre is the six-foot hexameter.
+  english: [hexagon, hexameter]
+"ἑπτά":
+  origin: Proto-Indo-European *septḿ̥, the same root as English “seven” and Latin septem.
+  english: [heptagon, heptathlon]
+"ὀκτώ":
+  origin: Proto-Indo-European *oḱtṓw, the same root as English “eight” and Latin octō.
+  english: [octopus, octagon]
+"ἐννέα":
+  origin: Proto-Indo-European *h₁néwn̥, the same root as English “nine” and Latin novem.
+  english: [ennead]
+"δέκα":
+  origin: Proto-Indo-European *déḱm̥, the same root as English “ten” and Latin decem. δεκάλογος is the Ten Commandments.
+  english: [decade, Decalogue, decathlon]
+
+# ---- prepositions, adverbs, particles ----
+"εἰς":
+  origin: From an older ἐνς, a form of ἐν.
+  english: [eisegesis]
+"ἐκ":
+  origin: Proto-Indo-European *h₁eǵʰs “out”; Latin ex.
+  english: [exodus, exegesis, eclipse, ecstasy]
+"ἐν":
+  origin: Proto-Indo-European *h₁en, the same root as English “in” and Latin in.
+  english: [energy, enthusiasm, encyclopedia]
+"πρός":
+  origin: Inherited; compare Sanskrit práti “toward”.
+  english: [prosthesis, proselyte, prosody]
+"ἀπό":
+  origin: Proto-Indo-European *h₂epo, the same root as English “off” and Latin ab. ἀπόστολος is “one sent out”.
+  english: [apostle, apology, apocalypse]
+"σύν":
+  origin: Uncertain. Becomes συμ-, συλ-, συγ- before some consonants.
+  english: [synagogue, synthesis, synonym, sympathy, syllable]
+"ὑπό":
+  origin: Proto-Indo-European *(s)upo “under”; Latin sub. ὑποκριτής is an actor, one who answers from under a mask.
+  english: [hypothesis, hypodermic, hypocrite]
+"ἐπί":
+  origin: Proto-Indo-European *h₁epi “on, at”.
+  english: [epidemic, epilogue, epitaph, Epiphany, episcopal]
+"ἐνθάδε":
+  origin: ἔνθα “there, here” + the suffix -δε “toward”.
+  english: []
+"ἐκεῖ":
+  origin: Related to the demonstrative ἐκεῖνος “that one”.
+  english: []
+"ἔνδον":
+  origin: From ἐν “in”.
+  english: [endoscope, endo-]
+"ἔξω":
+  origin: From ἐξ “out of”. ἐξωτικός means “foreign”.
+  english: [exotic, exoskeleton]
+"πάλιν":
+  origin: Uncertain. παλίνδρομος is “running back again”.
+  english: [palindrome, palimpsest]
+"πρῶτον":
+  origin: From πρό “before”.
+  english: [prototype, protagonist, protocol, proton]
+"ὕστατον":
+  origin: Superlative of ὕστερος “later”. The figure of speech ὕστερον πρότερον puts the later thing first.
+  english: [hysteron proteron]
+"εὐθύς":
+  origin: Originally the adjective “straight, direct”. Mark's Gospel uses εὐθύς over forty times.
+  english: []
+"οὕτως":
+  origin: Adverb from οὗτος “this”.
+  english: []
+"καλῶς":
+  origin: Adverb from καλός “beautiful, fine”.
+  english: []
+"ἔπειτα":
+  origin: ἐπί + εἶτα “then”.
+  english: []
+"ἔτι":
+  origin: Proto-Indo-European *eti “beyond, besides”, the same root as Latin et “and”.
+  english: []
+"μή":
+  origin: Proto-Indo-European *meh₁, the “don't!” negative; Sanskrit mā.
+  english: []
+"οὐ":
+  origin: Uncertain.
+  english: []
+"ὦ":
+  origin: An interjection, used when calling to someone.
+  english: []
+"καί":
+  origin: Uncertain.
+  english: []
+"δέ":
+  origin: An old particle, related to the -δε of ἐνθάδε.
+  english: []
+"ἀλλά":
+  origin: From ἄλλα, the neuter plural of ἄλλος “other”, so “otherwise”.
+  english: []
+"γάρ":
+  origin: From the particles γε + ἄρα.
+  english: []
+"οὖν":
+  origin: Uncertain.
+  english: []

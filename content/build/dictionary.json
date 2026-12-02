@@ -1,0 +1,2453 @@
+[
+  {
+    "id": "Ὀδυσσεύς",
+    "headword": "Ὀδυσσεύς",
+    "lessons": [
+      0,
+      1,
+      6
+    ],
+    "forms": "ὁ Ὀδυσσεύς, Ὀδυσσέως",
+    "en": "Odysseus",
+    "pos": "n",
+    "gender": "m",
+    "note": "nominative only for now; other forms in Lesson 6",
+    "origin": "Uncertain, probably older than Greek. Homer links it to ὀδύσσομαι “to be angry at, to hate” (Odyssey 19.407). The Latin form Ulixes gives English “Ulysses”.",
+    "english": [
+      "odyssey",
+      "Ulysses"
+    ]
+  },
+  {
+    "id": "Κύκλωψ",
+    "headword": "Κύκλωψ",
+    "lessons": [
+      0,
+      1,
+      6
+    ],
+    "forms": "ὁ Κύκλωψ, Κύκλωπος",
+    "en": "the Cyclops",
+    "pos": "n",
+    "gender": "m",
+    "note": "nominative only for now; other forms in Lesson 6",
+    "origin": "κύκλος “circle, wheel” + ὤψ “eye, face”, so “round-eye”.",
+    "english": [
+      "cyclops",
+      "cyclopean",
+      "cycle",
+      "bicycle",
+      "optic"
+    ]
+  },
+  {
+    "id": "Πολύφημος",
+    "headword": "Πολύφημος",
+    "lessons": [
+      0
+    ],
+    "forms": "Πολύφημος",
+    "en": "Polyphemus",
+    "pos": "name",
+    "origin": "πολύς “much” + φήμη “speech, report, fame”, so “much talked of, famous” (or “many-voiced”).",
+    "english": [
+      "polyphony",
+      "fame"
+    ]
+  },
+  {
+    "id": "Ζεύς",
+    "headword": "Ζεύς",
+    "lessons": [
+      0
+    ],
+    "forms": "Ζεύς",
+    "en": "Zeus",
+    "pos": "name",
+    "origin": "From Proto-Indo-European *dyēus “sky, daylight” (genitive Διός). Related to Latin Iuppiter (“sky father”) and diēs “day”.",
+    "english": [
+      "Jupiter",
+      "Jovian"
+    ]
+  },
+  {
+    "id": "Ἀθηνᾶ",
+    "headword": "Ἀθηνᾶ",
+    "lessons": [
+      0
+    ],
+    "forms": "Ἀθηνᾶ",
+    "en": "Athena",
+    "pos": "name",
+    "origin": "Unknown, probably older than Greek. Closely tied to the city Ἀθῆναι, Athens.",
+    "english": [
+      "Athens",
+      "athenaeum"
+    ]
+  },
+  {
+    "id": "Ποσειδῶν",
+    "headword": "Ποσειδῶν",
+    "lessons": [
+      0,
+      6
+    ],
+    "forms": "ὁ Ποσειδῶν, Ποσειδῶνος",
+    "en": "Poseidon",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain. Often explained as πόσις “lord, husband” + Δᾶ, an old word for earth, so “husband of the earth”. Already in Mycenaean as po-se-da-o.",
+    "english": [
+      "Poseidon"
+    ]
+  },
+  {
+    "id": "Τροία",
+    "headword": "Τροία",
+    "lessons": [
+      0,
+      3
+    ],
+    "forms": "ἡ Τροία, -ας",
+    "en": "Troy",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Named after the legendary king Tros (Τρώς).",
+    "english": [
+      "Trojan"
+    ]
+  },
+  {
+    "id": "Ἰθάκη",
+    "headword": "Ἰθάκη",
+    "lessons": [
+      0
+    ],
+    "forms": "Ἰθάκη",
+    "en": "Ithaca",
+    "pos": "name",
+    "origin": "Unknown; an old place name from before Greek.",
+    "english": [
+      "Ithaca"
+    ]
+  },
+  {
+    "id": "Πηνελόπη",
+    "headword": "Πηνελόπη",
+    "lessons": [
+      0
+    ],
+    "forms": "Πηνελόπη",
+    "en": "Penelope",
+    "pos": "name",
+    "origin": "Uncertain. Ancient writers linked it to πηνέλοψ, a kind of duck; others to πήνη “thread on a bobbin”, fitting for the weaver.",
+    "english": [
+      "Penelope"
+    ]
+  },
+  {
+    "id": "Τηλέμαχος",
+    "headword": "Τηλέμαχος",
+    "lessons": [
+      0
+    ],
+    "forms": "Τηλέμαχος",
+    "en": "Telemachus",
+    "pos": "name",
+    "origin": "τῆλε “far away” + μάχη “battle”, so “fighting far off”, probably a nod to his father at Troy.",
+    "english": [
+      "telephone",
+      "telescope",
+      "television"
+    ]
+  },
+  {
+    "id": "Κίρκη",
+    "headword": "Κίρκη",
+    "lessons": [
+      0
+    ],
+    "forms": "Κίρκη",
+    "en": "Circe",
+    "pos": "name",
+    "origin": "Possibly from κίρκος “hawk”, a word that also meant “ring”.",
+    "english": [
+      "Circe"
+    ]
+  },
+  {
+    "id": "Καλυψώ",
+    "headword": "Καλυψώ",
+    "lessons": [
+      0
+    ],
+    "forms": "Καλυψώ",
+    "en": "Calypso",
+    "pos": "name",
+    "origin": "From καλύπτω “to cover, to hide”, so “she who conceals”.",
+    "english": [
+      "apocalypse",
+      "eucalyptus"
+    ]
+  },
+  {
+    "id": "Ναυσικάα",
+    "headword": "Ναυσικάα",
+    "lessons": [
+      0
+    ],
+    "forms": "Ναυσικάα",
+    "en": "Nausicaa",
+    "pos": "name",
+    "origin": "The first part is ναῦς “ship”; the second part is debated.",
+    "english": [
+      "nautical"
+    ]
+  },
+  {
+    "id": "Αἴολος",
+    "headword": "Αἴολος",
+    "lessons": [
+      0
+    ],
+    "forms": "Αἴολος",
+    "en": "Aeolus",
+    "pos": "name",
+    "origin": "From αἰόλος “quick-moving, shifting, many-coloured”, fitting for the keeper of the winds.",
+    "english": [
+      "aeolian"
+    ]
+  },
+  {
+    "id": "Σειρῆνες",
+    "headword": "Σειρῆνες",
+    "lessons": [
+      0
+    ],
+    "forms": "Σειρῆνες",
+    "en": "the Sirens",
+    "pos": "name",
+    "origin": "Uncertain. Sometimes linked to σειρά “cord, rope”, as if “those who bind”.",
+    "english": [
+      "siren"
+    ]
+  },
+  {
+    "id": "Σκύλλα",
+    "headword": "Σκύλλα",
+    "lessons": [
+      0
+    ],
+    "forms": "Σκύλλα",
+    "en": "Scylla",
+    "pos": "name",
+    "origin": "Often linked to σκύλαξ “puppy”; Homer says her voice sounds like a young dog's.",
+    "english": [
+      "“between Scylla and Charybdis”"
+    ]
+  },
+  {
+    "id": "Χάρυβδις",
+    "headword": "Χάρυβδις",
+    "lessons": [
+      0
+    ],
+    "forms": "Χάρυβδις",
+    "en": "Charybdis",
+    "pos": "name",
+    "origin": "Unknown, probably older than Greek.",
+    "english": [
+      "“between Scylla and Charybdis”"
+    ]
+  },
+  {
+    "id": "Ὅμηρος",
+    "headword": "Ὅμηρος",
+    "lessons": [
+      0
+    ],
+    "forms": "Ὅμηρος",
+    "en": "Homer",
+    "pos": "name",
+    "origin": "As a common noun, ὅμηρος means “hostage, pledge”. How the poet got the name is debated.",
+    "english": [
+      "Homeric"
+    ]
+  },
+  {
+    "id": "ἄγω",
+    "headword": "ἄγω",
+    "lessons": [
+      1
+    ],
+    "forms": "ἄγει",
+    "en": "leads, brings, steers",
+    "pos": "v",
+    "origin": "Proto-Indo-European *h₂eǵ- “to drive”; same root as Latin agō “drive, do”.",
+    "english": [
+      "pedagogue",
+      "synagogue",
+      "demagogue",
+      "agent"
+    ]
+  },
+  {
+    "id": "βλέπω",
+    "headword": "βλέπω",
+    "lessons": [
+      1
+    ],
+    "forms": "βλέπει",
+    "en": "looks at, sees",
+    "pos": "v",
+    "origin": "Uncertain; no sure relatives outside Greek. Still the everyday word for “see” in Modern Greek.",
+    "english": [
+      "ablepsia"
+    ]
+  },
+  {
+    "id": "ἔχω",
+    "headword": "ἔχω",
+    "lessons": [
+      1
+    ],
+    "forms": "ἔχει",
+    "en": "has, holds",
+    "pos": "v",
+    "origin": "Proto-Indo-European *seǵʰ- “to hold”. The lost s shows up as the rough breathing of the future ἕξω.",
+    "english": [
+      "epoch",
+      "scheme",
+      "hectic"
+    ]
+  },
+  {
+    "id": "εὑρίσκω",
+    "headword": "εὑρίσκω",
+    "lessons": [
+      1
+    ],
+    "forms": "εὑρίσκει",
+    "en": "finds",
+    "pos": "v",
+    "origin": "Root εὑρ-. Its perfect εὕρηκα “I have found (it)!” is what Archimedes is said to have shouted.",
+    "english": [
+      "eureka",
+      "heuristic"
+    ]
+  },
+  {
+    "id": "ἐσθίω",
+    "headword": "ἐσθίω",
+    "lessons": [
+      1
+    ],
+    "forms": "ἐσθίει",
+    "en": "eats",
+    "pos": "v",
+    "origin": "Proto-Indo-European *h₁ed- “to eat”, the same root as English “eat” and Latin edō. Its aorist ἔφαγον gives the -phag- words.",
+    "english": [
+      "esophagus",
+      "sarcophagus"
+    ]
+  },
+  {
+    "id": "πίνω",
+    "headword": "πίνω",
+    "lessons": [
+      1
+    ],
+    "forms": "πίνει",
+    "en": "drinks",
+    "pos": "v",
+    "origin": "Proto-Indo-European *peh₃- “to drink”. The root πο- appears in συμπόσιον “a drinking together”.",
+    "english": [
+      "symposium",
+      "potion"
+    ]
+  },
+  {
+    "id": "φέρω",
+    "headword": "φέρω",
+    "lessons": [
+      1
+    ],
+    "forms": "φέρει",
+    "en": "carries, brings",
+    "pos": "v",
+    "origin": "Proto-Indo-European *bʰer- “to carry”, the same root as English “bear” and Latin ferō.",
+    "english": [
+      "metaphor",
+      "euphoria",
+      "phosphorus",
+      "Christopher"
+    ]
+  },
+  {
+    "id": "χαίρω",
+    "headword": "χαίρω",
+    "lessons": [
+      1
+    ],
+    "forms": "χαίρει",
+    "en": "rejoices, is glad",
+    "pos": "v",
+    "origin": "Related to χάρις “grace, favour”. Its imperative χαῖρε is the everyday Greek greeting.",
+    "english": [
+      "charisma",
+      "Eucharist"
+    ]
+  },
+  {
+    "id": "εἰμί",
+    "headword": "εἰμί",
+    "lessons": [
+      1
+    ],
+    "forms": "ἐστί(ν)",
+    "en": "is",
+    "pos": "v",
+    "note": "enclitic; the ν is 'movable' (see Grammar 6)",
+    "origin": "Proto-Indo-European *h₁es- “to be”, the same root as English “is” and Latin est. Its participle ὤν, ὄντος gives “onto-”.",
+    "english": [
+      "ontology"
+    ]
+  },
+  {
+    "id": "ἄνθρωπος",
+    "headword": "ἄνθρωπος",
+    "lessons": [
+      1
+    ],
+    "forms": "ὁ ἄνθρωπος, -ου",
+    "en": "person, man",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain. Ancient writers guessed at fanciful explanations; no one is sure.",
+    "english": [
+      "anthropology",
+      "philanthropy",
+      "misanthrope"
+    ]
+  },
+  {
+    "id": "ἑταῖρος",
+    "headword": "ἑταῖρος",
+    "lessons": [
+      1
+    ],
+    "forms": "ὁ ἑταῖρος, -ου",
+    "en": "companion",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Probably related to ἔτης “kinsman, clansman”.",
+    "english": [
+      "hetaera"
+    ]
+  },
+  {
+    "id": "λίθος",
+    "headword": "λίθος",
+    "lessons": [
+      1
+    ],
+    "forms": "ὁ λίθος, -ου",
+    "en": "stone",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Unknown.",
+    "english": [
+      "monolith",
+      "lithography",
+      "Neolithic"
+    ]
+  },
+  {
+    "id": "οἶνος",
+    "headword": "οἶνος",
+    "lessons": [
+      1
+    ],
+    "forms": "ὁ οἶνος, -ου",
+    "en": "wine",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Originally ϝοῖνος (with digamma), related to Latin vīnum and English “wine”, probably borrowed from a Mediterranean language.",
+    "english": [
+      "oenology",
+      "oenophile"
+    ]
+  },
+  {
+    "id": "τυρός",
+    "headword": "τυρός",
+    "lessons": [
+      1
+    ],
+    "forms": "ὁ τυρός, -οῦ",
+    "en": "cheese",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain. βούτυρον “cow-cheese” went through Latin butyrum into English.",
+    "english": [
+      "butter",
+      "butyric"
+    ]
+  },
+  {
+    "id": "ἄντρον",
+    "headword": "ἄντρον",
+    "lessons": [
+      1
+    ],
+    "forms": "τὸ ἄντρον, -ου",
+    "en": "cave",
+    "pos": "n",
+    "gender": "n",
+    "origin": "Uncertain.",
+    "english": [
+      "antrum"
+    ]
+  },
+  {
+    "id": "δῶρον",
+    "headword": "δῶρον",
+    "lessons": [
+      1
+    ],
+    "forms": "τὸ δῶρον, -ου",
+    "en": "gift",
+    "pos": "n",
+    "gender": "n",
+    "origin": "From the root of δίδωμι “to give”; Proto-Indo-European *deh₃-, as in Latin dōnum.",
+    "english": [
+      "Dorothy",
+      "Theodore"
+    ]
+  },
+  {
+    "id": "πλοῖον",
+    "headword": "πλοῖον",
+    "lessons": [
+      1
+    ],
+    "forms": "τὸ πλοῖον, -ου",
+    "en": "ship, boat",
+    "pos": "n",
+    "gender": "n",
+    "origin": "From πλέω “to sail”; Proto-Indo-European *plew- “to float, flow”, the same root as English “flow” and “fleet”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "πρόβατον",
+    "headword": "πρόβατον",
+    "lessons": [
+      1
+    ],
+    "forms": "τὸ πρόβατον, -ου",
+    "en": "sheep",
+    "pos": "n",
+    "gender": "n",
+    "origin": "πρό “forward” + the root of βαίνω “to step”, so “the animal that walks forward”, livestock on the move. John 5:2 mentions the Sheep Gate (ἡ προβατική).",
+    "english": [
+      "probatic"
+    ]
+  },
+  {
+    "id": "μέγας",
+    "headword": "μέγας",
+    "lessons": [
+      1
+    ],
+    "forms": "μέγας, μεγάλη, μέγα",
+    "en": "big, great",
+    "pos": "adj",
+    "note": "irregular; the neuter is μέγα",
+    "origin": "Proto-Indo-European *meǵh₂- “great”, the same root as Latin magnus and English “much”.",
+    "english": [
+      "megaphone",
+      "megalith",
+      "megalomania"
+    ]
+  },
+  {
+    "id": "ἰσχυρός",
+    "headword": "ἰσχυρός",
+    "lessons": [
+      1
+    ],
+    "forms": "ἰσχυρός, -ά, -όν",
+    "en": "strong",
+    "pos": "adj",
+    "origin": "From ἰσχύς “strength”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "κακός",
+    "headword": "κακός",
+    "lessons": [
+      1
+    ],
+    "forms": "κακός, -ή, -όν",
+    "en": "bad, evil",
+    "pos": "adj",
+    "origin": "Uncertain.",
+    "english": [
+      "cacophony"
+    ]
+  },
+  {
+    "id": "καλός",
+    "headword": "καλός",
+    "lessons": [
+      1
+    ],
+    "forms": "καλός, -ή, -όν",
+    "en": "beautiful, fine, good",
+    "pos": "adj",
+    "origin": "Uncertain. καλλιγραφία is beautiful writing; a kaleidoscope shows “beautiful forms”.",
+    "english": [
+      "calligraphy",
+      "kaleidoscope"
+    ]
+  },
+  {
+    "id": "καί",
+    "headword": "καί",
+    "lessons": [
+      1
+    ],
+    "forms": "καί",
+    "en": "and",
+    "pos": "conj",
+    "origin": "Uncertain.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "δέ",
+    "headword": "δέ",
+    "lessons": [
+      1
+    ],
+    "forms": "δέ",
+    "en": "but, and",
+    "pos": "part",
+    "note": "postpositive: never first in its clause",
+    "origin": "An old particle, related to the -δε of ἐνθάδε.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "οὐ",
+    "headword": "οὐ",
+    "lessons": [
+      1
+    ],
+    "forms": "οὐ, οὐκ, οὐχ",
+    "en": "not",
+    "pos": "adv",
+    "note": "οὐ before consonants, οὐκ before smooth vowels, οὐχ before rough",
+    "origin": "Uncertain.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἀλλά",
+    "headword": "ἀλλά",
+    "lessons": [
+      1
+    ],
+    "forms": "ἀλλά",
+    "en": "but",
+    "pos": "conj",
+    "origin": "From ἄλλα, the neuter plural of ἄλλος “other”, so “otherwise”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "γάρ",
+    "headword": "γάρ",
+    "lessons": [
+      1
+    ],
+    "forms": "γάρ",
+    "en": "for, because",
+    "pos": "part",
+    "note": "postpositive",
+    "origin": "From the particles γε + ἄρα.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "οὖν",
+    "headword": "οὖν",
+    "lessons": [
+      1
+    ],
+    "forms": "οὖν",
+    "en": "so, then",
+    "pos": "part",
+    "note": "postpositive",
+    "origin": "Uncertain.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἀκούω",
+    "headword": "ἀκούω",
+    "lessons": [
+      2
+    ],
+    "forms": "ἀκούει / ἀκούουσι(ν)",
+    "en": "hears, listens to",
+    "pos": "v",
+    "origin": "Related to ἀκοή “hearing”.",
+    "english": [
+      "acoustic",
+      "acoustics"
+    ]
+  },
+  {
+    "id": "λέγω",
+    "headword": "λέγω",
+    "lessons": [
+      2
+    ],
+    "forms": "λέγει / λέγουσι(ν)",
+    "en": "says, tells, speaks",
+    "pos": "v",
+    "origin": "Proto-Indo-European *leǵ- “to gather, pick out”; Latin legō “gather, read”. Related to λόγος “word, reason” and λέξις “speech”.",
+    "english": [
+      "logic",
+      "dialogue",
+      "lexicon",
+      "-logy"
+    ]
+  },
+  {
+    "id": "μένω",
+    "headword": "μένω",
+    "lessons": [
+      2
+    ],
+    "forms": "μένει / μένουσι(ν)",
+    "en": "stays, waits, remains",
+    "pos": "v",
+    "origin": "Proto-Indo-European *men- “to stay”; Latin maneō.",
+    "english": [
+      "remain",
+      "permanent"
+    ]
+  },
+  {
+    "id": "σπεύδω",
+    "headword": "σπεύδω",
+    "lessons": [
+      2
+    ],
+    "forms": "σπεύδει / σπεύδουσι(ν)",
+    "en": "hurries",
+    "pos": "v",
+    "origin": "Related to σπουδή “haste, zeal, seriousness”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "κελεύω",
+    "headword": "κελεύω",
+    "lessons": [
+      2
+    ],
+    "forms": "κελεύει / κελεύουσι(ν)",
+    "en": "orders (+ acc. + infinitive)",
+    "pos": "v",
+    "origin": "Related to κέλομαι “to urge on, command”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "εἰσβαίνω",
+    "headword": "εἰσβαίνω",
+    "lessons": [
+      2
+    ],
+    "forms": "εἰσβαίνει / εἰσβαίνουσι(ν)",
+    "en": "goes in, enters",
+    "pos": "v",
+    "origin": "εἰς “into” + βαίνω “to step, go”. βαίνω comes from Proto-Indo-European *gʷem-, the same root as English “come” and Latin veniō.",
+    "english": [
+      "basis",
+      "acrobat"
+    ]
+  },
+  {
+    "id": "ἐκβαίνω",
+    "headword": "ἐκβαίνω",
+    "lessons": [
+      2
+    ],
+    "forms": "ἐκβαίνει / ἐκβαίνουσι(ν)",
+    "en": "goes out",
+    "pos": "v",
+    "origin": "ἐκ “out of” + βαίνω “to step, go”.",
+    "english": [
+      "basis"
+    ]
+  },
+  {
+    "id": "θεός",
+    "headword": "θεός",
+    "lessons": [
+      2
+    ],
+    "forms": "ὁ θεός, -οῦ",
+    "en": "god",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Debated. Not related to Latin deus, despite the resemblance.",
+    "english": [
+      "theology",
+      "atheist",
+      "enthusiasm",
+      "Theodore"
+    ]
+  },
+  {
+    "id": "ξένος",
+    "headword": "ξένος",
+    "lessons": [
+      2
+    ],
+    "forms": "ὁ ξένος, -ου",
+    "en": "stranger, guest, host",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain. ξενία, the bond between guest and host, is what the Cyclops violates.",
+    "english": [
+      "xenophobia",
+      "xenon"
+    ]
+  },
+  {
+    "id": "φίλος",
+    "headword": "φίλος",
+    "lessons": [
+      2
+    ],
+    "forms": "ὁ φίλος, -ου",
+    "en": "friend",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain.",
+    "english": [
+      "philosophy",
+      "philanthropy",
+      "bibliophile"
+    ]
+  },
+  {
+    "id": "ἀγρός",
+    "headword": "ἀγρός",
+    "lessons": [
+      2
+    ],
+    "forms": "ὁ ἀγρός, -οῦ",
+    "en": "field, countryside",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Proto-Indo-European *h₂éǵros “field”; Latin ager and English “acre”.",
+    "english": [
+      "agronomy",
+      "agriculture"
+    ]
+  },
+  {
+    "id": "οἶκος",
+    "headword": "οἶκος",
+    "lessons": [
+      2
+    ],
+    "forms": "ὁ οἶκος, -ου",
+    "en": "house, home",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Originally ϝοῖκος; Proto-Indo-European *weyḱ- “settlement”, as in Latin vīcus. οἰκονομία is household management; οἰκουμένη is the inhabited world.",
+    "english": [
+      "economy",
+      "ecology",
+      "ecumenical"
+    ]
+  },
+  {
+    "id": "εἰς",
+    "headword": "εἰς",
+    "lessons": [
+      2
+    ],
+    "forms": "εἰς + acc.",
+    "en": "into, to",
+    "pos": "prep",
+    "origin": "From an older ἐνς, a form of ἐν.",
+    "english": [
+      "eisegesis"
+    ]
+  },
+  {
+    "id": "ἐκ",
+    "headword": "ἐκ",
+    "lessons": [
+      2
+    ],
+    "forms": "ἐκ, ἐξ + gen.",
+    "en": "out of, from",
+    "pos": "prep",
+    "note": "ἐξ before a vowel",
+    "origin": "Proto-Indo-European *h₁eǵʰs “out”; Latin ex.",
+    "english": [
+      "exodus",
+      "exegesis",
+      "eclipse",
+      "ecstasy"
+    ]
+  },
+  {
+    "id": "ἐν",
+    "headword": "ἐν",
+    "lessons": [
+      2
+    ],
+    "forms": "ἐν + dat.",
+    "en": "in, on",
+    "pos": "prep",
+    "origin": "Proto-Indo-European *h₁en, the same root as English “in” and Latin in.",
+    "english": [
+      "energy",
+      "enthusiasm",
+      "encyclopedia"
+    ]
+  },
+  {
+    "id": "πρός",
+    "headword": "πρός",
+    "lessons": [
+      2
+    ],
+    "forms": "πρός + acc.",
+    "en": "to, toward",
+    "pos": "prep",
+    "origin": "Inherited; compare Sanskrit práti “toward”.",
+    "english": [
+      "prosthesis",
+      "proselyte",
+      "prosody"
+    ]
+  },
+  {
+    "id": "ἀπό",
+    "headword": "ἀπό",
+    "lessons": [
+      2
+    ],
+    "forms": "ἀπό + gen.",
+    "en": "from, away from",
+    "pos": "prep",
+    "origin": "Proto-Indo-European *h₂epo, the same root as English “off” and Latin ab. ἀπόστολος is “one sent out”.",
+    "english": [
+      "apostle",
+      "apology",
+      "apocalypse"
+    ]
+  },
+  {
+    "id": "σύν",
+    "headword": "σύν",
+    "lessons": [
+      2
+    ],
+    "forms": "σύν + dat.",
+    "en": "with, together with",
+    "pos": "prep",
+    "origin": "Uncertain. Becomes συμ-, συλ-, συγ- before some consonants.",
+    "english": [
+      "synagogue",
+      "synthesis",
+      "synonym",
+      "sympathy",
+      "syllable"
+    ]
+  },
+  {
+    "id": "ἐνθάδε",
+    "headword": "ἐνθάδε",
+    "lessons": [
+      2
+    ],
+    "forms": "ἐνθάδε",
+    "en": "here, to this place",
+    "pos": "adv",
+    "origin": "ἔνθα “there, here” + the suffix -δε “toward”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἐκεῖ",
+    "headword": "ἐκεῖ",
+    "lessons": [
+      2
+    ],
+    "forms": "ἐκεῖ",
+    "en": "there",
+    "pos": "adv",
+    "origin": "Related to the demonstrative ἐκεῖνος “that one”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἔνδον",
+    "headword": "ἔνδον",
+    "lessons": [
+      2
+    ],
+    "forms": "ἔνδον",
+    "en": "inside, within",
+    "pos": "adv",
+    "origin": "From ἐν “in”.",
+    "english": [
+      "endoscope",
+      "endo-"
+    ]
+  },
+  {
+    "id": "ἔξω",
+    "headword": "ἔξω",
+    "lessons": [
+      2
+    ],
+    "forms": "ἔξω (+ gen.)",
+    "en": "outside, out of",
+    "pos": "adv",
+    "origin": "From ἐξ “out of”. ἐξωτικός means “foreign”.",
+    "english": [
+      "exotic",
+      "exoskeleton"
+    ]
+  },
+  {
+    "id": "ὦ",
+    "headword": "ὦ",
+    "lessons": [
+      2
+    ],
+    "forms": "ὦ",
+    "en": "O (used before a name or title when addressing someone)",
+    "pos": "part",
+    "origin": "An interjection, used when calling to someone.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "μή",
+    "headword": "μή",
+    "lessons": [
+      2
+    ],
+    "forms": "μή",
+    "en": "not (with an imperative: 'don't …')",
+    "pos": "adv",
+    "origin": "Proto-Indo-European *meh₁, the “don't!” negative; Sanskrit mā.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "φράττω",
+    "headword": "φράττω",
+    "lessons": [
+      3
+    ],
+    "forms": "φράττει",
+    "en": "blocks, bars, closes off",
+    "pos": "v",
+    "origin": "Root φραγ-, as in φραγμός “fence”.",
+    "english": [
+      "diaphragm"
+    ]
+  },
+  {
+    "id": "ἡμέρα",
+    "headword": "ἡμέρα",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ ἡμέρα, -ας",
+    "en": "day",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Uncertain. ἐφήμερος means “lasting a day”.",
+    "english": [
+      "ephemeral"
+    ]
+  },
+  {
+    "id": "ἑσπέρα",
+    "headword": "ἑσπέρα",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ ἑσπέρα, -ας",
+    "en": "evening",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Proto-Indo-European *wesperos “evening”, the same root as Latin vesper.",
+    "english": [
+      "vespers",
+      "Hesperides",
+      "Hesperus"
+    ]
+  },
+  {
+    "id": "θύρα",
+    "headword": "θύρα",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ θύρα, -ας",
+    "en": "door",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Proto-Indo-European *dʰwer-, the same root as English “door” and Latin forēs. θυρεός, a door-shaped shield, gives “thyroid”.",
+    "english": [
+      "thyroid"
+    ]
+  },
+  {
+    "id": "χώρα",
+    "headword": "χώρα",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ χώρα, -ας",
+    "en": "land, country",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Uncertain. ἀναχωρέω “to withdraw (into the country)” gives ἀναχωρητής, a hermit.",
+    "english": [
+      "anchorite"
+    ]
+  },
+  {
+    "id": "γῆ",
+    "headword": "γῆ",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ γῆ, γῆς",
+    "en": "earth, land",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Uncertain. γεωργός “earth-worker” is a farmer.",
+    "english": [
+      "geography",
+      "geology",
+      "geometry",
+      "George"
+    ]
+  },
+  {
+    "id": "φωνή",
+    "headword": "φωνή",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ φωνή, -ῆς",
+    "en": "voice, sound",
+    "pos": "n",
+    "gender": "f",
+    "origin": "From the root φα-/φη- “to speak, say”.",
+    "english": [
+      "phone",
+      "telephone",
+      "symphony",
+      "phonetics"
+    ]
+  },
+  {
+    "id": "νῆσος",
+    "headword": "νῆσος",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡ νῆσος, -ου",
+    "en": "island",
+    "pos": "n",
+    "gender": "f",
+    "note": "a feminine noun in -ος: the article tells you the gender",
+    "origin": "Uncertain. Πελοπόννησος is “the island of Pelops”.",
+    "english": [
+      "Peloponnese",
+      "Polynesia",
+      "Indonesia"
+    ]
+  },
+  {
+    "id": "ναύτης",
+    "headword": "ναύτης",
+    "lessons": [
+      3
+    ],
+    "forms": "ὁ ναύτης, -ου",
+    "en": "sailor",
+    "pos": "n",
+    "gender": "m",
+    "origin": "From ναῦς “ship”.",
+    "english": [
+      "nautical",
+      "astronaut",
+      "Argonaut"
+    ]
+  },
+  {
+    "id": "Ἀχαιοί",
+    "headword": "Ἀχαιοί",
+    "lessons": [
+      3
+    ],
+    "forms": "οἱ Ἀχαιοί, -ῶν",
+    "en": "the Achaeans (Greeks)",
+    "pos": "n",
+    "gender": "m",
+    "note": "plural noun",
+    "origin": "One of Homer's names for the Greeks, along with Danaans and Argives. Hittite texts probably call them Ahhiyawa.",
+    "english": [
+      "Achaean"
+    ]
+  },
+  {
+    "id": "ἀγαθός",
+    "headword": "ἀγαθός",
+    "lessons": [
+      3
+    ],
+    "forms": "ἀγαθός, -ή, -όν",
+    "en": "good, brave",
+    "pos": "adj",
+    "origin": "Uncertain.",
+    "english": [
+      "Agatha"
+    ]
+  },
+  {
+    "id": "σοφός",
+    "headword": "σοφός",
+    "lessons": [
+      3
+    ],
+    "forms": "σοφός, -ή, -όν",
+    "en": "wise, clever",
+    "pos": "adj",
+    "origin": "Uncertain. σοφία is wisdom.",
+    "english": [
+      "philosophy",
+      "sophisticated",
+      "sophomore",
+      "Sophia"
+    ]
+  },
+  {
+    "id": "μικρός",
+    "headword": "μικρός",
+    "lessons": [
+      3
+    ],
+    "forms": "μικρός, -ά, -όν",
+    "en": "small, short",
+    "pos": "adj",
+    "origin": "Uncertain; older form σμικρός.",
+    "english": [
+      "microscope",
+      "microbe",
+      "micro-"
+    ]
+  },
+  {
+    "id": "πολύς",
+    "headword": "πολύς",
+    "lessons": [
+      3
+    ],
+    "forms": "πολύς, πολλή, πολύ",
+    "en": "much (sg.), many (pl.)",
+    "pos": "adj",
+    "note": "irregular",
+    "origin": "Proto-Indo-European *pelh₁- “to fill”, the same root as English “full” and Latin plūs.",
+    "english": [
+      "polygon",
+      "polytheism",
+      "poly-"
+    ]
+  },
+  {
+    "id": "ἐγώ",
+    "headword": "ἐγώ",
+    "lessons": [
+      3
+    ],
+    "forms": "ἐγώ",
+    "en": "I",
+    "pos": "pron",
+    "origin": "Proto-Indo-European *eǵ-, the same root as Latin ego and English “I”.",
+    "english": [
+      "ego",
+      "egotism"
+    ]
+  },
+  {
+    "id": "σύ",
+    "headword": "σύ",
+    "lessons": [
+      3
+    ],
+    "forms": "σύ",
+    "en": "you (singular)",
+    "pos": "pron",
+    "origin": "Proto-Indo-European *tú, the same root as Latin tū and English “thou”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἡμεῖς",
+    "headword": "ἡμεῖς",
+    "lessons": [
+      3
+    ],
+    "forms": "ἡμεῖς",
+    "en": "we",
+    "pos": "pron",
+    "origin": "Inherited from Proto-Indo-European plural pronouns.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ὑμεῖς",
+    "headword": "ὑμεῖς",
+    "lessons": [
+      3
+    ],
+    "forms": "ὑμεῖς",
+    "en": "you (plural)",
+    "pos": "pron",
+    "origin": "Inherited from Proto-Indo-European plural pronouns.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "τίς",
+    "headword": "τίς",
+    "lessons": [
+      3,
+      6
+    ],
+    "forms": "τίς; τί;",
+    "en": "who? what? (adjective: which? what?). τί also = why?",
+    "pos": "pron",
+    "note": "other forms in Lesson 6",
+    "origin": "Proto-Indo-European *kʷis “who?”, the same root as Latin quis.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "καλῶς",
+    "headword": "καλῶς",
+    "lessons": [
+      3
+    ],
+    "forms": "καλῶς",
+    "en": "well, finely",
+    "pos": "adv",
+    "origin": "Adverb from καλός “beautiful, fine”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ὁράω",
+    "headword": "ὁράω",
+    "lessons": [
+      4
+    ],
+    "forms": "ὁρᾷ",
+    "en": "sees",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "Proto-Indo-European *wer- “to watch out for”, the same root as English “ward” and “wary”. Its noun ὅραμα means “sight, vision”.",
+    "english": [
+      "panorama"
+    ]
+  },
+  {
+    "id": "ποιέω",
+    "headword": "ποιέω",
+    "lessons": [
+      4
+    ],
+    "forms": "ποιεῖ",
+    "en": "makes, does",
+    "pos": "v",
+    "note": "contract -εω",
+    "origin": "Root ποιε- “make”; ποίημα “something made”, ποιητής “maker, poet”.",
+    "english": [
+      "poem",
+      "poet",
+      "onomatopoeia"
+    ]
+  },
+  {
+    "id": "φιλέω",
+    "headword": "φιλέω",
+    "lessons": [
+      4
+    ],
+    "forms": "φιλεῖ",
+    "en": "loves, likes",
+    "pos": "v",
+    "note": "contract -εω",
+    "origin": "From φίλος “dear, friend”.",
+    "english": [
+      "philosophy",
+      "philanthropy",
+      "Philadelphia",
+      "bibliophile"
+    ]
+  },
+  {
+    "id": "καλέω",
+    "headword": "καλέω",
+    "lessons": [
+      4
+    ],
+    "forms": "καλεῖ",
+    "en": "calls",
+    "pos": "v",
+    "note": "contract -εω",
+    "origin": "Proto-Indo-European *kelh₁- “to call”. ἐκκλησία, “those called out”, is an assembly, and in the New Testament the church.",
+    "english": [
+      "ecclesiastical",
+      "Paraclete"
+    ]
+  },
+  {
+    "id": "σκοπέω",
+    "headword": "σκοπέω",
+    "lessons": [
+      4
+    ],
+    "forms": "σκοπεῖ",
+    "en": "looks at, considers",
+    "pos": "v",
+    "note": "contract -εω",
+    "origin": "Root σκεπ-/σκοπ- “look”; σκοπός “watcher, target”, ἐπίσκοπος “overseer”.",
+    "english": [
+      "telescope",
+      "microscope",
+      "scope",
+      "skeptic",
+      "bishop"
+    ]
+  },
+  {
+    "id": "τιμάω",
+    "headword": "τιμάω",
+    "lessons": [
+      4
+    ],
+    "forms": "τιμᾷ",
+    "en": "honours",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "From τιμή “honour, worth, price”.",
+    "english": [
+      "Timothy",
+      "timocracy"
+    ]
+  },
+  {
+    "id": "νικάω",
+    "headword": "νικάω",
+    "lessons": [
+      4
+    ],
+    "forms": "νικᾷ",
+    "en": "wins, conquers",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "From νίκη “victory”.",
+    "english": [
+      "Nike",
+      "Nicholas",
+      "Nicaea"
+    ]
+  },
+  {
+    "id": "ἐρωτάω",
+    "headword": "ἐρωτάω",
+    "lessons": [
+      4
+    ],
+    "forms": "ἐρωτᾷ",
+    "en": "asks",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "Related to ἔρομαι “to ask”. Not related to ἔρως “love”, despite the look.",
+    "english": [
+      "erotetic"
+    ]
+  },
+  {
+    "id": "βοάω",
+    "headword": "βοάω",
+    "lessons": [
+      4
+    ],
+    "forms": "βοᾷ",
+    "en": "shouts",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "From βοή “a shout”, probably imitating the sound.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "γελάω",
+    "headword": "γελάω",
+    "lessons": [
+      4
+    ],
+    "forms": "γελᾷ",
+    "en": "laughs",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "From γέλως “laughter”.",
+    "english": [
+      "gelotology"
+    ]
+  },
+  {
+    "id": "λαμβάνω",
+    "headword": "λαμβάνω",
+    "lessons": [
+      4
+    ],
+    "forms": "λαμβάνει",
+    "en": "takes, receives",
+    "pos": "v",
+    "origin": "Root λαβ-/ληβ-; λῆμμα “something taken”, συλλαβή “what is taken together”, ἐπίληψις “a seizure”.",
+    "english": [
+      "lemma",
+      "dilemma",
+      "syllable",
+      "epilepsy"
+    ]
+  },
+  {
+    "id": "κλαίω",
+    "headword": "κλαίω",
+    "lessons": [
+      4
+    ],
+    "forms": "κλαίει",
+    "en": "weeps, cries",
+    "pos": "v",
+    "origin": "Root κλαF- (with the lost letter digamma).",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "αὐτός",
+    "headword": "αὐτός",
+    "lessons": [
+      4
+    ],
+    "forms": "αὐτός, -ή, -ό",
+    "en": "he, she, it (in the oblique cases); self; same",
+    "pos": "pron",
+    "origin": "Uncertain. αὐτοψία is “seeing for oneself”.",
+    "english": [
+      "autograph",
+      "automatic",
+      "autonomy",
+      "autopsy"
+    ]
+  },
+  {
+    "id": "ἄλλος",
+    "headword": "ἄλλος",
+    "lessons": [
+      4
+    ],
+    "forms": "ἄλλος, -η, -ο",
+    "en": "other, another",
+    "pos": "adj",
+    "note": "neuter ἄλλο (with no -ν)",
+    "origin": "Proto-Indo-European *h₂élyos “other”, the same root as Latin alius and English “else”.",
+    "english": [
+      "allegory",
+      "allergy"
+    ]
+  },
+  {
+    "id": "δύο",
+    "headword": "δύο",
+    "lessons": [
+      4
+    ],
+    "forms": "δύο",
+    "en": "two",
+    "pos": "num",
+    "note": "indeclinable here",
+    "origin": "Proto-Indo-European *dwóh₁, the same root as English “two” and Latin duo.",
+    "english": [
+      "dyad"
+    ]
+  },
+  {
+    "id": "ἔρχομαι",
+    "headword": "ἔρχομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "ἔρχεται",
+    "en": "comes, goes",
+    "pos": "v",
+    "note": "deponent",
+    "origin": "Its other tenses come from different roots (aorist ἦλθον). The root ἐλυθ- gives προσήλυτος “one who has come over”.",
+    "english": [
+      "proselyte"
+    ]
+  },
+  {
+    "id": "δέχομαι",
+    "headword": "δέχομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "δέχεται",
+    "en": "receives, welcomes",
+    "pos": "v",
+    "note": "deponent",
+    "origin": "Proto-Indo-European *deḱ- “to take, accept”. συνεκδοχή is “understanding one thing with another”.",
+    "english": [
+      "synecdoche"
+    ]
+  },
+  {
+    "id": "μάχομαι",
+    "headword": "μάχομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "μάχεται",
+    "en": "fights (+ dat.)",
+    "pos": "v",
+    "note": "deponent",
+    "origin": "From μάχη “battle”.",
+    "english": [
+      "Telemachus",
+      "Andromache",
+      "logomachy"
+    ]
+  },
+  {
+    "id": "πορεύομαι",
+    "headword": "πορεύομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "πορεύεται",
+    "en": "travels, goes, marches",
+    "pos": "v",
+    "note": "deponent",
+    "origin": "From πόρος “passage, way”; Proto-Indo-European *per- “to cross over”, the same root as English “fare” and “ferry”. ἔμπορος is a traveller or merchant.",
+    "english": [
+      "pore",
+      "emporium"
+    ]
+  },
+  {
+    "id": "ἥδομαι",
+    "headword": "ἥδομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "ἥδεται",
+    "en": "is pleased, enjoys",
+    "pos": "v",
+    "note": "deponent",
+    "origin": "Related to ἡδύς “sweet” and ἡδονή “pleasure”; Proto-Indo-European *sweh₂d-, the same root as English “sweet”.",
+    "english": [
+      "hedonism"
+    ]
+  },
+  {
+    "id": "φοβέομαι",
+    "headword": "φοβέομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "φοβεῖται",
+    "en": "fears, is afraid (of)",
+    "pos": "v",
+    "note": "deponent, contracts like ποιέω",
+    "origin": "From φόβος, which in Homer means “panic, flight” and later “fear”.",
+    "english": [
+      "phobia",
+      "claustrophobia"
+    ]
+  },
+  {
+    "id": "γίγνομαι",
+    "headword": "γίγνομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "γίγνεται",
+    "en": "becomes, happens",
+    "pos": "v",
+    "note": "deponent",
+    "origin": "Proto-Indo-European *ǵenh₁- “to be born, beget”; Latin gignō and genus. γένεσις means “origin, birth”.",
+    "english": [
+      "genesis",
+      "genealogy",
+      "gene"
+    ]
+  },
+  {
+    "id": "βούλομαι",
+    "headword": "βούλομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "βούλεται",
+    "en": "wants, wishes",
+    "pos": "v",
+    "note": "deponent; + infinitive",
+    "origin": "Related to βουλή “plan, will, council”. The Athenian council was the Βουλή.",
+    "english": [
+      "abulia"
+    ]
+  },
+  {
+    "id": "παρασκευάζομαι",
+    "headword": "παρασκευάζομαι",
+    "lessons": [
+      5
+    ],
+    "forms": "παρασκευάζεται",
+    "en": "prepares (for oneself)",
+    "pos": "v",
+    "note": "middle; the active παρασκευάζει = prepares (for others)",
+    "origin": "παρά “beside” + σκευάζω “to equip” (σκεῦος “equipment, vessel”). παρασκευή, “preparation day”, is the day before the Sabbath in the Gospels (Mark 15:42) and still the Greek word for Friday.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "καθεύδω",
+    "headword": "καθεύδω",
+    "lessons": [
+      5
+    ],
+    "forms": "καθεύδει",
+    "en": "sleeps",
+    "pos": "v",
+    "origin": "κατά “down” + εὕδω “to sleep”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "μοχλός",
+    "headword": "μοχλός",
+    "lessons": [
+      5
+    ],
+    "forms": "ὁ μοχλός, -οῦ",
+    "en": "stake, bar",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain; any bar or lever.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "μακρός",
+    "headword": "μακρός",
+    "lessons": [
+      5
+    ],
+    "forms": "μακρός, -ά, -όν",
+    "en": "long, tall",
+    "pos": "adj",
+    "origin": "Proto-Indo-European *meh₂ḱ- “long, thin”; Latin macer.",
+    "english": [
+      "macro-",
+      "macron",
+      "macrobiotic"
+    ]
+  },
+  {
+    "id": "πάλιν",
+    "headword": "πάλιν",
+    "lessons": [
+      5
+    ],
+    "forms": "πάλιν",
+    "en": "again, back",
+    "pos": "adv",
+    "origin": "Uncertain. παλίνδρομος is “running back again”.",
+    "english": [
+      "palindrome",
+      "palimpsest"
+    ]
+  },
+  {
+    "id": "ἔπειτα",
+    "headword": "ἔπειτα",
+    "lessons": [
+      5
+    ],
+    "forms": "ἔπειτα",
+    "en": "then, next",
+    "pos": "adv",
+    "origin": "ἐπί + εἶτα “then”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἔτι",
+    "headword": "ἔτι",
+    "lessons": [
+      5
+    ],
+    "forms": "ἔτι",
+    "en": "still, yet",
+    "pos": "adv",
+    "origin": "Proto-Indo-European *eti “beyond, besides”, the same root as Latin et “and”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἀνήρ",
+    "headword": "ἀνήρ",
+    "lessons": [
+      6
+    ],
+    "forms": "ὁ ἀνήρ, ἀνδρός",
+    "en": "man (male), husband",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Proto-Indo-European *h₂nḗr “man”. Ἀνδρέας means “manly”.",
+    "english": [
+      "android",
+      "polyandry",
+      "Andrew",
+      "philanderer"
+    ]
+  },
+  {
+    "id": "πατήρ",
+    "headword": "πατήρ",
+    "lessons": [
+      6
+    ],
+    "forms": "ὁ πατήρ, πατρός",
+    "en": "father",
+    "pos": "n",
+    "gender": "m",
+    "note": "vocative πάτερ",
+    "origin": "Proto-Indo-European *ph₂tḗr, the same root as English “father” and Latin pater.",
+    "english": [
+      "patriarch",
+      "patriot",
+      "patronymic"
+    ]
+  },
+  {
+    "id": "μήτηρ",
+    "headword": "μήτηρ",
+    "lessons": [
+      6
+    ],
+    "forms": "ἡ μήτηρ, μητρός",
+    "en": "mother",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Proto-Indo-European *méh₂tēr, the same root as English “mother” and Latin māter. μητρόπολις is a mother city.",
+    "english": [
+      "metropolis"
+    ]
+  },
+  {
+    "id": "παῖς",
+    "headword": "παῖς",
+    "lessons": [
+      6
+    ],
+    "forms": "ὁ / ἡ παῖς, παιδός",
+    "en": "child, boy, girl; slave",
+    "pos": "n",
+    "gender": "m/f",
+    "origin": "Uncertain. παιδεία is education; παιδαγωγός was the slave who walked a boy to school.",
+    "english": [
+      "pediatrics",
+      "pedagogue",
+      "encyclopedia"
+    ]
+  },
+  {
+    "id": "νύξ",
+    "headword": "νύξ",
+    "lessons": [
+      6
+    ],
+    "forms": "ἡ νύξ, νυκτός",
+    "en": "night",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Proto-Indo-European *nókʷts, the same root as English “night” and Latin nox.",
+    "english": [
+      "nyctophobia"
+    ]
+  },
+  {
+    "id": "ὄνομα",
+    "headword": "ὄνομα",
+    "lessons": [
+      6
+    ],
+    "forms": "τὸ ὄνομα, ὀνόματος",
+    "en": "name",
+    "pos": "n",
+    "gender": "n",
+    "origin": "Proto-Indo-European *h₁nómn̥, the same root as English “name” and Latin nōmen.",
+    "english": [
+      "onomatopoeia",
+      "anonymous",
+      "synonym",
+      "pseudonym"
+    ]
+  },
+  {
+    "id": "πῦρ",
+    "headword": "πῦρ",
+    "lessons": [
+      6
+    ],
+    "forms": "τὸ πῦρ, πυρός",
+    "en": "fire",
+    "pos": "n",
+    "gender": "n",
+    "origin": "Proto-Indo-European *péh₂wr̥, the same root as English “fire”.",
+    "english": [
+      "pyre",
+      "pyromaniac",
+      "pyrotechnics"
+    ]
+  },
+  {
+    "id": "χείρ",
+    "headword": "χείρ",
+    "lessons": [
+      6
+    ],
+    "forms": "ἡ χείρ, χειρός",
+    "en": "hand",
+    "pos": "n",
+    "gender": "f",
+    "origin": "Uncertain. χειρουργία, “handiwork”, gives “surgery”.",
+    "english": [
+      "surgery",
+      "chiropractor"
+    ]
+  },
+  {
+    "id": "ναῦς",
+    "headword": "ναῦς",
+    "lessons": [
+      6
+    ],
+    "forms": "ἡ ναῦς, νεώς",
+    "en": "ship",
+    "pos": "n",
+    "gender": "f",
+    "note": "irregular; compare τὸ πλοῖον",
+    "origin": "Proto-Indo-European *neh₂us “boat”; Latin nāvis. ναυσία, seasickness, gives “nausea”.",
+    "english": [
+      "nautical",
+      "nausea",
+      "navy"
+    ]
+  },
+  {
+    "id": "ὀφθαλμός",
+    "headword": "ὀφθαλμός",
+    "lessons": [
+      6
+    ],
+    "forms": "ὁ ὀφθαλμός, -οῦ",
+    "en": "eye",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Built on the root ὀπ- “see”, as in ὤψ “eye” and ὄψομαι “I will see”.",
+    "english": [
+      "ophthalmology"
+    ]
+  },
+  {
+    "id": "βλάπτω",
+    "headword": "βλάπτω",
+    "lessons": [
+      6
+    ],
+    "forms": "βλάπτει",
+    "en": "harms, hurts",
+    "pos": "v",
+    "origin": "Uncertain. Possibly the first part of βλασφημία “speaking harm”, but that is disputed.",
+    "english": [
+      "blasphemy (possibly)"
+    ]
+  },
+  {
+    "id": "ἐμβάλλω",
+    "headword": "ἐμβάλλω",
+    "lessons": [
+      6
+    ],
+    "forms": "ἐμβάλλει",
+    "en": "throws in, thrusts in",
+    "pos": "v",
+    "origin": "ἐν “in” + βάλλω “to throw”. ἔμβλημα is “something put in”; διάβολος, from διαβάλλω, is a slanderer.",
+    "english": [
+      "emblem",
+      "symbol",
+      "problem",
+      "ballistics",
+      "devil"
+    ]
+  },
+  {
+    "id": "θερμαίνω",
+    "headword": "θερμαίνω",
+    "lessons": [
+      6
+    ],
+    "forms": "θερμαίνει",
+    "en": "heats, warms",
+    "pos": "v",
+    "origin": "From θερμός “hot”.",
+    "english": [
+      "thermal",
+      "thermometer",
+      "thermos"
+    ]
+  },
+  {
+    "id": "τις",
+    "headword": "τις",
+    "lessons": [
+      6
+    ],
+    "forms": "τις, τι",
+    "en": "someone, something; a certain (enclitic)",
+    "pos": "pron",
+    "origin": "The unaccented (enclitic) partner of τίς “who?”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "οὐδείς",
+    "headword": "οὐδείς",
+    "lessons": [
+      6
+    ],
+    "forms": "οὐδείς, οὐδεμία, οὐδέν",
+    "en": "no one, nothing; no (adjective)",
+    "pos": "pron",
+    "origin": "οὐδέ “not even” + εἷς “one”, so “not even one”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ἐμαυτόν",
+    "headword": "ἐμαυτόν",
+    "lessons": [
+      6
+    ],
+    "forms": "ἐμαυτόν, σεαυτόν, ἑαυτόν",
+    "en": "myself, yourself, himself/herself/itself",
+    "pos": "pron",
+    "origin": "ἐμέ “me” + αὐτόν “self”; likewise σε-αυτόν and ἑ-αυτόν.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "πρῶτον",
+    "headword": "πρῶτον",
+    "lessons": [
+      6
+    ],
+    "forms": "πρῶτον",
+    "en": "first",
+    "pos": "adv",
+    "origin": "From πρό “before”.",
+    "english": [
+      "prototype",
+      "protagonist",
+      "protocol",
+      "proton"
+    ]
+  },
+  {
+    "id": "ὕστατον",
+    "headword": "ὕστατον",
+    "lessons": [
+      6
+    ],
+    "forms": "ὕστατον",
+    "en": "last",
+    "pos": "adv",
+    "origin": "Superlative of ὕστερος “later”. The figure of speech ὕστερον πρότερον puts the later thing first.",
+    "english": [
+      "hysteron proteron"
+    ]
+  },
+  {
+    "id": "εὐθύς",
+    "headword": "εὐθύς",
+    "lessons": [
+      6
+    ],
+    "forms": "εὐθύς",
+    "en": "at once, immediately",
+    "pos": "adv",
+    "origin": "Originally the adjective “straight, direct”. Mark's Gospel uses εὐθύς over forty times.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "οὕτως",
+    "headword": "οὕτως",
+    "lessons": [
+      6
+    ],
+    "forms": "οὕτως",
+    "en": "thus, in this way, so",
+    "pos": "adv",
+    "origin": "Adverb from οὗτος “this”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "καθίζω",
+    "headword": "καθίζω",
+    "lessons": [
+      7
+    ],
+    "forms": "καθίζει",
+    "en": "sits (down), seats",
+    "pos": "v",
+    "origin": "κατά “down” + ἵζω “to sit”; Proto-Indo-European *sed-, the same root as English “sit”. καθέδρα is a seat.",
+    "english": [
+      "cathedral"
+    ]
+  },
+  {
+    "id": "ἐξάγω",
+    "headword": "ἐξάγω",
+    "lessons": [
+      7
+    ],
+    "forms": "ἐξάγει",
+    "en": "leads out",
+    "pos": "v",
+    "origin": "ἐκ “out of” + ἄγω “to lead”.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "ψηλαφάω",
+    "headword": "ψηλαφάω",
+    "lessons": [
+      7
+    ],
+    "forms": "ψηλαφᾷ",
+    "en": "feels, gropes",
+    "pos": "v",
+    "note": "contract -αω",
+    "origin": "Uncertain. In the New Testament, “that they might feel after him” (Acts 17:27), “handle me and see” (Luke 24:39).",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "κρύπτω",
+    "headword": "κρύπτω",
+    "lessons": [
+      7
+    ],
+    "forms": "κρύπτει",
+    "en": "hides",
+    "pos": "v",
+    "origin": "Root κρυφ-/κρυβ-; κρυπτός “hidden”.",
+    "english": [
+      "crypt",
+      "cryptic",
+      "cryptography",
+      "Apocrypha"
+    ]
+  },
+  {
+    "id": "κολάζω",
+    "headword": "κολάζω",
+    "lessons": [
+      7
+    ],
+    "forms": "κολάζει",
+    "en": "punishes",
+    "pos": "v",
+    "origin": "From κόλος “docked, cut short”, so first “to prune, check”, then “to punish”. Compare κόλασις (Matthew 25:46).",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "κριός",
+    "headword": "κριός",
+    "lessons": [
+      7
+    ],
+    "forms": "ὁ κριός, -οῦ",
+    "en": "ram",
+    "pos": "n",
+    "gender": "m",
+    "origin": "Uncertain.",
+    "english": [
+
+    ]
+  },
+  {
+    "id": "τυφλός",
+    "headword": "τυφλός",
+    "lessons": [
+      7
+    ],
+    "forms": "τυφλός, -ή, -όν",
+    "en": "blind",
+    "pos": "adj",
+    "origin": "Probably related to τῦφος “smoke, mist”, so “befogged”.",
+    "english": [
+      "typhlology"
+    ]
+  },
+  {
+    "id": "ὑπό",
+    "headword": "ὑπό",
+    "lessons": [
+      7
+    ],
+    "forms": "ὑπό + dat.",
+    "en": "under (where something is)",
+    "pos": "prep",
+    "origin": "Proto-Indo-European *(s)upo “under”; Latin sub. ὑποκριτής is an actor, one who answers from under a mask.",
+    "english": [
+      "hypothesis",
+      "hypodermic",
+      "hypocrite"
+    ]
+  },
+  {
+    "id": "ἐπί",
+    "headword": "ἐπί",
+    "lessons": [
+      7
+    ],
+    "forms": "ἐπί + dat.",
+    "en": "on, at, upon",
+    "pos": "prep",
+    "origin": "Proto-Indo-European *h₁epi “on, at”.",
+    "english": [
+      "epidemic",
+      "epilogue",
+      "epitaph",
+      "Epiphany",
+      "episcopal"
+    ]
+  },
+  {
+    "id": "εἷς",
+    "headword": "εἷς",
+    "lessons": [
+      7
+    ],
+    "forms": "εἷς, μία, ἕν",
+    "en": "one",
+    "pos": "num",
+    "origin": "Proto-Indo-European *sem- “one”, the same root as English “same”. ὑφ’ ἕν “under one” gives “hyphen”.",
+    "english": [
+      "hyphen",
+      "henotheism"
+    ]
+  },
+  {
+    "id": "τρεῖς",
+    "headword": "τρεῖς",
+    "lessons": [
+      7
+    ],
+    "forms": "τρεῖς, τρία",
+    "en": "three",
+    "pos": "num",
+    "origin": "Proto-Indo-European *tréyes, the same root as English “three” and Latin trēs.",
+    "english": [
+      "tripod",
+      "trilogy"
+    ]
+  },
+  {
+    "id": "τέτταρες",
+    "headword": "τέτταρες",
+    "lessons": [
+      7
+    ],
+    "forms": "τέτταρες, τέτταρα",
+    "en": "four",
+    "pos": "num",
+    "origin": "Proto-Indo-European *kʷetwóres, the same root as English “four” and Latin quattuor.",
+    "english": [
+      "tetrahedron",
+      "tetrarch",
+      "Tetragrammaton"
+    ]
+  },
+  {
+    "id": "πέντε",
+    "headword": "πέντε",
+    "lessons": [
+      7
+    ],
+    "forms": "πέντε",
+    "en": "five",
+    "pos": "num",
+    "origin": "Proto-Indo-European *pénkʷe, the same root as English “five”. πεντηκοστή is “the fiftieth (day)”.",
+    "english": [
+      "pentagon",
+      "Pentateuch",
+      "Pentecost"
+    ]
+  },
+  {
+    "id": "ἕξ",
+    "headword": "ἕξ",
+    "lessons": [
+      7
+    ],
+    "forms": "ἕξ",
+    "en": "six",
+    "pos": "num",
+    "origin": "Proto-Indo-European *swéḱs, the same root as English “six”. Homer's metre is the six-foot hexameter.",
+    "english": [
+      "hexagon",
+      "hexameter"
+    ]
+  },
+  {
+    "id": "ἑπτά",
+    "headword": "ἑπτά",
+    "lessons": [
+      7
+    ],
+    "forms": "ἑπτά",
+    "en": "seven",
+    "pos": "num",
+    "origin": "Proto-Indo-European *septḿ̥, the same root as English “seven” and Latin septem.",
+    "english": [
+      "heptagon",
+      "heptathlon"
+    ]
+  },
+  {
+    "id": "ὀκτώ",
+    "headword": "ὀκτώ",
+    "lessons": [
+      7
+    ],
+    "forms": "ὀκτώ",
+    "en": "eight",
+    "pos": "num",
+    "origin": "Proto-Indo-European *oḱtṓw, the same root as English “eight” and Latin octō.",
+    "english": [
+      "octopus",
+      "octagon"
+    ]
+  },
+  {
+    "id": "ἐννέα",
+    "headword": "ἐννέα",
+    "lessons": [
+      7
+    ],
+    "forms": "ἐννέα",
+    "en": "nine",
+    "pos": "num",
+    "origin": "Proto-Indo-European *h₁néwn̥, the same root as English “nine” and Latin novem.",
+    "english": [
+      "ennead"
+    ]
+  },
+  {
+    "id": "δέκα",
+    "headword": "δέκα",
+    "lessons": [
+      7
+    ],
+    "forms": "δέκα",
+    "en": "ten",
+    "pos": "num",
+    "origin": "Proto-Indo-European *déḱm̥, the same root as English “ten” and Latin decem. δεκάλογος is the Ten Commandments.",
+    "english": [
+      "decade",
+      "Decalogue",
+      "decathlon"
+    ]
+  }
+]

@@ -1,5 +1,7 @@
 # A Creative Odyssey
 
+**https://acreativeodyssey.com**
+
 Learn Ancient Greek by reading the story of the *Odyssey*. Module 1 ("The Cyclops", Odyssey 9) is built
 from `content/greek-module-1-spec.md`.
 
@@ -10,25 +12,48 @@ backend/                         Go server (gin + gorm + pure-Go SQLite + bcrypt
   main.go
   config/config.go               env vars (below)
   db/db.go                       User, Session, Progress models
-  server/server.go               routes, static files, page guard, CSRF guard
+  server/server.go               routes, serves the built React app (SPA fallback), CSRF guard
   server/auth.go                 signup / login / logout / me, sessions, rate limit
-  server/content.go              lesson data + progress API
+  server/content.go              lesson data, dictionary, progress API
+  server/forum.go                the Agora: threads, replies, libations (likes)
   server/server_test.go
 content/
   greek-module-1-spec.md         source of truth for Module 1
+  dictionary-origins.yaml        word origins + English derivatives for the dictionary
+  build/dictionary.json          generated dictionary — public
   build/module-1/*.json          generated lesson data — served only to logged-in users
 tools/build_content.rb           spec → content/build (stock Ruby, no gems)
-frontend/                        static site (public files only)
-  index.html, forum.html         public
-  login.html, signup.html        accounts
-  module.html, lesson.html?n=0…7, story.html, test.html   need an account
-  assets/js/app.js               API client, auth, content, progress, layout
-  assets/js/greek.js             Beta-Code typing, Greek keyboard, answer matching (§6.5)
-  assets/js/exercises.js         all exercise types from §6.4
-  assets/js/lesson.js            lesson page sections in §5.3 order
+frontend/                        React + TypeScript + Vite single-page app
+  src/main.tsx                   routes
+  src/context/                   Auth, Progress (autosave), GreekKeyboard + GreekInput
+  src/lib/                       api, content cache, greek (§6.5), grading (§6.4), mastery, types
+  src/components/                Layout, Reader, Flashcards, exercises/Exercise
+  src/pages/                     Home, About, Dictionary, Forum, ForumThread, ForumNew, AuthPage, ModulePage, LessonPage, StoryPage, TestPage, NotFound
+  dist/                          build output (git-ignored), served by Go
 ```
 
+Routes: `/`, `/about`, `/support`, `/support/thanks`, `/privacy`, `/dictionary`, `/forum`, `/forum/:id`, `/login`, `/signup`, and behind login `/forum/new`, `/module-1`, `/module-1/lesson-0` … `lesson-7`,
+`/module-1/story`, `/module-1/test`.
+
 ## Run locally
+
+**Day to day (hot reload):** two terminals.
+
+```bash
+cd backend && go run .
+```
+
+```bash
+cd frontend && npm install && npm run dev
+```
+
+Open http://localhost:5174. Vite forwards `/api` to Go on :8090, so logins work the same.
+
+**Like production:** build once, then Go serves everything on one port.
+
+```bash
+cd frontend && npm run build
+```
 
 ```bash
 cd backend && go run .
@@ -46,7 +71,21 @@ Tests:
 cd backend && go test ./...
 ```
 
-**Local test account:** `sailor@example.test` / `ithaca-dev-2026` (in `backend/odyssey.db`; delete the
+```bash
+cd frontend && npm run typecheck && npm test
+```
+
+**Admins** (👑 crown on their name and avatar; can delete any post, several at once, or everything one person wrote):
+
+```bash
+cd backend && go run . admin grant you@example.com
+```
+
+That promotes an existing account, or creates a new admin account (it asks for a name and a password, which isn't shown as you type).
+`go run . admin list` shows admins; `go run . admin revoke EMAIL` removes the crown. Admin rights can't be gained through the website.
+Every admin deletion is logged by the server as a `MODERATION` line.
+
+**Local test account:** `sailor@example.test` / `ithaca-dev-2026`; a second one for trying moderation: `troll@example.test` / `agora-troll-2026` (in `backend/odyssey.db`; delete the
 file to start fresh).
 
 ## Configuration
@@ -55,9 +94,13 @@ file to start fresh).
 |---|---|---|
 | `PORT` | `8090` | |
 | `DATABASE_PATH` | `odyssey.db` | SQLite file |
-| `FRONTEND_DIR` | `../frontend` | public static files |
+| `FRONTEND_DIR` | `../frontend/dist` | the built React app |
 | `CONTENT_DIR` | `../content/build` | lesson JSON, login required |
 | `COOKIE_SECURE` | `false` | **set `true` in production** (HTTPS) |
+| `PUBLIC_URL` | `http://localhost:$PORT` | the site's address; Stripe sends donors back here |
+| `RESEND_API_KEY` | – | [Resend](https://resend.com) key for emails; when unset, emails are printed to the server log (handy locally) |
+| `EMAIL_FROM` | `A Creative Odyssey <onboarding@resend.dev>` | sender; its domain must be verified in Resend |
+| `STRIPE_SECRET_KEY` | – | `sk_test_…` or `sk_live_…`; when unset, the donation form shows "Donations open soon" |
 
 ## API
 
@@ -66,7 +109,24 @@ file to start fresh).
 | `POST /api/auth/signup` `{name,email,password}` | – | 201 + session cookie; 409 if email taken |
 | `POST /api/auth/login` `{email,password}` | – | 200 + session cookie; 401 on bad credentials |
 | `POST /api/auth/logout` | – | 204; deletes the session server-side |
-| `GET /api/me` | – | `{user}`, or `{user: null}` when logged out |
+| `GET /api/me` | – | `{user}` (with `is_admin`, `email_verified`), or `{user: null}` when logged out |
+| `POST /api/auth/verify` `{token}` | – | confirms the email (link from the signup email; 48 h, one use) |
+| `POST /api/auth/resend-verification` | ✓ | new confirmation email (3 per hour) |
+| `POST /api/auth/forgot` `{email}` | – | emails a reset link if the account exists; same answer either way |
+| `POST /api/auth/reset` `{token,password}` | – | new password (link valid 1 h, one use); signs out other devices, logs this one in |
+| `GET /api/forum/categories` | – | categories with thread counts |
+| `GET /api/forum/threads?category=&q=&sort=latest\|top\|unanswered&page=` | – | 20 per page; pinned first |
+| `GET /api/forum/threads/:id` | – | thread + replies; counts a view |
+| `POST /api/forum/threads` `{category,title,body}` | ✓ | title 5–150 chars, body ≤ 10,000 |
+| `POST /api/forum/threads/:id/replies` `{body}` | ✓ | |
+| `PUT /api/forum/threads/:id` `{title,body}`, `PUT /api/forum/replies/:id` `{body}` | ✓ | own posts only; sets `edited_at` |
+| `DELETE /api/forum/threads/:id`, `DELETE /api/forum/replies/:id` | ✓ | own posts, or any post for admins |
+| `POST /api/forum/libations` `{kind:"t"\|"r", id}` | ✓ | toggles a like; returns `{liked, libations}` |
+| `POST /api/forum/admin/delete` `{threads:[…], replies:[…], user_id}` | 👑 | admins only: delete selected posts and/or everything by one user |
+| `GET /api/donate` | – | `{enabled, test_mode, min_cents, max_cents}` |
+| `POST /api/donate` `{amount_cents}` | – | $1–$1,000; creates a Stripe Checkout session, returns `{url}` |
+| `GET /api/donate/session/:id` | – | amount and paid status, for the thank-you page |
+| `GET /api/dictionary` | – | every Module 1 word with meaning, origin, English derivatives |
 | `GET /api/modules/1/{module,test,lesson-N}.json` | ✓ | 401 without a session |
 | `GET /api/progress` / `PUT /api/progress` `{progress:{…}}` | ✓ | per-user progress blob (≤256 KB) |
 
@@ -77,21 +137,36 @@ file to start fresh).
   The database stores only the token's SHA-256, and logout deletes it.
 - CSRF: every `POST`/`PUT` to `/api` must be `application/json`, and is refused if its `Origin` is another site.
 - Login and signup are limited to 10 attempts per IP per 15 minutes (in memory, per instance).
+- Email confirmation: signup sends a link (48 h). Unconfirmed accounts can study but can't post, reply or like in the Agora.
+  Accounts that existed before this feature were marked confirmed. Admins made with the CLI are confirmed.
+- Password reset: a one-hour, one-use link by email. Only token hashes are stored. Using it signs out every other session.
+- Without `RESEND_API_KEY`, the server prints each email (with its link) to its log, so you can test locally.
   Unknown emails and wrong passwords get the same answer, and take the same time.
-- Logged-out visits to module/lesson/story/test pages are redirected to the login page by the server.
+- Logged-out visits to module/lesson/story/test pages are sent to the login page by the app; the lesson data itself is only served by the API to logged-in users.
 
 ## Deviations from the spec (decided by the owner)
 
 - Spec §3.3 says v1 has no accounts and no forum. This site requires an account for lesson content
   and keeps the forum.
-- Spec §5.1 suggests a static site generator; this uses plain HTML + a Go backend instead.
+- Spec §5.1 suggests a static site generator; this is a React single-page app served by a Go backend.
 
 ## Not done yet
 
-- Password reset and email verification (needs an email provider).
-- Forum backend (the Agora is still dummy data).
+See [LAUNCH.md](LAUNCH.md) for the launch checklist.
+
+
+- Agora: no pinning UI, banning accounts, notifications or reports yet. Posting is limited to 20 posts per user per 10 minutes.
 - `/review/` (spaced repetition across lessons) and `/reference/` (paradigm charts, glossary).
 - Dark mode; self-hosted Greek font files (currently Google Fonts GFS Didot).
 - Images: every lesson has an empty image slot; needs `assets.yaml` + licensed art.
 - Greek text needs a human proofread before public release (spec §9.1).
-- Real Buy Me a Coffee username in `index.html`.
+- Membership/support link on the About page (empty slot in `frontend/src/pages/About.tsx`).
+- Word origins in `content/dictionary-origins.yaml` need a proofread too; the dictionary only covers Module 1 words.
+
+## Contributing and licences
+
+Corrections to the Greek and English are very welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+- Code: [MIT](LICENSE)
+- Course content (`content/`): [CC BY-SA 4.0](content/LICENSE.md)
+- The creator's photo (`frontend/public/images/moroni.jpg`): all rights reserved
