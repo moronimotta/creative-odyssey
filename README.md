@@ -105,7 +105,7 @@ file to start fresh).
 | `FRONTEND_DIR` | `../frontend/dist` | the built React app |
 | `CONTENT_DIR` | – | lesson JSON folder; by default the copy built into the server (`backend/content`) |
 | `COOKIE_SECURE` | `false` | **set `true` in production** (HTTPS) |
-| `PUBLIC_URL` | `http://localhost:$PORT` | the site's address; Stripe sends donors back here |
+| `PUBLIC_URL` | on Vercel: the production domain (previews: their own URL); else `http://localhost:$PORT` | the site's address for email links and Stripe's return links; logged at start-up |
 | `RESEND_API_KEY` | – | [Resend](https://resend.com) key for emails; when unset, emails are printed to the server log (handy locally) |
 | `EMAIL_FROM` | `A Creative Odyssey <onboarding@resend.dev>` | sender; its domain must be verified in Resend |
 | `CLIENT_IP_HEADER` | – | header your host sets with the visitor's IP (Fly.io: `Fly-Client-IP`, Cloudflare: `CF-Connecting-IP`) |
