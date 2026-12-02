@@ -2,7 +2,6 @@ package server
 
 import (
 	"fmt"
-	"path/filepath"
 	"testing"
 
 	"creativeodyssey/db"
@@ -11,7 +10,8 @@ import (
 // makeAdmin flips the flag straight in the database, as the CLI command does.
 func makeAdmin(t *testing.T, dir, email string) {
 	t.Helper()
-	database, err := db.Connect(filepath.Join(dir, "test.db"))
+	_ = dir
+	database, err := db.Connect(testTarget)
 	if err != nil {
 		t.Fatal(err)
 	}

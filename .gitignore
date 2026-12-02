@@ -8,3 +8,5 @@ frontend/*.tsbuildinfo
 # local secrets (Stripe / Resend keys)
 .env
 *.env
+
+LAUNCH.md

@@ -3,10 +3,13 @@ package db
 import (
 	"fmt"
 	"log"
+	"net/url"
 	"os"
+	"strings"
 	"time"
 
 	"github.com/glebarez/sqlite"
+	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"
 )
@@ -89,15 +92,34 @@ type Libation struct {
 	PostID uint   `gorm:"primaryKey;index"`
 }
 
-// Connect opens (or creates) the SQLite file and migrates the schema.
-// Pure Go driver, so no cgo is needed.
-func Connect(path string) (*gorm.DB, error) {
-	dsn := path + "?_pragma=foreign_keys(1)&_pragma=busy_timeout(5000)&_pragma=journal_mode(WAL)"
-	gdb, err := gorm.Open(sqlite.Open(dsn), &gorm.Config{Logger: logger.New(log.New(os.Stdout, "\r\n", log.LstdFlags), logger.Config{
-		SlowThreshold: 200 * time.Millisecond, LogLevel: logger.Warn, IgnoreRecordNotFoundError: true,
-	})})
-	if err != nil {
-		return nil, fmt.Errorf("open %s: %w", path, err)
+// Connect opens the database and migrates the schema. target is either a Postgres URL
+// (postgres://… or postgresql://…, e.g. Neon) or a SQLite file path (local development, tests).
+func Connect(target string) (*gorm.DB, error) {
+	cfg := &gorm.Config{Logger: logger.New(log.New(os.Stdout, "\r\n", log.LstdFlags), logger.Config{
+		SlowThreshold: 500 * time.Millisecond, LogLevel: logger.Warn, IgnoreRecordNotFoundError: true,
+	})}
+	var gdb *gorm.DB
+	var err error
+	if IsPostgres(target) {
+		// Simple protocol: no server-side prepared statements, so Neon's pooled (pgbouncer) URL works too.
+		gdb, err = gorm.Open(postgres.New(postgres.Config{DSN: target, PreferSimpleProtocol: true}), cfg)
+		if err != nil {
+			return nil, fmt.Errorf("connect to Postgres at %s: %w", redact(target), err)
+		}
+		sqlDB, err := gdb.DB()
+		if err != nil {
+			return nil, err
+		}
+		sqlDB.SetMaxOpenConns(10)
+		sqlDB.SetMaxIdleConns(5)
+		sqlDB.SetConnMaxIdleTime(5 * time.Minute) // let Neon scale to zero when idle
+	} else {
+		// Pure-Go SQLite driver, so no cgo is needed.
+		dsn := target + "?_pragma=foreign_keys(1)&_pragma=busy_timeout(5000)&_pragma=journal_mode(WAL)"
+		gdb, err = gorm.Open(sqlite.Open(dsn), cfg)
+		if err != nil {
+			return nil, fmt.Errorf("open %s: %w", target, err)
+		}
 	}
 	// Accounts made before email confirmation existed are treated as confirmed (grandfathered).
 	grandfather := gdb.Migrator().HasTable(&User{}) && !gdb.Migrator().HasColumn(&User{}, "EmailVerifiedAt")
@@ -110,4 +132,18 @@ func Connect(path string) (*gorm.DB, error) {
 		}
 	}
 	return gdb, nil
+}
+
+// IsPostgres reports whether target is a Postgres connection URL rather than a SQLite file.
+func IsPostgres(target string) bool {
+	return strings.HasPrefix(target, "postgres://") || strings.HasPrefix(target, "postgresql://")
+}
+
+// redact hides the password in a connection URL, for logs and error messages.
+func redact(target string) string {
+	u, err := url.Parse(target)
+	if err != nil {
+		return "(unparseable URL)"
+	}
+	return u.Host + u.Path
 }

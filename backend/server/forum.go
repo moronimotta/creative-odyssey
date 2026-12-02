@@ -150,7 +150,8 @@ func (s *Server) listThreads(c *gin.Context) {
 			term = string([]rune(term)[:100])
 		}
 		like := "%" + strings.NewReplacer(`\`, `\\`, "%", `\%`, "_", `\_`).Replace(term) + "%"
-		q = q.Where(`(title LIKE ? ESCAPE '\' OR body LIKE ? ESCAPE '\')`, like, like)
+		// LOWER(…) LIKE LOWER(?) is case-insensitive on both SQLite and Postgres (Postgres LIKE alone isn't).
+		q = q.Where(`(LOWER(title) LIKE LOWER(?) ESCAPE '\' OR LOWER(body) LIKE LOWER(?) ESCAPE '\')`, like, like)
 	}
 	switch c.DefaultQuery("sort", "latest") {
 	case "top":

@@ -35,6 +35,14 @@ export function Home() {
             </Link>
             <Link className="btn btn-ghost" to="/forum">Visit the Agora</Link>
           </div>
+          <figure className="hero-art">
+            <img
+              src="/images/hero-cyclops.webp"
+              width={1280}
+              height={720}
+              alt="Pixel-art scene in the Cyclops's cave: Odysseus, in a red-crested helmet, offers a bowl of wine to the one-eyed giant Polyphemus, beside a fire, shelves of cheeses and a sleeping sheep."
+            />
+          </figure>
         </div>
         <svg className="hero-waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0 50 C 180 10 360 90 540 50 S 900 10 1080 50 S 1350 80 1440 45 V90 H0 Z" fill="#f5ecd7" opacity="0.35" />

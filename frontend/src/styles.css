@@ -269,6 +269,26 @@ h1, h2, h3, h4 {
 }
 .hero-lede { max-width: 620px; margin: 0 auto 2.2rem; font-size: 1.3rem; color: var(--parchment); }
 .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.hero-art {
+  margin: 3rem auto 0;
+  max-width: 880px;
+  position: relative;
+  z-index: 1; /* above the waves */
+}
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated; /* keep the pixel art crisp when scaled */
+  border: 3px solid var(--gold);
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45), 0 0 0 6px rgba(200, 160, 74, 0.15);
+  background: #2d2140;
+}
+@media (max-width: 760px) {
+  .hero-art { margin-top: 2rem; }
+  .hero-art img { border-width: 2px; border-radius: 6px; }
+}
 .hero-waves {
   position: absolute;
   left: 0;

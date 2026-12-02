@@ -3,8 +3,10 @@ package server
 import (
 	"bytes"
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"net/http/httptest"
+	"net/url"
 	"os"
 	"path/filepath"
 	"strings"
@@ -12,6 +14,8 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
+	"gorm.io/driver/postgres"
+	"gorm.io/gorm"
 
 	"creativeodyssey/config"
 	"creativeodyssey/db"
@@ -71,7 +75,8 @@ func setup(t *testing.T, opts ...func(*config.Config)) (*client, string) {
 	t.Helper()
 	gin.SetMode(gin.TestMode)
 	dir := t.TempDir()
-	database, err := db.Connect(filepath.Join(dir, "test.db"))
+	testTarget = testDatabase(t, dir)
+	database, err := db.Connect(testTarget)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -101,7 +106,9 @@ func setup(t *testing.T, opts ...func(*config.Config)) (*client, string) {
 		SessionTTL:  time.Hour,
 	}
 	for _, o := range opts {
-		o(&cfg)
+		if o != nil {
+			o(&cfg)
+		}
 	}
 	srv := New(database, cfg)
 	testMailer = &fakeMailer{ch: make(chan Email, 100)}
@@ -315,4 +322,76 @@ func (c *client) signupVerified(body map[string]string) {
 	c.do("POST", "/api/auth/signup", body, 201)
 	e := waitForEmail(c.t, body["email"])
 	c.do("POST", "/api/auth/verify", map[string]string{"token": linkToken(c.t, e)}, 200)
+}
+
+// testTarget is the database of the most recent setup().
+var testTarget string
+
+// testDatabase is a fresh SQLite file, or, when TEST_DATABASE_URL is set, a fresh Postgres
+// schema that is dropped after the test (so the suite can run against Neon without touching real tables).
+func testDatabase(t *testing.T, dir string) string {
+	t.Helper()
+	base := os.Getenv("TEST_DATABASE_URL")
+	if base == "" {
+		return filepath.Join(dir, "test.db")
+	}
+	schema := fmt.Sprintf("test_%d", time.Now().UnixNano())
+	admin, err := gorm.Open(postgres.New(postgres.Config{DSN: base, PreferSimpleProtocol: true}), &gorm.Config{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := admin.Exec("CREATE SCHEMA " + schema).Error; err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() {
+		admin.Exec("DROP SCHEMA " + schema + " CASCADE")
+		if sqlDB, err := admin.DB(); err == nil {
+			sqlDB.Close()
+		}
+	})
+	sep := "?"
+	if strings.Contains(base, "?") {
+		sep = "&"
+	}
+	// Neon's proxy drops a plain search_path parameter, but passes "options".
+	target := base + sep + "options=" + url.QueryEscape("-c search_path="+schema)
+	// Safety: never let tests write into a real schema.
+	probe, err := gorm.Open(postgres.New(postgres.Config{DSN: target, PreferSimpleProtocol: true}), &gorm.Config{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	var sp string
+	probe.Raw("SHOW search_path").Scan(&sp)
+	if sqlDB, err := probe.DB(); err == nil {
+		sqlDB.Close()
+	}
+	if sp != schema {
+		t.Fatalf("test schema not applied (search_path = %q); refusing to run against the real tables", sp)
+	}
+	return target
+}
+
+func TestClientIPBehindProxy(t *testing.T) {
+	ipOf := func(cfg func(*config.Config), header map[string]string) string {
+		t.Helper()
+		c, _ := setup(t, cfg)
+		var got string
+		r := c.router.(*gin.Engine)
+		r.GET("/__ip", func(ctx *gin.Context) { got = ctx.ClientIP() })
+		c.send("GET", "/__ip", nil, header)
+		return got
+	}
+	spoof := map[string]string{"X-Forwarded-For": "6.6.6.6", "Fly-Client-IP": "7.7.7.7"}
+	// Default: forwarding headers are ignored, so nobody can fake an IP to dodge the limits.
+	if ip := ipOf(nil, spoof); ip != "192.0.2.1" {
+		t.Fatalf("default ClientIP = %s", ip)
+	}
+	// Fly.io style: the platform header wins.
+	if ip := ipOf(func(c *config.Config) { c.ClientIPHeader = "Fly-Client-IP" }, spoof); ip != "7.7.7.7" {
+		t.Fatalf("platform header ClientIP = %s", ip)
+	}
+	// Render/Railway style: X-Forwarded-For from a trusted proxy range.
+	if ip := ipOf(func(c *config.Config) { c.TrustedProxies = []string{"192.0.2.0/24"} }, spoof); ip != "6.6.6.6" {
+		t.Fatalf("trusted proxy ClientIP = %s", ip)
+	}
 }

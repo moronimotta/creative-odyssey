@@ -40,7 +40,12 @@ func New(database *gorm.DB, cfg config.Config) *Server {
 func (s *Server) Router() *gin.Engine {
 	r := gin.New()
 	r.Use(gin.Logger(), gin.Recovery())
-	_ = r.SetTrustedProxies(nil) // ClientIP() = the real peer; set proxies here when deploying behind one
+	// ClientIP() feeds the rate limits, so it must be the visitor, not the hosting proxy.
+	// By default it's the direct peer (no forwarding headers believed, so they can't be spoofed).
+	r.TrustedPlatform = s.cfg.ClientIPHeader // e.g. "Fly-Client-IP": a header the host overwrites on every request
+	if err := r.SetTrustedProxies(s.cfg.TrustedProxies); err != nil {
+		log.Fatalf("TRUSTED_PROXIES: %v", err)
+	}
 
 	api := r.Group("/api", sameOriginWrites())
 	api.GET("/me", s.me)

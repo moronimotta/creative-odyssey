@@ -10,8 +10,8 @@ import (
 
 type Config struct {
 	Port string
-	// SQLite file holding users, sessions and progress.
-	DatabasePath string
+	// Where the data lives: DATABASE_URL (Postgres, e.g. Neon) if set, else the SQLite file DATABASE_PATH.
+	Database string
 	// Built React app (frontend/dist, from `npm run build`).
 	FrontendDir string
 	// Generated lesson JSON (tools/build_content.rb). Served only to logged-in users.
@@ -29,12 +29,17 @@ type Config struct {
 	ResendAPIKey string
 	// Sender, e.g. "A Creative Odyssey <hello@yourdomain.com>"; the domain must be verified in Resend.
 	EmailFrom string
+	// Behind a hosting proxy, how to find the visitor's real IP (for rate limits):
+	// ClientIPHeader names a header the host sets itself (Fly.io: Fly-Client-IP, Cloudflare: CF-Connecting-IP);
+	// TrustedProxies lists proxy addresses/CIDRs whose X-Forwarded-For is believed (Render, Railway, nginx…).
+	ClientIPHeader string
+	TrustedProxies []string
 }
 
 func Load() Config {
 	cfg := Config{
 		Port:         env("PORT", "8090"),
-		DatabasePath: env("DATABASE_PATH", "odyssey.db"),
+		Database:     env("DATABASE_URL", env("DATABASE_PATH", "odyssey.db")),
 		FrontendDir:  env("FRONTEND_DIR", "../frontend/dist"),
 		ContentDir:   env("CONTENT_DIR", "../content/build"),
 		CookieSecure: envBool("COOKIE_SECURE", false),
@@ -45,6 +50,16 @@ func Load() Config {
 	cfg.StripeAPIBase = "https://api.stripe.com"
 	cfg.ResendAPIKey = strings.TrimSpace(os.Getenv("RESEND_API_KEY"))
 	cfg.EmailFrom = env("EMAIL_FROM", "A Creative Odyssey <onboarding@resend.dev>")
+	cfg.ClientIPHeader = strings.TrimSpace(os.Getenv("CLIENT_IP_HEADER"))
+	for _, p := range strings.Split(os.Getenv("TRUSTED_PROXIES"), ",") {
+		if p = strings.TrimSpace(p); p != "" {
+			cfg.TrustedProxies = append(cfg.TrustedProxies, p)
+		}
+	}
+	if cfg.CookieSecure && cfg.ClientIPHeader == "" && len(cfg.TrustedProxies) == 0 {
+		log.Println("WARNING: neither CLIENT_IP_HEADER nor TRUSTED_PROXIES is set. Behind a hosting proxy, every visitor " +
+			"will share one IP and one set of rate limits. See README → Deploying.")
+	}
 	if cfg.ResendAPIKey == "" {
 		log.Println("RESEND_API_KEY is not set: emails (confirmation, password reset) are printed to this log instead of sent")
 	}

@@ -22,9 +22,14 @@ import (
 func main() {
 	cfg := config.Load()
 
-	database, err := db.Connect(cfg.DatabasePath)
+	database, err := db.Connect(cfg.Database)
 	if err != nil {
 		log.Fatalf("database: %v", err)
+	}
+	if db.IsPostgres(cfg.Database) {
+		log.Println("Database: Postgres (DATABASE_URL)")
+	} else {
+		log.Printf("Database: SQLite file %s", cfg.Database)
 	}
 	if len(os.Args) > 1 {
 		os.Exit(runCommand(database, os.Args[1:]))

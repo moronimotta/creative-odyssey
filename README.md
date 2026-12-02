@@ -75,6 +75,12 @@ cd backend && go test ./...
 cd frontend && npm run typecheck && npm test
 ```
 
+To run the Go tests against Postgres (each test gets its own throwaway schema, dropped afterwards):
+
+```bash
+cd backend && TEST_DATABASE_URL='postgresql://…' go test ./...
+```
+
 **Admins** (👑 crown on their name and avatar; can delete any post, several at once, or everything one person wrote):
 
 ```bash
@@ -93,13 +99,16 @@ file to start fresh).
 | Env var | Default | |
 |---|---|---|
 | `PORT` | `8090` | |
-| `DATABASE_PATH` | `odyssey.db` | SQLite file |
+| `DATABASE_URL` | – | Postgres URL (e.g. Neon). When set, it's used instead of SQLite |
+| `DATABASE_PATH` | `odyssey.db` | SQLite file, used when `DATABASE_URL` isn't set |
 | `FRONTEND_DIR` | `../frontend/dist` | the built React app |
 | `CONTENT_DIR` | `../content/build` | lesson JSON, login required |
 | `COOKIE_SECURE` | `false` | **set `true` in production** (HTTPS) |
 | `PUBLIC_URL` | `http://localhost:$PORT` | the site's address; Stripe sends donors back here |
 | `RESEND_API_KEY` | – | [Resend](https://resend.com) key for emails; when unset, emails are printed to the server log (handy locally) |
 | `EMAIL_FROM` | `A Creative Odyssey <onboarding@resend.dev>` | sender; its domain must be verified in Resend |
+| `CLIENT_IP_HEADER` | – | header your host sets with the visitor's IP (Fly.io: `Fly-Client-IP`, Cloudflare: `CF-Connecting-IP`) |
+| `TRUSTED_PROXIES` | – | comma-separated proxy IPs/CIDRs whose `X-Forwarded-For` is believed (Render, Railway, nginx) |
 | `STRIPE_SECRET_KEY` | – | `sk_test_…` or `sk_live_…`; when unset, the donation form shows "Donations open soon" |
 
 ## API
@@ -150,18 +159,26 @@ file to start fresh).
   and keeps the forum.
 - Spec §5.1 suggests a static site generator; this is a React single-page app served by a Go backend.
 
-## Not done yet
+## Deploying
 
-See [LAUNCH.md](LAUNCH.md) for the launch checklist.
+The `Dockerfile` builds everything into one small image (React app, Go server, lesson data). It runs as a non-root user with
+`GIN_MODE=release` and `COOKIE_SECURE=true` already set.
 
+```bash
+docker build -t creative-odyssey .
+```
 
-- Agora: no pinning UI, banning accounts, notifications or reports yet. Posting is limited to 20 posts per user per 10 minutes.
-- `/review/` (spaced repetition across lessons) and `/reference/` (paradigm charts, glossary).
-- Dark mode; self-hosted Greek font files (currently Google Fonts GFS Didot).
-- Images: every lesson has an empty image slot; needs `assets.yaml` + licensed art.
-- Greek text needs a human proofread before public release (spec §9.1).
-- Membership/support link on the About page (empty slot in `frontend/src/pages/About.tsx`).
-- Word origins in `content/dictionary-origins.yaml` need a proofread too; the dictionary only covers Module 1 words.
+On the host, set these as secrets/environment variables (never in git):
+
+- `DATABASE_URL`: the Neon **pooled** URL
+- `PUBLIC_URL=https://acreativeodyssey.com`
+- `RESEND_API_KEY`, `EMAIL_FROM="A Creative Odyssey <hello@acreativeodyssey.com>"`
+- `STRIPE_SECRET_KEY`: live secret or restricted key (Checkout Sessions: Write)
+- **Real visitor IPs** (rate limits need them): `CLIENT_IP_HEADER=Fly-Client-IP` on Fly.io, or `TRUSTED_PROXIES` with your
+  host's proxy range. Without either, every visitor behind the proxy shares one set of limits.
+
+The server listens on `$PORT` (8080 in the image). Admin commands use the same binary inside the container:
+`/app/server admin grant you@example.com`.
 
 ## Contributing and licences
 
