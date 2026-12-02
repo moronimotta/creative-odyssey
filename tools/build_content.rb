@@ -15,6 +15,7 @@ require "yaml"
 require "json"
 require "cgi"
 require "fileutils"
+require "set"
 
 ROOT = File.expand_path("..", __dir__)
 SRC  = File.join(ROOT, "content", "greek-module-1-spec.md")
@@ -210,3 +211,104 @@ end
 DICT = File.join(ROOT, "backend", "content", "dictionary.json")
 File.write(DICT, JSON.pretty_generate(entries.values))
 puts "Dictionary: #{entries.size} headwords → #{DICT}"
+
+# ---------- Portuguese (and any other language): the same lessons with the English text swapped ----------
+#
+# content/i18n/pt.json maps English → Portuguese, keyed by the exact English string (long HTML
+# sections are split into blocks, one per paragraph, list or table). Only text fields are touched,
+# never ids, codes or Greek, and every translation must keep the Greek of its English source exactly
+# (same Greek words, same order); otherwise the English is kept and the build warns. Anything not
+# translated yet stays English. content/i18n/pt-todo.json lists what's left.
+
+NOT_TEXT = %w[id type kind mode grading order freq_tier pos gender generate_from items_from paradigm lemma gr
+              translit ipa upper lower answer tags accents_default voice case number person tense mood
+              stem ending form cells n est_minutes pass_mark accept_alt strict_nu greek_title].to_set
+HTML_FIELDS = %w[grammar_html alphabet_html mastery_html].to_set
+GREEK_ONLY = /\A[\p{Greek}\p{Mn}\s\p{P}\d᾽’]*\z/
+
+def greek_runs(s)
+  s.scan(GREEK_RUN)
+end
+
+def textual?(s)
+  s.is_a?(String) && s =~ /\p{Latin}{2}/ && s !~ GREEK_ONLY
+end
+
+def html_blocks(html)
+  html.split(%r{(?<=</p>|</ul>|</ol>|</h3>|</h4>|</div>|</table>|</blockquote>)}).map(&:strip).reject(&:empty?)
+end
+
+# Calls blk with every translatable English string in obj (key = the field it sits in).
+def each_text(obj, key = nil, &blk)
+  case obj
+  when Hash then obj.each { |k, v| each_text(v, k, &blk) unless NOT_TEXT.include?(k) }
+  when Array then obj.each { |v| each_text(v, key, &blk) }
+  when String
+    if HTML_FIELDS.include?(key) then html_blocks(obj).each { |b| blk.call(b) if textual?(b) }
+    elsif textual?(obj) then blk.call(obj)
+    end
+  end
+end
+
+def translate_obj(obj, dict, used, key = nil)
+  case obj
+  when Hash then obj.to_h { |k, v| [k, NOT_TEXT.include?(k) ? v : translate_obj(v, dict, used, k)] }
+  when Array
+    out = obj.map { |v| translate_obj(v, dict, used, key) }
+    # Accepted answers: the translated spelling and the original both count ("Odisseu" or "Odysseus").
+    key == "accepted" ? (out + obj).uniq : out
+  when String
+    tr = ->(s) { (t = dict[s]) && !t.strip.empty? ? (used << s; t) : s }
+    HTML_FIELDS.include?(key) ? html_blocks(obj).map(&tr).join("\n") : (textual?(obj) ? tr.(obj) : obj)
+  else obj
+  end
+end
+
+LANGS = { "pt" => "Portuguese" }
+LANGS.each do |lang, name|
+  dir = File.join(ROOT, "content", "i18n")
+  path = File.join(dir, "#{lang}.json")
+  dict = File.exist?(path) ? JSON.parse(File.read(path, encoding: "UTF-8")) : {}
+
+  # Safety: a translation that changes the Greek is ignored.
+  dict.reject! do |en, tr|
+    bad = !tr.to_s.strip.empty? && greek_runs(en) != greek_runs(tr.to_s)
+    warn "#{name}: Greek differs, keeping English for: #{en[0, 70]}…" if bad
+    bad
+  end
+
+  out = File.join(ROOT, "backend", "content", lang, "module-1")
+  FileUtils.mkdir_p(out)
+  used = Set.new
+  needed = []
+  lessons.each do |l|
+    each_text(l) { |s| needed << s }
+    File.write(File.join(out, "lesson-#{l['n']}.json"), JSON.pretty_generate(translate_obj(l, dict, used)))
+  end
+  each_text(test) { |s| needed << s }
+  File.write(File.join(out, "test.json"), JSON.pretty_generate(translate_obj(test, dict, used)))
+  mod = module_meta.merge("lesson_summaries" => lessons.map { |l| l.slice(*summary_keys) }, "paradigms" => paradigms)
+  each_text(mod) { |s| needed << s }
+  File.write(File.join(out, "module.json"), JSON.pretty_generate(translate_obj(mod, dict, used)))
+
+  # Dictionary: meanings from the same file; origins and modern derivatives from dictionary-origins.<lang>.yaml.
+  origins_path = File.join(ROOT, "content", "dictionary-origins.#{lang}.yaml")
+  origins = File.exist?(origins_path) ? (YAML.safe_load(File.read(origins_path, encoding: "UTF-8")) || {}) : {}
+  dict_entries = entries.values.map do |e|
+    t = e.merge("en" => translate_obj(e["en"], dict, used), "note" => e["note"] && translate_obj(e["note"], dict, used))
+    if (o = origins[e["headword"]])
+      t["origin"] = o["origin"]
+      t["english"] = o["derived"] || []
+    end
+    t.compact
+  end
+  entries.each_value { |e| needed << e["en"] if textual?(e["en"]) }
+  File.write(File.join(ROOT, "backend", "content", lang, "dictionary.json"), JSON.pretty_generate(dict_entries))
+
+  needed.uniq!
+  todo = needed.reject { |s| dict.key?(s) && !dict[s].strip.empty? }
+  File.write(File.join(dir, "#{lang}-todo.json"), JSON.pretty_generate(todo.to_h { |s| [s, ""] })) if Dir.exist?(dir)
+  no_origin = entries.keys - origins.keys
+  puts "#{name}: #{needed.size - todo.size}/#{needed.size} course strings translated, " \
+       "#{entries.size - no_origin.size}/#{entries.size} word origins → backend/content/#{lang}"
+end

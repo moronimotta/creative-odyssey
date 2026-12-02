@@ -1,0 +1,498 @@
+{
+  "n": 7,
+  "heading": "Debaixo das ovelhas (Ὑπὸ τοῖς προβάτοις)",
+  "vocab": [
+    {
+      "gr": "καθίζει",
+      "lemma": "καθίζω",
+      "en": "senta(-se), faz sentar",
+      "pos": "v",
+      "id": "m1-l7-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐξάγει",
+      "lemma": "ἐξάγω",
+      "en": "conduz para fora",
+      "pos": "v",
+      "id": "m1-l7-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ψηλαφᾷ",
+      "lemma": "ψηλαφάω",
+      "en": "apalpa, tateia",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l7-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κρύπτει",
+      "lemma": "κρύπτω",
+      "en": "esconde",
+      "pos": "v",
+      "id": "m1-l7-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κολάζει",
+      "lemma": "κολάζω",
+      "en": "castiga",
+      "pos": "v",
+      "id": "m1-l7-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ κριός, -οῦ",
+      "en": "carneiro",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l7-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τυφλός, -ή, -όν",
+      "en": "cego",
+      "pos": "adj",
+      "id": "m1-l7-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὑπό + dat.",
+      "en": "debaixo de (onde algo está)",
+      "pos": "prep",
+      "id": "m1-l7-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐπί + dat.",
+      "en": "sobre, em, junto a",
+      "pos": "prep",
+      "id": "m1-l7-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "εἷς, μία, ἕν",
+      "en": "um",
+      "pos": "num",
+      "id": "m1-l7-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τρεῖς, τρία",
+      "en": "três",
+      "pos": "num",
+      "id": "m1-l7-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τέτταρες, τέτταρα",
+      "en": "quatro",
+      "pos": "num",
+      "id": "m1-l7-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πέντε",
+      "en": "cinco",
+      "pos": "num",
+      "id": "m1-l7-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἕξ",
+      "en": "seis",
+      "pos": "num",
+      "id": "m1-l7-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἑπτά",
+      "en": "sete",
+      "pos": "num",
+      "id": "m1-l7-v14",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὀκτώ",
+      "en": "oito",
+      "pos": "num",
+      "id": "m1-l7-v15",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐννέα",
+      "en": "nove",
+      "pos": "num",
+      "id": "m1-l7-v16",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "δέκα",
+      "en": "dez",
+      "pos": "num",
+      "id": "m1-l7-v17",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ὑπὸ τοῖς προβάτοις",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ἡμέρα ἐστίν. ὁ Κύκλωψ τυφλός ἐστι καὶ ἐπὶ τῇ θύρᾳ καθίζει.",
+        "en": "É dia. O Ciclope está cego e senta-se junto à porta."
+      },
+      {
+        "n": 2,
+        "gr": "τὰ πρόβατα ἐκ τοῦ ἄντρου ἐξάγει καὶ τῇ χειρὶ ψηλαφᾷ αὐτά.",
+        "en": "Ele deixa as ovelhas saírem da caverna e as apalpa com a mão."
+      },
+      {
+        "n": 3,
+        "gr": "ὁ δὲ Ὀδυσσεὺς κριὸν μέγαν ὁρᾷ.",
+        "en": "Mas Odisseu vê um carneiro grande."
+      },
+      {
+        "n": 4,
+        "gr": "τοὺς ἑταίρους ὑπὸ τοῖς κριοῖς κρύπτει, ἑαυτὸν δὲ ὑπὸ τῷ μεγάλῳ κριῷ.",
+        "en": "Ele esconde os companheiros debaixo dos carneiros, e a si mesmo debaixo do carneiro grande.",
+        "gloss": {
+          "μεγάλῳ": "grande (dativo singular; o adjetivo concorda com κριῷ)",
+          "κριοῖς": "dativo plural de κριός"
+        }
+      },
+      {
+        "n": 5,
+        "gr": "ὁ Κύκλωψ τοὺς κριοὺς ψηλαφᾷ, ἀλλ᾽ οὐ ψηλαφᾷ τοὺς ἀνθρώπους ὑπ᾽ αὐτοῖς.",
+        "en": "O Ciclope apalpa os carneiros, mas não sente os homens debaixo deles."
+      },
+      {
+        "n": 6,
+        "gr": "οὕτως οἱ ἑταῖροι ἐκ τοῦ ἄντρου ἐκβαίνουσιν.",
+        "en": "Desse modo, os companheiros saem da caverna."
+      },
+      {
+        "n": 7,
+        "gr": "ἔπειτα εἰς τὸ πλοῖον σπεύδουσι καὶ ἀπὸ τῆς νήσου ἄγουσι τὸ πλοῖον.",
+        "en": "Depois eles correm para o navio e o afastam da ilha."
+      },
+      {
+        "n": 8,
+        "gr": "ὁ Ὀδυσσεὺς ἀπὸ τοῦ πλοίου βοᾷ· «ὦ Κύκλωψ, οὐκ Οὖτίς εἰμι, ἀλλ᾽ Ὀδυσσεύς.»",
+        "en": "Odisseu grita do navio: “Ciclope, eu não sou Ninguém, e sim Odisseu!”"
+      },
+      {
+        "n": 9,
+        "gr": "ὁ δὲ Κύκλωψ τὸν πατέρα καλεῖ, τὸν Ποσειδῶνα· «ἄκουε, ὦ πάτερ· κόλαζε τὸν Ὀδυσσέα.»",
+        "en": "O Ciclope chama o pai, Posêidon: “Escuta, pai; castiga Odisseu.”"
+      },
+      {
+        "n": 10,
+        "gr": "ὁ δὲ Ποσειδῶν ἀκούει.",
+        "en": "E Posêidon ouve."
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l7-numbers",
+      "kind": "list",
+      "items": [
+        [
+          "εἷς, μία, ἕν",
+          "1"
+        ],
+        [
+          "δύο",
+          "2"
+        ],
+        [
+          "τρεῖς, τρία",
+          "3"
+        ],
+        [
+          "τέτταρες, τέτταρα",
+          "4"
+        ],
+        [
+          "πέντε",
+          "5"
+        ],
+        [
+          "ἕξ",
+          "6"
+        ],
+        [
+          "ἑπτά",
+          "7"
+        ],
+        [
+          "ὀκτώ",
+          "8"
+        ],
+        [
+          "ἐννέα",
+          "9"
+        ],
+        [
+          "δέκα",
+          "10"
+        ]
+      ]
+    }
+  ],
+  "grammar_html": "<p><strong>1. Números de 1 a 10.</strong> Aprenda-os como vocabulário. Os quatro primeiros são declinados.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>m.</th><th>f.</th><th>n.</th></tr></thead><tbody><tr><th scope=\"row\"><strong>um</strong>, nom.</th><td><span lang=\"grc\" class=\"greek\">εἷς</span></td><td><span lang=\"grc\" class=\"greek\">μία</span></td><td><span lang=\"grc\" class=\"greek\">ἕν</span></td></tr><tr><th scope=\"row\">gen.</th><td><span lang=\"grc\" class=\"greek\">ἑνός</span></td><td><span lang=\"grc\" class=\"greek\">μιᾶς</span></td><td><span lang=\"grc\" class=\"greek\">ἑνός</span></td></tr><tr><th scope=\"row\">dat.</th><td><span lang=\"grc\" class=\"greek\">ἑνί</span></td><td><span lang=\"grc\" class=\"greek\">μιᾷ</span></td><td><span lang=\"grc\" class=\"greek\">ἑνί</span></td></tr><tr><th scope=\"row\">acus.</th><td><span lang=\"grc\" class=\"greek\">ἕνα</span></td><td><span lang=\"grc\" class=\"greek\">μίαν</span></td><td><span lang=\"grc\" class=\"greek\">ἕν</span></td></tr></tbody></table>\n</div>\n<ul><li><strong>dois:</strong> <span lang=\"grc\" class=\"greek\">δύο</span> para todos os gêneros (gen./dat. <span lang=\"grc\" class=\"greek\">δυοῖν</span>).</li><li><strong>três:</strong> nom. <span lang=\"grc\" class=\"greek\">τρεῖς</span> (m./f.), <span lang=\"grc\" class=\"greek\">τρία</span> (n.); gen. <span lang=\"grc\" class=\"greek\">τριῶν</span>; dat. <span lang=\"grc\" class=\"greek\">τρισί(ν)</span>; acus. <span lang=\"grc\" class=\"greek\">τρεῖς</span> (m./f.), <span lang=\"grc\" class=\"greek\">τρία</span> (n.).</li><li><strong>quatro:</strong> nom. <span lang=\"grc\" class=\"greek\">τέτταρες</span> (m./f.), <span lang=\"grc\" class=\"greek\">τέτταρα</span> (n.); gen. <span lang=\"grc\" class=\"greek\">τεττάρων</span>; dat. <span lang=\"grc\" class=\"greek\">τέτταρσι(ν)</span>; acus. <span lang=\"grc\" class=\"greek\">τέτταρας</span> (m./f.), <span lang=\"grc\" class=\"greek\">τέτταρα</span> (n.).</li></ul>\n<p>5 <span lang=\"grc\" class=\"greek\">πέντε</span>, 6 <span lang=\"grc\" class=\"greek\">ἕξ</span>, 7 <span lang=\"grc\" class=\"greek\">ἑπτά</span>, 8 <span lang=\"grc\" class=\"greek\">ὀκτώ</span>, 9 <span lang=\"grc\" class=\"greek\">ἐννέα</span>, 10 <span lang=\"grc\" class=\"greek\">δέκα</span> não mudam. Os números concordam com o substantivo: <span lang=\"grc\" class=\"greek\">τρεῖς ἄνδρες, μία ναῦς</span>.</p>\n<p><strong>2. <span lang=\"grc\" class=\"greek\">ὑπό</span> e <span lang=\"grc\" class=\"greek\">ἐπί</span> com dativo.</strong> <span lang=\"grc\" class=\"greek\">ὑπὸ τῷ κριῷ</span> <em>debaixo do carneiro</em>; <span lang=\"grc\" class=\"greek\">ἐπὶ τῇ θύρᾳ</span> <em>junto à porta</em>. As duas preposições podem pedir outros casos, com outros significados (Módulo 2). <strong>Aprenda sempre a preposição junto com o seu caso.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Preposição</th><th>+ gen.</th><th>+ dat.</th><th>+ acus.</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἐν</span></th><td></td><td>em, sobre</td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">εἰς</span></th><td></td><td></td><td>para dentro de, para</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἐκ</span> / <span lang=\"grc\" class=\"greek\">ἐξ</span></th><td>para fora de</td><td></td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἀπό</span></th><td>de, para longe de</td><td></td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">σύν</span></th><td></td><td>com</td><td></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">πρός</span></th><td></td><td></td><td>para, em direção a</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ὑπό</span></th><td>(Módulo 2)</td><td>debaixo de (em repouso)</td><td>(Módulo 2)</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἐπί</span></th><td>(Módulo 2)</td><td>sobre, junto a</td><td>(Módulo 2)</td></tr></tbody></table>\n</div>\n<p><strong>3. Revisão: as três declinações.</strong> Antes da prova, volte às tabelas das Lições 2 (segunda declinação), 3 (primeira declinação) e 6 (terceira declinação) e compare as desinências lado a lado.</p>\n<p><strong>4. Do ático a Homero.</strong> O grego do poeta é o dialeto épico, mais antigo. As diferenças mais importantes que você vai ver nos versos que lê:</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Homero</th><th>Ático</th><th>Observação</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">μευ</span></th><td><span lang=\"grc\" class=\"greek\">μου</span></td><td>genitivo antigo de <span lang=\"grc\" class=\"greek\">ἐγώ</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἀνθρώποισι, δόλοισιν</span></th><td><span lang=\"grc\" class=\"greek\">ἀνθρώποις, δόλοις</span></td><td>dativo plural em -<span lang=\"grc\" class=\"greek\">οισι(ν)</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ὁ, ἡ, τό</span> usados como &quot;ele, ela&quot;</th><td>o artigo</td><td>Homero muitas vezes não usa artigo, ou o usa como pronome</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">Ὀδυσεύς, Ὀδυσσῆα</span></th><td><span lang=\"grc\" class=\"greek\">Ὀδυσσεύς, Ὀδυσσέα</span></td><td>a grafia varia para caber na métrica</td></tr><tr><th scope=\"row\">-<span lang=\"grc\" class=\"greek\">φιν</span> (<span lang=\"grc\" class=\"greek\">βίηφιν</span>)</th><td>-<span lang=\"grc\" class=\"greek\">ᾳ</span></td><td>uma antiga desinência instrumental/locativa</td></tr><tr><th scope=\"row\"><strong>hexâmetro</strong></th><td>prosa</td><td>seis unidades rítmicas por verso; leia em voz alta</td></tr></tbody></table>\n</div>",
+  "exercises": [
+    {
+      "id": "m1l7-ex1",
+      "type": "match",
+      "title": "Números",
+      "pairs": [
+        [
+          "εἷς",
+          "1"
+        ],
+        [
+          "δύο",
+          "2"
+        ],
+        [
+          "τρεῖς",
+          "3"
+        ],
+        [
+          "τέτταρες",
+          "4"
+        ],
+        [
+          "πέντε",
+          "5"
+        ],
+        [
+          "ἕξ",
+          "6"
+        ],
+        [
+          "ἑπτά",
+          "7"
+        ],
+        [
+          "ὀκτώ",
+          "8"
+        ],
+        [
+          "ἐννέα",
+          "9"
+        ],
+        [
+          "δέκα",
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "m1l7-ex2",
+      "type": "translate_gr_en",
+      "items": [
+        {
+          "gr": "ὁ τυφλὸς Κύκλωψ ἐπὶ τῇ θύρᾳ καθίζει.",
+          "model": "O Ciclope cego senta-se junto à porta."
+        },
+        {
+          "gr": "οἱ ἄνθρωποι ὑπὸ τοῖς προβάτοις κρύπτουσιν ἑαυτούς.",
+          "model": "Os homens se escondem debaixo das ovelhas."
+        },
+        {
+          "gr": "τρεῖς ἑταίρους ὁρῶ.",
+          "model": "Eu vejo três companheiros."
+        },
+        {
+          "gr": "ὁ Ὀδυσσεὺς ἐκ τοῦ ἄντρου ἐκβαίνει καὶ πρὸς τὸ πλοῖον πορεύεται.",
+          "model": "Odisseu sai da caverna e viaja até o navio."
+        },
+        {
+          "gr": "τί ποιεῖς, ὦ Κύκλωψ; οὐδένα ὁρᾷς.",
+          "model": "O que você está fazendo, Ciclope? Você não vê ninguém."
+        },
+        {
+          "gr": "ἀλλ᾽ ὁ Ποσειδῶν τὸν Ὀδυσσέα οὐ φιλεῖ.",
+          "model": "Mas Posêidon não gosta de Odisseu."
+        }
+      ]
+    },
+    {
+      "id": "m1l7-ex3",
+      "type": "translate_en_gr",
+      "items": [
+        {
+          "en": "O Ciclope apalpa o carneiro.",
+          "accepted": [
+            "ὁ Κύκλωψ τὸν κριὸν ψηλαφᾷ."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Posêidon vê o Ciclope.",
+          "accepted": [
+            "ὁ Ποσειδῶν τὸν Κύκλωπα βλέπει."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Os companheiros saem às pressas da caverna em direção ao navio.",
+          "accepted": [
+            "οἱ ἑταῖροι ἐκ τοῦ ἄντρου πρὸς τὸ πλοῖον σπεύδουσιν.",
+            "οἱ ἑταῖροι ἐκ τοῦ ἄντρου πρὸς τὸ πλοῖον σπεύδουσι."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l7-ex4",
+      "type": "match",
+      "title": "Homero e o ático",
+      "pairs": [
+        [
+          "μευ",
+          "μου"
+        ],
+        [
+          "ἀνθρώποισι",
+          "ἀνθρώποις"
+        ],
+        [
+          "εἴμ᾽",
+          "εἰμί"
+        ],
+        [
+          "ἠδέ",
+          "καί"
+        ]
+      ]
+    },
+    {
+      "id": "m1l7-ex5",
+      "type": "comprehension",
+      "items": [
+        {
+          "q": "Como o Ciclope tenta impedir que os homens fujam?",
+          "a": "Ele apalpa o lombo das ovelhas quando elas saem.",
+          "must_include": [
+            "ovelha"
+          ]
+        },
+        {
+          "q": "Onde Odisseu se esconde?",
+          "a": "Debaixo do grande carneiro.",
+          "must_include": [
+            "carneiro"
+          ]
+        },
+        {
+          "q": "Que erro Odisseu comete no final?",
+          "a": "Ele grita o seu nome verdadeiro.",
+          "must_include": [
+            "nome"
+          ]
+        },
+        {
+          "q": "A quem o Ciclope pede ajuda?",
+          "a": "Ao seu pai, Posêidon.",
+          "must_include": [
+            "Posêidon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l7-ex6",
+      "type": "capstone",
+      "title": "Leia a história inteira de primeira",
+      "instructions": "As leituras das Lições 1–7 reunidas num texto contínuo, sem títulos, numeração de linhas ou glosas. Leia em voz alta uma vez e depois responda às 8 perguntas.",
+      "compile_from": [
+        "m1-l1",
+        "m1-l2",
+        "m1-l3",
+        "m1-l4",
+        "m1-l5",
+        "m1-l6",
+        "m1-l7"
+      ],
+      "outline_questions": [
+        "Onde Odisseu encontra os queijos pela primeira vez?",
+        "Por que Odisseu ordena que os companheiros fiquem?",
+        "O que o Ciclope faz quando vê os estrangeiros?",
+        "O que Odisseu traz para o Ciclope beber?",
+        "Que nome Odisseu dá?",
+        "O que os companheiros fazem com a estaca?",
+        "O que os outros Ciclopes dizem quando Polifemo grita?",
+        "Como os homens fogem da caverna?"
+      ]
+    }
+  ],
+  "homer": {
+    "ref": "Od. 9.1 e 9.39",
+    "source": "Perseus Digital Library",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "Τὸν δ᾽ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·"
+      },
+      {
+        "n": 39,
+        "gr": "Ἰλιόθεν με φέρων ἄνεμος Κικόνεσσι πέλασσεν,"
+      }
+    ],
+    "gloss": {
+      "τόν": "a ele (o artigo usado como pronome)",
+      "δ᾽": "e",
+      "ἀπαμειβόμενος": "respondendo",
+      "προσέφη": "dirigiu-se a, falou a",
+      "πολύμητις": "de muitos planos, engenhoso",
+      "Ἰλιόθεν": "de Ílion (Troia)",
+      "με": "me",
+      "φέρων": "levando",
+      "ἄνεμος": "vento",
+      "Κικόνεσσι": "aos cícones",
+      "πέλασσεν": "aproximou"
+    },
+    "en": "E, respondendo-lhe, disse o engenhoso Odisseu: … O vento, levando-me de Ílion, aproximou-me dos cícones.",
+    "task": "Que palavras se parecem com palavras que você já conhece? Onde Homero usa o artigo de forma diferente do ático?"
+  },
+  "nt": {
+    "ref": "Gálatas 3:20 (trecho)",
+    "text": "ὁ δὲ θεὸς εἷς ἐστιν.",
+    "gloss": {
+      "εἷς": "um"
+    },
+    "en": "Mas Deus é um só.",
+    "note": "Qual palavra é o número? Por que θεός tem artigo?",
+    "mounce_chapters": "Cap. 8 (εἰμί) — leitura complementar",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "O rancor de Posêidon",
+    "text": "Polifemo é filho de Posêidon, o deus do mar. Odisseu poderia ter fugido em silêncio, mas não resistiu e gritou seu nome verdadeiro para o gigante cego. Polifemo reza para que Odisseu nunca chegue em casa ou, se chegar, que seja tarde, sozinho, num navio alheio, e encontre problemas à sua espera. Posêidon ouve. O próximo módulo começa no meio dessa vingança, quando Odisseu tenta deixar uma ilha onde uma deusa o mantém preso.\n"
+  },
+  "mastery_html": "<p>80% nos exercícios ex2, ex3; leitura em voz alta do desafio final concluída; prova do Módulo aprovada.</p>",
+  "id": "m1-l7",
+  "title": "Debaixo das ovelhas",
+  "greek_title": "Ὑπὸ τοῖς προβάτοις",
+  "est_minutes": 100,
+  "story_context": "De manhã, o Ciclope cego deixa as ovelhas saírem, passando as mãos pelo lombo delas para ter certeza de que nenhum homem sai junto. Odisseu amarra seus homens debaixo dos carneiros e se agarra, ele mesmo, embaixo do maior carneiro. Já a salvo no navio, ele não resiste e grita o seu nome verdadeiro. O Ciclope invoca o pai, Posêidon. Este módulo termina aí; o próximo começa com a ira de Posêidon.\n",
+  "odyssey_ref": "Od. 9.425–542 (aprox.)",
+  "caption": {
+    "gr": "ὁ Ὀδυσσεὺς ὑπὸ τῷ κριῷ κρύπτει ἑαυτόν.",
+    "en": "Odisseu se esconde debaixo do carneiro."
+  },
+  "grammar_focus": [
+    "números de 1 a 10",
+    "preposições ὑπό e ἐπί",
+    "grego homérico × ático"
+  ],
+  "athenaze_ref": "Cap. 8 (números); revisão",
+  "mounce_ref": "Cap. 8; revisão"
+}

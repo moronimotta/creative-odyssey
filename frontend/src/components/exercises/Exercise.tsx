@@ -1,23 +1,28 @@
 import { useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router";
 import { GreekInput } from "../../context/GreekKeyboard";
-import { dealMatch, fieldOptions, gradeUnit, initialAnswer, isGraded, TAGS, unitsFor, type Ctx, type MatchAnswer, type Result, type Unit } from "../../lib/grading";
+import { dealMatch, FIELD_NAMES, fieldOptions, gradeUnit, initialAnswer, isGraded, TAGS, unitsFor, type Ctx, type MatchAnswer, type Result, type Unit } from "../../lib/grading";
+import { msg, useI18n, useT } from "../../i18n";
 import { isAutoGraded, shuffle } from "../../lib/mastery";
 import { Gk } from "../../lib/text";
 import type { Exercise as ExerciseData, Paradigm } from "../../lib/types";
 
 const TYPE_LABEL: Record<string, string> = {
-  match: "Match", mcq: "Choose", fill_blank: "Fill the gap", label: "Label", parse: "Parse",
-  translate_gr_en: "Greek → English", translate_en_gr: "English → Greek", conjugate: "Conjugate",
-  decline: "Decline", stem_id: "Stem + ending", word_study: "Word study", comprehension: "Comprehension",
-  capstone: "Capstone", flashcard: "Flashcards",
+  match: msg("Match"), mcq: msg("Choose"), fill_blank: msg("Fill the gap"), label: msg("Label"), parse: msg("Parse"),
+  translate_gr_en: msg("Greek → English"), translate_en_gr: msg("English → Greek"), conjugate: msg("Conjugate"),
+  decline: msg("Decline"), stem_id: msg("Stem + ending"), word_study: msg("Word study"), comprehension: msg("Comprehension"),
+  capstone: msg("Capstone"), flashcard: msg("Flashcards"),
 };
+
+/** Lower case without accents, for loose checks of typed English/Portuguese. */
+const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
 
 // ---------- shared bits ----------
 
 function Feedback({ result }: { result?: Result | null }) {
+  const t = useT();
   if (!result) return null;
-  const text = result.msg ?? (result.ok ? "✓ Correct" : "✗ Not quite");
+  const text = result.msg ?? (result.ok ? `✓ ${t("Correct")}` : `✗ ${t("Not quite")}`);
   return (
     <p className="fb" aria-live="polite">
       <Gk text={text} />
@@ -43,40 +48,41 @@ export function SelfCheck({
   forceReveal?: boolean;
   onRate?(ok: boolean): void;
 }) {
+  const t = useT();
   const [text, setText] = useState("");
   const [shown, setShown] = useState(false);
   const [rated, setRated] = useState<boolean | null>(null);
   const reveal = shown || !!forceReveal;
-  const missing = mustInclude.filter((w) => !text.toLowerCase().includes(String(w).toLowerCase()));
+  const missing = mustInclude.filter((w) => !plain(text).includes(plain(String(w))));
 
   return (
     <div className={`item self ${rated == null ? "" : rated ? "is-right" : "is-wrong"}`}>
       {prompt}
       {short ? (
-        <input className="text-input" placeholder="What does it mean?" value={text} onChange={(e) => setText(e.target.value)} />
+        <input className="text-input" placeholder={t("What does it mean?")} value={text} onChange={(e) => setText(e.target.value)} />
       ) : (
-        <textarea className="text-input" rows={2} placeholder="Your answer…" value={text} onChange={(e) => setText(e.target.value)} />
+        <textarea className="text-input" rows={2} placeholder={t("Your answer…")} value={text} onChange={(e) => setText(e.target.value)} />
       )}
       {!reveal && !forceReveal && (
         <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => setShown(true)}>
-          Compare with model
+          {t("Compare with model")}
         </button>
       )}
       {reveal && (
         <>
-          {text.trim() && missing.length > 0 && <p className="nudge">Hint: did your answer mention “{missing.join("”, “")}”?</p>}
+          {text.trim() && missing.length > 0 && <p className="nudge">{t("Hint: did your answer mention “{words}”?", { words: missing.join("”, “") })}</p>}
           <div className="model">
-            <strong>Model:</strong> <Gk text={model} />
+            <strong>{t("Model:")}</strong> <Gk text={model} />
           </div>
           <div className="rate">
             {rated == null ? (
               <>
-                <span>How did you do?</span>
-                <button type="button" className="btn btn-sm btn-olive" onClick={() => { setRated(true); onRate?.(true); }}>Got it</button>
-                <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => { setRated(false); onRate?.(false); }}>Not yet</button>
+                <span>{t("How did you do?")}</span>
+                <button type="button" className="btn btn-sm btn-olive" onClick={() => { setRated(true); onRate?.(true); }}>{t("Got it")}</button>
+                <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => { setRated(false); onRate?.(false); }}>{t("Not yet")}</button>
               </>
             ) : (
-              <span>{rated ? "Marked as got it ✓" : "Marked to review again"}</span>
+              <span>{rated ? t("Marked as got it ✓") : t("Marked to review again")}</span>
             )}
           </div>
         </>
@@ -124,6 +130,7 @@ function ChoiceView({ unit, answer, setAnswer, result }: UnitProps<number | null
 }
 
 function LabelView({ unit, answer, setAnswer, result }: UnitProps<Record<string, string>>) {
+  const t = useT();
   if (unit.kind !== "label") return null;
   return (
     <div className={`item ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>
@@ -132,9 +139,9 @@ function LabelView({ unit, answer, setAnswer, result }: UnitProps<Record<string,
         {Object.keys(unit.item.tags ?? {}).map((chunk) => (
           <div key={chunk} className={`label-row ${stateClass(result?.marks?.[chunk])}`}>
             <span className="chunk greek" lang="grc">{chunk}</span>
-            <select aria-label={`Function of ${chunk}`} value={answer[chunk] ?? ""} onChange={(e) => setAnswer({ ...answer, [chunk]: e.target.value })}>
+            <select aria-label={t("Function of {word}", { word: chunk })} value={answer[chunk] ?? ""} onChange={(e) => setAnswer({ ...answer, [chunk]: e.target.value })}>
               <option value="">—</option>
-              {TAGS.map(([t, d]) => <option key={t} value={t}>{t} — {d}</option>)}
+              {TAGS.map(([code, d]) => <option key={code} value={code}>{code} — {t(d)}</option>)}
             </select>
           </div>
         ))}
@@ -145,6 +152,7 @@ function LabelView({ unit, answer, setAnswer, result }: UnitProps<Record<string,
 }
 
 function ParseView({ unit, answer, setAnswer, result }: UnitProps<Record<string, string>>) {
+  const t = useT();
   if (unit.kind !== "parse") return null;
   return (
     <div className={`item ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>
@@ -152,13 +160,13 @@ function ParseView({ unit, answer, setAnswer, result }: UnitProps<Record<string,
       <div className="parse-fields">
         {Object.entries(unit.item.answer ?? {}).map(([field, value]) => (
           <label key={field} className={`parse-field ${stateClass(result?.marks?.[field])}`}>
-            <span>{field}</span>
+            <span>{field === "lemma" ? t("dictionary form") : FIELD_NAMES[field] ? t(FIELD_NAMES[field]) : field}</span>
             {field === "lemma" ? (
-              <GreekInput value={answer[field] ?? ""} onChange={(v) => setAnswer({ ...answer, [field]: v })} placeholder="dictionary form" ariaLabel="dictionary form" />
+              <GreekInput value={answer[field] ?? ""} onChange={(v) => setAnswer({ ...answer, [field]: v })} placeholder={t("dictionary form")} ariaLabel={t("dictionary form")} />
             ) : (
-              <select aria-label={field} value={answer[field] ?? ""} onChange={(e) => setAnswer({ ...answer, [field]: e.target.value })}>
+              <select aria-label={FIELD_NAMES[field] ? t(FIELD_NAMES[field]) : field} value={answer[field] ?? ""} onChange={(e) => setAnswer({ ...answer, [field]: e.target.value })}>
                 <option value="">—</option>
-                {fieldOptions(field, String(value)).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+                {fieldOptions(field, String(value)).map(([v, l]) => <option key={v} value={v}>{t(l)}</option>)}
               </select>
             )}
           </label>
@@ -170,18 +178,19 @@ function ParseView({ unit, answer, setAnswer, result }: UnitProps<Record<string,
 }
 
 function TextAnswerView({ unit, answer, setAnswer, result }: UnitProps<string>) {
+  const t = useT();
   if (unit.kind !== "en_gr" && unit.kind !== "exact") return null;
   return (
     <div className={`item ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>
       {unit.kind === "en_gr" ? (
         <>
           <p className="q">{unit.item.en ? unit.item.en : <Gk text={unit.item.prompt} />}</p>
-          <GreekInput value={answer} onChange={setAnswer} placeholder="Type Greek, or use Beta Code: a)/nqrwpos" ariaLabel="Your Greek answer" />
+          <GreekInput value={answer} onChange={setAnswer} placeholder={t("Type Greek, or use Beta Code: a)/nqrwpos")} ariaLabel={t("Your Greek answer")} />
         </>
       ) : (
         <>
           <p className="q"><Gk text={unit.item.gr} /></p>
-          <input className="text-input" placeholder="English spelling" value={answer} onChange={(e) => setAnswer(e.target.value)} />
+          <input className="text-input" placeholder={t("English spelling")} value={answer} onChange={(e) => setAnswer(e.target.value)} />
         </>
       )}
       <Feedback result={result} />
@@ -190,13 +199,14 @@ function TextAnswerView({ unit, answer, setAnswer, result }: UnitProps<string>) 
 }
 
 function StemView({ unit, answer, setAnswer, result }: UnitProps<{ stem: string; ending: string }>) {
+  const t = useT();
   if (unit.kind !== "stem") return null;
   return (
     <div className={`item ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>
       <p className="q"><Gk text={unit.item.form} /></p>
       <div className="stem-row">
-        <label className={stateClass(result?.marks?.stem)}>Stem <GreekInput value={answer.stem} onChange={(v) => setAnswer({ ...answer, stem: v })} placeholder="stem" ariaLabel="stem" /></label>
-        <label className={stateClass(result?.marks?.ending)}>Ending <GreekInput value={answer.ending} onChange={(v) => setAnswer({ ...answer, ending: v })} placeholder="ending" ariaLabel="ending" /></label>
+        <label className={stateClass(result?.marks?.stem)}>{t("Stem")} <GreekInput value={answer.stem} onChange={(v) => setAnswer({ ...answer, stem: v })} placeholder={t("stem")} ariaLabel={t("stem")} /></label>
+        <label className={stateClass(result?.marks?.ending)}>{t("Ending")} <GreekInput value={answer.ending} onChange={(v) => setAnswer({ ...answer, ending: v })} placeholder={t("ending")} ariaLabel={t("ending")} /></label>
       </div>
       <Feedback result={result} />
     </div>
@@ -206,14 +216,17 @@ function StemView({ unit, answer, setAnswer, result }: UnitProps<{ stem: string;
 const PERSONS = ["1sg", "2sg", "3sg", "1pl", "2pl", "3pl"];
 const CASES = ["nom", "gen", "dat", "acc", "voc"];
 const CELL_LABEL: Record<string, string> = {
-  "1sg": "1st sg", "2sg": "2nd sg", "3sg": "3rd sg", "1pl": "1st pl", "2pl": "2nd pl", "3pl": "3rd pl",
-  imp2sg: "command, sg", imp2pl: "command, pl", inf: "infinitive",
-  nom: "Nominative", gen: "Genitive", dat: "Dative", acc: "Accusative", voc: "Vocative",
+  "1sg": msg("1st sg"), "2sg": msg("2nd sg"), "3sg": msg("3rd sg"), "1pl": msg("1st pl"), "2pl": msg("2nd pl"), "3pl": msg("3rd pl"),
+  imp2sg: msg("command, sg"), imp2pl: msg("command, pl"), inf: msg("infinitive"),
+  nom: msg("Nominative"), gen: msg("Genitive"), dat: msg("Dative"), acc: msg("Accusative"), voc: msg("Vocative"),
 };
-const cellLabel = (k: string) =>
-  CELL_LABEL[k] ?? k.replace(/^mid_/, "middle ").replace(/_/g, " ").replace(/\bimp(\d)/, "command $1").replace(/ m$/, " masc.").replace(/ f$/, " fem.").replace(/ n$/, " neut.");
+const CELL_WORDS: Record<string, string> = { mid: msg("middle"), m: msg("masc."), f: msg("fem."), n: msg("neut."), sg: msg("sg"), pl: msg("pl") };
+/** "nom_sg" → "Nominative sg", "mid_1sg" → "middle 1st sg", in the reader's language. */
+const cellLabel = (k: string, t: (s: string) => string) =>
+  CELL_LABEL[k] ? t(CELL_LABEL[k]) : k.split("_").map((w) => (CELL_LABEL[w] ? t(CELL_LABEL[w]) : CELL_WORDS[w] ? t(CELL_WORDS[w]) : w)).join(" ");
 
 function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<string, string>>) {
+  const t = useT();
   if (unit.kind !== "paradigm") return null;
   const p: Paradigm = unit.paradigm;
   const cells = p.cells ?? {};
@@ -225,7 +238,7 @@ function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<stri
     if (k === first) return <td key={k}><span className="given greek" lang="grc">{cells[k]}</span></td>;
     return (
       <td key={k} className={stateClass(result?.marks?.[k])}>
-        <GreekInput value={answer[k] ?? ""} onChange={(v) => setAnswer({ ...answer, [k]: v })} ariaLabel={cellLabel(k)} />
+        <GreekInput value={answer[k] ?? ""} onChange={(v) => setAnswer({ ...answer, [k]: v })} ariaLabel={cellLabel(k, t)} />
         {result?.corrections?.[k] && <span className="cell-answer greek" lang="grc">{result.corrections[k]}</span>}
       </td>
     );
@@ -236,16 +249,16 @@ function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<stri
     const rows = CASES.filter((c) => keys.some((k) => k.startsWith(c + "_")));
     table = (
       <table className="para-table">
-        <thead><tr><th /><th>Singular</th><th>Plural</th></tr></thead>
-        <tbody>{rows.map((c) => <tr key={c}><th scope="row">{cellLabel(c)}</th>{cell(`${c}_sg`)}{cell(`${c}_pl`)}</tr>)}</tbody>
+        <thead><tr><th /><th>{t("Singular")}</th><th>{t("Plural")}</th></tr></thead>
+        <tbody>{rows.map((c) => <tr key={c}><th scope="row">{cellLabel(c, t)}</th>{cell(`${c}_sg`)}{cell(`${c}_pl`)}</tr>)}</tbody>
       </table>
     );
   } else if (p.kind === "adjective") {
     const rows = [...new Set(keys.map((k) => k.replace(/_[mfn]$/, "")))];
     table = (
       <table className="para-table">
-        <thead><tr><th /><th>Masc.</th><th>Fem.</th><th>Neut.</th></tr></thead>
-        <tbody>{rows.map((r) => <tr key={r}><th scope="row">{r.replace("_", " ")}</th>{cell(`${r}_m`)}{cell(`${r}_f`)}{cell(`${r}_n`)}</tr>)}</tbody>
+        <thead><tr><th /><th>{t("Masc.")}</th><th>{t("Fem.")}</th><th>{t("Neut.")}</th></tr></thead>
+        <tbody>{rows.map((r) => <tr key={r}><th scope="row">{cellLabel(r, t)}</th>{cell(`${r}_m`)}{cell(`${r}_f`)}{cell(`${r}_n`)}</tr>)}</tbody>
       </table>
     );
   } else if (p.kind === "list") {
@@ -256,7 +269,7 @@ function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<stri
             <tr key={gr}>
               <th scope="row"><Gk text={gr} /></th>
               <td className={stateClass(result?.marks?.[gr])}>
-                <input className="text-input" value={answer[gr] ?? ""} onChange={(e) => setAnswer({ ...answer, [gr]: e.target.value })} aria-label={`Meaning of ${gr}`} />
+                <input className="text-input" value={answer[gr] ?? ""} onChange={(e) => setAnswer({ ...answer, [gr]: e.target.value })} aria-label={t("Meaning of {word}", { word: gr })} />
                 {result?.corrections?.[gr] && <span className="cell-answer">{result.corrections[gr]}</span>}
               </td>
             </tr>
@@ -270,12 +283,12 @@ function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<stri
     const grid = personKeys.length >= 4;
     table = (
       <table className="para-table">
-        {grid && <thead><tr><th /><th>Singular</th><th>Plural</th></tr></thead>}
+        {grid && <thead><tr><th /><th>{t("Singular")}</th><th>{t("Plural")}</th></tr></thead>}
         <tbody>
           {grid
-            ? ["1", "2", "3"].map((n) => <tr key={n}><th scope="row">{n === "1" ? "1st" : n === "2" ? "2nd" : "3rd"}</th>{cell(`${n}sg`)}{cell(`${n}pl`)}</tr>)
-            : personKeys.map((k) => <tr key={k}><th scope="row">{cellLabel(k)}</th>{cell(k)}</tr>)}
-          {other.map((k) => <tr key={k}><th scope="row">{cellLabel(k)}</th>{cell(k)}</tr>)}
+            ? ["1", "2", "3"].map((n) => <tr key={n}><th scope="row">{n === "1" ? t("1st") : n === "2" ? t("2nd") : t("3rd")}</th>{cell(`${n}sg`)}{cell(`${n}pl`)}</tr>)
+            : personKeys.map((k) => <tr key={k}><th scope="row">{cellLabel(k, t)}</th>{cell(k)}</tr>)}
+          {other.map((k) => <tr key={k}><th scope="row">{cellLabel(k, t)}</th>{cell(k)}</tr>)}
         </tbody>
       </table>
     );
@@ -285,8 +298,8 @@ function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<stri
     <div className={`item ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>
       <p className="q">
         <Gk text={p.lemma} />
-        {p.stem && <span className="muted"> · stem <Gk text={p.stem} /></span>}
-        {p.gender && <span className="muted"> · {({ m: "masculine", f: "feminine", n: "neuter" } as Record<string, string>)[p.gender]}</span>}
+        {p.stem && <span className="muted"> · {t("stem")} <Gk text={p.stem} /></span>}
+        {p.gender && <span className="muted"> · {t(({ m: "masculine", f: "feminine", n: "neuter" } as Record<string, string>)[p.gender] ?? p.gender)}</span>}
       </p>
       <div className="table-wrap">{table}</div>
       <Feedback result={result} />
@@ -295,16 +308,17 @@ function ParadigmView({ unit, answer, setAnswer, result }: UnitProps<Record<stri
 }
 
 function MatchView({ unit, answer, setAnswer, result }: UnitProps<MatchAnswer>) {
+  const t = useT();
   const rights = useMemo(() => shuffle(answer.deal.map(([gr, en]) => (answer.reversed ? gr : en))), [answer.deal, answer.reversed]);
   if (unit.kind !== "match") return null;
   return (
     <div className={`ex-body-match ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>
       <div className="match-controls">
         <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => setAnswer(dealMatch(unit.pairs, answer.reversed))}>
-          {unit.pairs.length > 8 ? "New set" : "Shuffle"}
+          {unit.pairs.length > 8 ? t("New set") : t("Shuffle")}
         </button>
         <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => setAnswer(dealMatch(unit.pairs, !answer.reversed))}>
-          Swap direction
+          {t("Swap direction")}
         </button>
       </div>
       <div className="match-rows">
@@ -314,7 +328,7 @@ function MatchView({ unit, answer, setAnswer, result }: UnitProps<MatchAnswer>) 
             <div key={left} className={`match-row ${stateClass(result?.marks?.[left])}`}>
               <span className="match-left"><Gk text={left} /></span>
               <span aria-hidden="true">→</span>
-              <select aria-label={`Match for ${left}`} value={answer.picks[left] ?? ""} onChange={(e) => setAnswer({ ...answer, picks: { ...answer.picks, [left]: e.target.value } })}>
+              <select aria-label={t("Match for {word}", { word: left })} value={answer.picks[left] ?? ""} onChange={(e) => setAnswer({ ...answer, picks: { ...answer.picks, [left]: e.target.value } })}>
                 <option value="">—</option>
                 {rights.map((r) => <option key={r} value={r}>{r}</option>)}
               </select>
@@ -368,6 +382,7 @@ export function Exercise({
   onResult?(exId: string, right: number, total: number): void;
   onSelf?(exId: string, idx: string, ok: boolean): void;
 }) {
+  const { t } = useI18n();
   const units = useMemo(() => unitsFor(ex, ctx), [ex, ctx]);
   const [answers, setAnswers] = useState<Record<string, unknown>>(() => Object.fromEntries(units.map((u) => [u.key, initialAnswer(u)])));
   const [results, setResults] = useState<Record<string, Result | null>>({});
@@ -397,23 +412,23 @@ export function Exercise({
   return (
     <section className="exercise card" id={ex.id}>
       <header className="ex-head">
-        <span className="tag tag-wine">{TYPE_LABEL[ex.type] ?? ex.type}</span>
-        <h3>{ex.title ?? TYPE_LABEL[ex.type] ?? "Exercise"}</h3>
-        {!auto && ex.type !== "capstone" && <span className="tag">self-check</span>}
+        <span className="tag tag-wine">{TYPE_LABEL[ex.type] ? t(TYPE_LABEL[ex.type]) : ex.type}</span>
+        <h3>{ex.title ?? (TYPE_LABEL[ex.type] ? t(TYPE_LABEL[ex.type]) : t("Exercise"))}</h3>
+        {!auto && ex.type !== "capstone" && <span className="tag">{t("self-check")}</span>}
       </header>
       {ex.instructions && ex.type !== "capstone" && <p className="ex-instr"><Gk text={ex.instructions} /></p>}
 
       <div className="ex-body">
         {ex.type === "capstone" ? (
           <>
-            <p>The readings of Lessons 1–7 are joined into one continuous story: no line numbers, no glosses. Read it aloud once, then answer the questions.</p>
+            <p>{t("The readings of Lessons 1–7 are joined into one continuous story: no line numbers, no glosses. Read it aloud once, then answer the questions.")}</p>
             <ol className="outline-qs">{(ex.outline_questions ?? []).map((q) => <li key={q}>{q}</li>)}</ol>
-            <Link className="btn btn-primary" to="/module-1/story">Read the whole story →</Link>
+            <Link className="btn btn-primary" to="/module-1/story">{t("Read the whole story →")}</Link>
           </>
         ) : ex.type === "flashcard" ? (
-          <a className="btn btn-ghost-dark" href="#vocabulary">Open the flashcards</a>
+          <a className="btn btn-ghost-dark" href="#vocabulary">{t("Open the flashcards")}</a>
         ) : units.length === 0 ? (
-          <p className="muted">Exercise type “{ex.type}” is not supported yet.</p>
+          <p className="muted">{t("Exercise type “{type}” is not supported yet.", { type: ex.type })}</p>
         ) : (
           units.map((u) => (
             <UnitView
@@ -433,10 +448,10 @@ export function Exercise({
 
       {graded.length > 0 && (
         <footer className="ex-foot">
-          <button type="button" className="btn btn-primary" onClick={check}>Check answers</button>
+          <button type="button" className="btn btn-primary" onClick={check}>{t("Check answers")}</button>
           {summary && (
             <p className={`ex-result ${pct >= 80 ? "good" : "meh"}`} aria-live="polite">
-              {summary.right} / {summary.total} ({pct}%) {pct >= 80 ? "— Εὖ γε! Well done." : "— keep rowing; 80% counts toward mastery."}
+              {summary.right} / {summary.total} ({pct}%) — {pct >= 80 ? <><span lang="grc">Εὖ γε!</span> {t("Well done.")}</> : t("keep rowing; 80% counts toward mastery.")}
             </p>
           )}
         </footer>

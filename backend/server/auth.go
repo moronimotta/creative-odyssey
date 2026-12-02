@@ -91,7 +91,7 @@ func (s *Server) signup(c *gin.Context) {
 		return
 	}
 	// The account works right away; the confirmation email unlocks posting in the Agora.
-	if err := s.sendVerification(s.db, user); err != nil {
+	if err := s.sendVerification(s.db, user, langOf(c)); err != nil {
 		log.Printf("ERROR verification email for user %d: %v", user.ID, err)
 	}
 	if err := s.startSession(c, user.ID); err != nil {
@@ -311,7 +311,7 @@ func (s *Server) resendVerification(c *gin.Context) {
 		errorJSON(c, http.StatusTooManyRequests, "We've sent a few emails already. Please check your spam folder, or try again in an hour.")
 		return
 	}
-	if err := s.sendVerification(s.db, user); err != nil {
+	if err := s.sendVerification(s.db, user, langOf(c)); err != nil {
 		serverError(c, err)
 		return
 	}
@@ -339,12 +339,12 @@ func (s *Server) forgotPassword(c *gin.Context) {
 	start := time.Now()
 	var user db.User
 	if err := s.db.Where("email = ?", email).First(&user).Error; err == nil {
-		if err := s.sendPasswordReset(s.db, user); err != nil {
+		if err := s.sendPasswordReset(s.db, user, langOf(c)); err != nil {
 			log.Printf("ERROR reset email for user %d: %v", user.ID, err)
 		}
 	}
 	padTo(start, forgotMinDuration)
-	c.JSON(http.StatusOK, gin.H{"message": "If an account uses that email, a reset link is on its way. It works for 1 hour."})
+	c.JSON(http.StatusOK, gin.H{"message": tr(c, "If an account uses that email, a reset link is on its way. It works for 1 hour.")})
 }
 
 // POST /api/auth/reset {token, password}: sets a new password, signs out every other

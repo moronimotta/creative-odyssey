@@ -5,6 +5,7 @@ import { Layout, RequireAuth } from "./components/Layout";
 import { AuthProvider } from "./context/AuthContext";
 import { GreekKeyboardProvider } from "./context/GreekKeyboard";
 import { ProgressProvider } from "./context/ProgressContext";
+import { LanguageProvider } from "./i18n";
 import { About } from "./pages/About";
 import { ForgotPassword, ResetPassword, VerifyEmail } from "./pages/AccountPages";
 import { AuthPage } from "./pages/AuthPage";
@@ -25,6 +26,7 @@ import "./styles.css";
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
+      <LanguageProvider>
       <AuthProvider>
         <ProgressProvider>
           <GreekKeyboardProvider>
@@ -57,6 +59,7 @@ createRoot(document.getElementById("root")!).render(
           </GreekKeyboardProvider>
         </ProgressProvider>
       </AuthProvider>
+      </LanguageProvider>
     </BrowserRouter>
   </StrictMode>
 );

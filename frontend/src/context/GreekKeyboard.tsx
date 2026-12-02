@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useLocation } from "react-router";
 import { finalSigma, fromBeta } from "../lib/greek";
+import { msg, useT } from "../i18n";
 
 /** What the keyboard needs from the focused field. */
 interface FieldHandle {
@@ -19,18 +20,19 @@ const KeyboardContext = createContext<KeyboardState | null>(null);
 
 const ROWS = ["ς ε ρ τ υ θ ι ο π", "α σ δ φ γ η ξ κ λ", "ζ χ ψ ω β ν μ"];
 const MARK_KEYS: [string, string, string][] = [
-  [")", "᾿", "smooth breathing"],
-  ["(", "῾", "rough breathing"],
-  ["/", "´", "acute"],
-  ["\\", "`", "grave"],
-  ["=", "῀", "circumflex"],
-  ["|", "ͺ", "iota subscript"],
-  ["’", "’", "apostrophe"],
-  [" ", "space", "space"],
+  [")", "᾿", msg("smooth breathing")],
+  ["(", "῾", msg("rough breathing")],
+  ["/", "´", msg("acute")],
+  ["\\", "`", msg("grave")],
+  ["=", "῀", msg("circumflex")],
+  ["|", "ͺ", msg("iota subscript")],
+  ["’", "’", msg("apostrophe")],
+  [" ", msg("space"), msg("space")],
 ];
 
 /** One docked on-screen Greek keyboard for the whole app; it types into whichever Greek field has focus. */
 export function GreekKeyboardProvider({ children }: { children: ReactNode }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const target = useRef<FieldHandle | null>(null);
   const location = useLocation();
@@ -63,7 +65,7 @@ export function GreekKeyboardProvider({ children }: { children: ReactNode }) {
     <KeyboardContext.Provider value={value}>
       {children}
       {open && (
-        <div className="gk-panel" role="group" aria-label="Greek keyboard">
+        <div className="gk-panel" role="group" aria-label={t("Greek keyboard")}>
           {ROWS.map((row) => (
             <div className="gk-row" key={row}>
               {row.split(" ").map((ch) => (
@@ -75,19 +77,19 @@ export function GreekKeyboardProvider({ children }: { children: ReactNode }) {
           ))}
           <div className="gk-row gk-marks">
             {MARK_KEYS.map(([ins, label, name]) => (
-              <button key={name} type="button" className="gk-key" aria-label={name} onMouseDown={keep} onClick={() => target.current?.insert(ins)}>
-                {label}
+              <button key={name} type="button" className="gk-key" aria-label={t(name)} onMouseDown={keep} onClick={() => target.current?.insert(ins)}>
+                {ins === " " ? t(label) : label}
               </button>
             ))}
-            <button type="button" className="gk-key" aria-label="delete" onMouseDown={keep} onClick={() => target.current?.backspace()}>
+            <button type="button" className="gk-key" aria-label={t("delete")} onMouseDown={keep} onClick={() => target.current?.backspace()}>
               ⌫
             </button>
           </div>
           <p className="gk-help">
-            Type a letter, then tap a mark to add it. Or type Latin letters: a→α, h→η, w→ω, q→θ, c→ξ, y→ψ, f→φ, x→χ; marks ) ( / \ = | after the vowel.
+            {t("Type a letter, then tap a mark to add it. Or type Latin letters: a→α, h→η, w→ω, q→θ, c→ξ, y→ψ, f→φ, x→χ; marks ) ( / \\ = | after the vowel.")}
           </p>
           <button type="button" className="gk-close" onMouseDown={keep} onClick={() => setOpen(false)}>
-            Close keyboard
+            {t("Close keyboard")}
           </button>
         </div>
       )}
@@ -111,6 +113,7 @@ export function GreekInput({
   ariaLabel?: string;
 }) {
   const kb = useContext(KeyboardContext);
+  const t = useT();
   const input = useRef<HTMLInputElement>(null);
   const caret = useRef<number | null>(null);
   const latest = useRef({ value, onChange });
@@ -188,7 +191,7 @@ export function GreekInput({
         }}
       />
       {kb && (
-        <button type="button" className="gk-toggle" title="Greek keyboard" aria-label="Greek keyboard" onClick={() => kb.toggleFor(handle)}>
+        <button type="button" className="gk-toggle" title={t("Greek keyboard")} aria-label={t("Greek keyboard")} onClick={() => kb.toggleFor(handle)}>
           αβγ
         </button>
       )}

@@ -1,0 +1,147 @@
+{
+  "id": "m1-test",
+  "title": "Prova do Módulo 1",
+  "pass_mark": 0.8,
+  "instructions": "Acentos obrigatórios. Use o teclado ou os atalhos de Beta Code.",
+  "items": [
+    {
+      "type": "mcq",
+      "q": "ὁ Κύκλωψ τὸν λίθον φέρει. Qual palavra é o sujeito?",
+      "options": [
+        "ὁ Κύκλωψ",
+        "τὸν λίθον",
+        "φέρει"
+      ],
+      "a": 0
+    },
+    {
+      "type": "parse",
+      "gr": "τοῖς ἑταίροις",
+      "answer": {
+        "case": "dat",
+        "number": "pl",
+        "gender": "m"
+      }
+    },
+    {
+      "type": "parse",
+      "gr": "τῶν ναυτῶν",
+      "answer": {
+        "case": "gen",
+        "number": "pl",
+        "gender": "m"
+      }
+    },
+    {
+      "type": "parse",
+      "gr": "ἐστέ",
+      "answer": {
+        "person": 2,
+        "number": "pl",
+        "lemma": "εἰμί"
+      }
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "ὁ Κύκλωψ οὐ φιλεῖ τοὺς ξένους.",
+      "model": "O Ciclope não gosta dos estrangeiros."
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "οἱ ἑταῖροι ἐν τῷ ἄντρῳ μένουσιν.",
+      "model": "Os companheiros ficam na caverna."
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "ἐγὼ τὸν οἶνον φέρω, σὺ δὲ τὸν μοχλὸν παρασκευάζῃ.",
+      "model": "Eu trago o vinho, mas você prepara a estaca (para si)."
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "τί βοᾷς, ὦ φίλε; οὐδείς σε βλάπτει.",
+      "model": "Por que você está gritando, amigo? Ninguém está machucando você."
+    },
+    {
+      "type": "translate_en_gr",
+      "en": "Os companheiros veem a caverna.",
+      "accepted": [
+        "οἱ ἑταῖροι τὸ ἄντρον ὁρῶσιν.",
+        "οἱ ἑταῖροι τὸ ἄντρον ὁρῶσι."
+      ],
+      "order": "free"
+    },
+    {
+      "type": "translate_en_gr",
+      "en": "O Ciclope entra na caverna.",
+      "accepted": [
+        "ὁ Κύκλωψ εἰς τὸ ἄντρον ἔρχεται."
+      ],
+      "order": "free"
+    },
+    {
+      "type": "translate_en_gr",
+      "en": "O próprio Odisseu se esconde.",
+      "accepted": [
+        "αὐτὸς ὁ Ὀδυσσεὺς ἑαυτὸν κρύπτει.",
+        "ὁ Ὀδυσσεὺς αὐτὸς ἑαυτὸν κρύπτει."
+      ],
+      "order": "free"
+    },
+    {
+      "type": "stem_id",
+      "form": "νυκτός",
+      "stem": "νυκτ-",
+      "ending": "-ος"
+    },
+    {
+      "type": "fill_blank",
+      "q": "ὁ ἑταῖρος βλέπει ___ θύραν.",
+      "options": [
+        "τὸν",
+        "τὴν",
+        "τό"
+      ],
+      "a": 1
+    },
+    {
+      "type": "mcq",
+      "q": "ἄνθρωπός τις: o que significa τις?",
+      "options": [
+        "quem?",
+        "um certo / algum"
+      ],
+      "a": 1
+    },
+    {
+      "type": "mcq",
+      "q": "ὁ καλὸς οἶνος significa …",
+      "options": [
+        "o bom vinho",
+        "o vinho é bom"
+      ],
+      "a": 0
+    },
+    {
+      "type": "mcq",
+      "q": "μάχονται está na voz …",
+      "options": [
+        "ativa",
+        "média (depoente)"
+      ],
+      "a": 1
+    },
+    {
+      "type": "translate_gr_en",
+      "gr": "τρεῖς ἑταῖροι ὑπὸ τῷ κριῷ εἰσιν.",
+      "model": "Três companheiros estão debaixo do carneiro."
+    },
+    {
+      "type": "comprehension",
+      "q": "Por que o truque do nome 'Ninguém' funciona?",
+      "a": "Os outros Ciclopes ouvem que 'ninguém' está machucando Polifemo, então não ajudam.",
+      "must_include": [
+        "ninguém"
+      ]
+    }
+  ]
+}

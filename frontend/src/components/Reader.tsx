@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from "react";
 import { key, stripAccents } from "../lib/greek";
 import { Gk } from "../lib/text";
+import { useT } from "../i18n";
 import type { Lesson, ReadingLine, Vocab } from "../lib/types";
 
 type Entry = Vocab & { from: number };
@@ -45,6 +46,7 @@ function lookup(index: Map<string, Entry>, word: string, line: ReadingLine): Loo
 }
 
 export function Reader({ lesson, earlier, onFinishedHidden }: { lesson: Lesson; earlier: Lesson[]; onFinishedHidden(): void }) {
+  const t = useT();
   const lines = lesson.reading?.lines ?? [];
   const index = useMemo(() => buildIndex(earlier), [earlier]);
   const [opts, setOpts] = useState({ english: false, glosses: false, accents: true, cover: false });
@@ -66,15 +68,15 @@ export function Reader({ lesson, earlier, onFinishedHidden }: { lesson: Lesson; 
     if (nextLine >= lines.length) {
       setAloud(-1);
       if (!opts.english) {
-        setStatus("Finished with the English hidden ✓");
+        setStatus(t("Finished with the English hidden ✓"));
         onFinishedHidden();
       } else {
-        setStatus("Finished. Try once more with the English hidden to tick it off.");
+        setStatus(t("Finished. Try once more with the English hidden to tick it off."));
       }
       return;
     }
     setAloud(nextLine);
-    setStatus(`Line ${nextLine + 1} of ${lines.length} — say it out loud.`);
+    setStatus(t("Line {n} of {total} — say it out loud.", { n: nextLine + 1, total: lines.length }));
     rows.current[nextLine]?.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
 
@@ -83,10 +85,10 @@ export function Reader({ lesson, earlier, onFinishedHidden }: { lesson: Lesson; 
   return (
     <div className="reader">
       <div className="reader-tools">
-        {toggle("english", "English")}
-        {toggle("glosses", "Glosses")}
-        {toggle("accents", "Accents")}
-        {toggle("cover", "Cover the Greek")}
+        {toggle("english", t("English"))}
+        {toggle("glosses", t("Glosses"))}
+        {toggle("accents", t("Accents"))}
+        {toggle("cover", t("Cover the Greek"))}
       </div>
 
       <ol className={`verse-lines${opts.english ? " show-trans" : ""}${opts.glosses ? " show-gloss" : ""}${opts.cover ? " cover-greek" : ""}`}>
@@ -138,25 +140,25 @@ export function Reader({ lesson, earlier, onFinishedHidden }: { lesson: Lesson; 
       </ol>
 
       <div className="aloud-bar">
-        <button type="button" className="btn btn-sm btn-ghost-dark" disabled={aloud <= 0} onClick={() => step(-1)}>← Prev line</button>
+        <button type="button" className="btn btn-sm btn-ghost-dark" disabled={aloud <= 0} onClick={() => step(-1)}>← {t("Prev line")}</button>
         <button type="button" className="btn btn-sm btn-primary" onClick={() => step(1)}>
-          {aloud === -1 ? (status ? "Read again" : "Start reading aloud") : aloud === lines.length - 1 ? "Finish ✓" : "Next line →"}
+          {aloud === -1 ? (status ? t("Read again") : t("Start reading aloud")) : aloud === lines.length - 1 ? t("Finish ✓") : t("Next line →")}
         </button>
         <span className="muted" aria-live="polite">{status}</span>
       </div>
 
       <div className="gloss" aria-live="polite">
         {!active ? (
-          <p className="gloss-empty">Tap any Greek word to see its meaning.</p>
+          <p className="gloss-empty">{t("Tap any Greek word to see its meaning.")}</p>
         ) : (
           <>
             <div className="gloss-word" lang="grc">{active.text}</div>
             {!result ? (
-              <p className="gloss-empty">Not in the word lists yet — it may be a form of a word you know. Check the grammar section.</p>
+              <p className="gloss-empty">{t("Not in the word lists yet — it may be a form of a word you know. Check the grammar section.")}</p>
             ) : "gloss" in result ? (
               <>
                 <div><strong><Gk text={result.gloss} /></strong></div>
-                <div className="gloss-meta">glossed for this line (no need to learn it yet)</div>
+                <div className="gloss-meta">{t("glossed for this line (no need to learn it yet)")}</div>
               </>
             ) : (
               <>
@@ -164,7 +166,7 @@ export function Reader({ lesson, earlier, onFinishedHidden }: { lesson: Lesson; 
                   <strong>{result.entry.en}</strong> — <span lang="grc">{result.entry.gr}</span>
                 </div>
                 <div className="gloss-meta">
-                  <Gk text={[result.exact ? null : "probably a form of this word", result.entry.note, `vocabulary of Lesson ${result.entry.from}`].filter(Boolean).join(" · ")} />
+                  <Gk text={[result.exact ? null : t("probably a form of this word"), result.entry.note, t("vocabulary of Lesson {n}", { n: result.entry.from })].filter(Boolean).join(" · ")} />
                 </div>
               </>
             )}

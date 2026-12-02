@@ -3,12 +3,14 @@ import { Link, useLocation, useNavigate, useParams } from "react-router";
 import { Loading, useDocumentTitle } from "../components/Layout";
 import { AuthorName, Avatar, Composer, LibationButton, PostBody } from "../components/ForumParts";
 import { useAuth } from "../context/AuthContext";
-import { forum, plural, timeAgo, type Author, type Category, type Reply, type Thread } from "../lib/forum";
+import { useI18n, useT } from "../i18n";
+import { categoryName, forum, timeAgo, type Author, type Category, type Reply, type Thread } from "../lib/forum";
 import { Gk } from "../lib/text";
 
 export function ForumThread() {
   const { id: rawId } = useParams();
   const id = Number(rawId);
+  const { t, plural } = useI18n();
   const { user } = useAuth();
   const location = useLocation();
   const navigate = useNavigate();
@@ -37,21 +39,21 @@ export function ForumThread() {
     return (
       <main className="container narrow" style={{ paddingBlock: "3rem" }}>
         <div className="card">
-          <h2>Thread not found</h2>
+          <h2>{t("Thread not found")}</h2>
           <p>{error.message}</p>
-          <Link to="/forum">← Back to the Agora</Link>
+          <Link to="/forum">← {t("Back to the Agora")}</Link>
         </div>
       </main>
     );
   }
-  if (!data) return <Loading label="Opening the scroll…" />;
+  if (!data) return <Loading label={t("Opening the scroll…")} />;
 
   const { thread, replies } = data;
   const cat = cats.find((c) => c.id === thread.category);
 
   async function sendReply(e: FormEvent) {
     e.preventDefault();
-    if (!draft.trim()) return setFormError("Write something first.");
+    if (!draft.trim()) return setFormError(t("Write something first."));
     setSending(true);
     setFormError("");
     try {
@@ -79,8 +81,10 @@ export function ForumThread() {
   }
 
   async function removeThread() {
-    const whose = thread.mine ? "" : ` by ${thread.author.name}`;
-    if (!confirm(`Delete this thread${whose} and all its replies? This can't be undone.`)) return;
+    const question = thread.mine
+      ? t("Delete this thread and all its replies? This can't be undone.")
+      : t("Delete this thread by {name} and all its replies? This can't be undone.", { name: thread.author.name });
+    if (!confirm(question)) return;
     try {
       await forum.deleteThread(thread.id);
       navigate("/forum", { replace: true });
@@ -90,7 +94,7 @@ export function ForumThread() {
   }
 
   async function removeReply(r: Reply) {
-    if (!confirm(`Delete ${r.mine ? "your reply" : `this reply by ${r.author.name}`}? This can't be undone.`)) return;
+    if (!confirm(r.mine ? t("Delete your reply? This can't be undone.") : t("Delete this reply by {name}? This can't be undone.", { name: r.author.name }))) return;
     try {
       await forum.deleteReply(r.id);
       setData((d) => d && { thread: { ...d.thread, reply_count: d.thread.reply_count - 1 }, replies: d.replies.filter((x) => x.id !== r.id) });
@@ -106,7 +110,7 @@ export function ForumThread() {
     });
 
   async function deleteSelected() {
-    if (!confirm(`Delete ${selected.size} selected ${selected.size === 1 ? "reply" : "replies"}? This can't be undone.`)) return;
+    if (!confirm(selected.size === 1 ? t("Delete 1 selected reply? This can't be undone.") : t("Delete {n} selected replies? This can't be undone.", { n: selected.size }))) return;
     try {
       await forum.adminDelete({ replies: [...selected] });
       dropReplies(selected);
@@ -117,10 +121,10 @@ export function ForumThread() {
   }
 
   async function purgeUser(a: Author) {
-    if (!confirm(`Delete EVERY thread and reply ${a.name} has written, on the whole Agora? This can't be undone.`)) return;
+    if (!confirm(t("Delete EVERY thread and reply {name} has written, on the whole Agora? This can't be undone.", { name: a.name }))) return;
     try {
       const n = await forum.adminDelete({ user_id: a.id });
-      alert(`Deleted ${plural(n.threads, "thread")} and ${plural(n.replies, "reply")} by ${a.name}.`);
+      alert(t("Deleted {threads} and {replies} by {name}.", { threads: plural(n.threads, "thread", "threads"), replies: plural(n.replies, "reply", "replies"), name: a.name }));
       if (a.id === thread.author.id) navigate("/forum", { replace: true });
       else {
         dropReplies(new Set(replies.filter((x) => x.author.id === a.id).map((x) => x.id)));
@@ -139,11 +143,11 @@ export function ForumThread() {
     });
 
   // Admin tools on someone else's post.
-  const modTools = (author: Author, onDelete: () => void, label = "Delete") =>
+  const modTools = (author: Author, onDelete: () => void, label = t("Delete")) =>
     isAdmin && author.id !== user?.id ? (
       <>
         <button type="button" className="link-btn danger" onClick={onDelete}>{label}</button>
-        <button type="button" className="link-btn danger" onClick={() => purgeUser(author)}>Delete all by {author.name}</button>
+        <button type="button" className="link-btn danger" onClick={() => purgeUser(author)}>{t("Delete all by {name}", { name: author.name })}</button>
       </>
     ) : null;
 
@@ -151,14 +155,14 @@ export function ForumThread() {
     <>
       <section className="page-banner">
         <div className="container">
-          <nav className="breadcrumb" aria-label="Breadcrumb">
-            <Link to="/forum">The Agora</Link>
+          <nav className="breadcrumb" aria-label={t("Breadcrumb")}>
+            <Link to="/forum">{t("The Agora")}</Link>
             <span>›</span>
-            {cat ? <Link to={`/forum?category=${cat.id}`}>{cat.name}</Link> : thread.category}
+            {cat ? <Link to={`/forum?category=${cat.id}`}>{categoryName(cat)}</Link> : thread.category}
           </nav>
           <h1><Gk text={thread.title} /></h1>
           <p className="thread-banner-meta">
-            {plural(thread.reply_count, "reply")} · {plural(thread.views, "view")} · started {timeAgo(thread.created_at)}
+            {plural(thread.reply_count, "reply", "replies")} · {plural(thread.views, "view", "views")} · {t("started {when}", { when: timeAgo(thread.created_at) })}
           </p>
         </div>
       </section>
@@ -179,24 +183,24 @@ export function ForumThread() {
               <PostBody text={thread.body ?? ""} />
               <div className="post-actions">
                 <LibationButton kind="t" id={thread.id} count={thread.libations} liked={thread.liked} />
-                {user && <a href="#reply">Reply</a>}
-                {thread.mine && <button type="button" className="link-btn" onClick={() => setEditing("thread")}>Edit</button>}
-                {thread.mine && <button type="button" className="link-btn danger" onClick={removeThread}>Delete thread</button>}
-                {modTools(thread.author, removeThread, "Delete thread")}
+                {user && <a href="#reply">{t("Reply")}</a>}
+                {thread.mine && <button type="button" className="link-btn" onClick={() => setEditing("thread")}>{t("Edit")}</button>}
+                {thread.mine && <button type="button" className="link-btn danger" onClick={removeThread}>{t("Delete thread")}</button>}
+                {modTools(thread.author, removeThread, t("Delete thread"))}
               </div>
             </>
           )}
         </article>
 
-        <h2 className="replies-heading">{replies.length ? plural(replies.length, "reply") : "No replies yet"}</h2>
+        <h2 className="replies-heading">{replies.length ? plural(replies.length, "reply", "replies") : t("No replies yet")}</h2>
         {isAdmin && replies.length > 0 && (
-          <div className="mod-bar" role="group" aria-label="Moderation">
-            <span><span aria-hidden="true">👑</span> {selected.size ? `${selected.size} selected` : "Tick replies to delete several at once"}</span>
-            <button type="button" className="link-btn" onClick={() => setSelected(new Set(replies.map((r) => r.id)))}>Select all</button>
+          <div className="mod-bar" role="group" aria-label={t("Moderation")}>
+            <span><span aria-hidden="true">👑</span> {selected.size ? t("{n} selected", { n: selected.size }) : t("Tick replies to delete several at once")}</span>
+            <button type="button" className="link-btn" onClick={() => setSelected(new Set(replies.map((r) => r.id)))}>{t("Select all")}</button>
             {selected.size > 0 && (
               <>
-                <button type="button" className="link-btn" onClick={() => setSelected(new Set())}>Clear</button>
-                <button type="button" className="btn btn-primary btn-sm" onClick={deleteSelected}>Delete selected</button>
+                <button type="button" className="link-btn" onClick={() => setSelected(new Set())}>{t("Clear")}</button>
+                <button type="button" className="btn btn-primary btn-sm" onClick={deleteSelected}>{t("Delete selected")}</button>
               </>
             )}
           </div>
@@ -206,11 +210,11 @@ export function ForumThread() {
             <li key={r.id} id={`reply-${r.id}`} className={`card reply${selected.has(r.id) ? " selected" : ""}`}>
               <div className="post-head">
                 {isAdmin && (
-                  <input type="checkbox" className="mod-check" checked={selected.has(r.id)} onChange={() => toggle(r.id)} aria-label={`Select reply by ${r.author.name}`} />
+                  <input type="checkbox" className="mod-check" checked={selected.has(r.id)} onChange={() => toggle(r.id)} aria-label={t("Select reply by {name}", { name: r.author.name })} />
                 )}
                 <Avatar author={r.author} />
                 <div>
-                  <strong><AuthorName author={r.author} />{r.author.id === thread.author.id && <span className="op-badge">author</span>}</strong>
+                  <strong><AuthorName author={r.author} />{r.author.id === thread.author.id && <span className="op-badge">{t("author")}</span>}</strong>
                   <span>{timeAgo(r.created_at)}<Edited at={r.edited_at} /></span>
                 </div>
               </div>
@@ -221,8 +225,8 @@ export function ForumThread() {
                   <PostBody text={r.body} />
                   <div className="post-actions">
                     <LibationButton kind="r" id={r.id} count={r.libations} liked={r.liked} />
-                    {r.mine && <button type="button" className="link-btn" onClick={() => setEditing(r.id)}>Edit</button>}
-                    {r.mine && <button type="button" className="link-btn danger" onClick={() => removeReply(r)}>Delete</button>}
+                    {r.mine && <button type="button" className="link-btn" onClick={() => setEditing(r.id)}>{t("Edit")}</button>}
+                    {r.mine && <button type="button" className="link-btn danger" onClick={() => removeReply(r)}>{t("Delete")}</button>}
                     {modTools(r.author, () => removeReply(r))}
                   </div>
                 </>
@@ -233,18 +237,18 @@ export function ForumThread() {
 
         <section id="reply" className="card reply-box">
           {user && user.email_verified === false ? (
-            <p style={{ margin: 0 }}>Confirm your email to reply: use the link we sent to <strong>{user.email}</strong>.</p>
+            <p style={{ margin: 0 }}>{t("Confirm your email to reply: use the link we sent to {email}.", { email: user.email })}</p>
           ) : user ? (
             <form onSubmit={sendReply}>
-              <Composer label="Your reply" value={draft} onChange={setDraft} rows={5} placeholder="Share what you know, or ask a follow-up…">
+              <Composer label={t("Your reply")} value={draft} onChange={setDraft} rows={5} placeholder={t("Share what you know, or ask a follow-up…")}>
                 {formError && <p className="form-error" role="alert">{formError}</p>}
-                <button className="btn btn-primary" disabled={sending}>{sending ? "Posting…" : "Post reply"}</button>
+                <button className="btn btn-primary" disabled={sending}>{sending ? t("Posting…") : t("Post reply")}</button>
               </Composer>
             </form>
           ) : (
             <p style={{ margin: 0 }}>
-              <Link to={`/login?next=${encodeURIComponent(location.pathname)}`}>Log in</Link> or{" "}
-              <Link to={`/signup?next=${encodeURIComponent(location.pathname)}`}>sign up</Link> to join the conversation.
+              <Link to={`/login?next=${encodeURIComponent(location.pathname)}`}>{t("Log in")}</Link> {t("or")}{" "}
+              <Link to={`/signup?next=${encodeURIComponent(location.pathname)}`}>{t("sign up")}</Link> {t("to join the conversation.")}
             </p>
           )}
         </section>
@@ -254,8 +258,9 @@ export function ForumThread() {
 }
 
 function Edited({ at }: { at?: string }) {
+  const { t, locale } = useI18n();
   if (!at) return null;
-  return <span className="edited" title={new Date(at).toLocaleString()}> · edited {timeAgo(at)}</span>;
+  return <span className="edited" title={new Date(at).toLocaleString(locale)}> · {t("edited {when}", { when: timeAgo(at) })}</span>;
 }
 
 /** Inline editor for a thread (title + body) or a reply (body only). */
@@ -270,19 +275,20 @@ function EditPost({
   onSave(title: string, body: string): Promise<void>;
   onCancel(): void;
 }) {
-  const [t, setT] = useState(title ?? "");
+  const t = useT();
+  const [titleDraft, setTitleDraft] = useState(title ?? "");
   const [b, setB] = useState(body);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
-    if (title !== undefined && t.trim().length < 5) return setError("The title needs at least 5 characters.");
-    if (!b.trim()) return setError("The post can't be empty.");
+    if (title !== undefined && titleDraft.trim().length < 5) return setError(t("The title needs at least 5 characters."));
+    if (!b.trim()) return setError(t("The post can't be empty."));
     setBusy(true);
     setError("");
     try {
-      await onSave(t, b);
+      await onSave(titleDraft, b);
     } catch (err) {
       setError((err as Error).message);
       setBusy(false);
@@ -293,15 +299,15 @@ function EditPost({
     <form className="edit-post" onSubmit={submit} onKeyDown={(e) => e.key === "Escape" && onCancel()}>
       {title !== undefined && (
         <label className="field">
-          <span>Title</span>
-          <input className="text-input" value={t} maxLength={150} onChange={(e) => setT(e.target.value)} autoFocus />
+          <span>{t("Title")}</span>
+          <input className="text-input" value={titleDraft} maxLength={150} onChange={(e) => setTitleDraft(e.target.value)} autoFocus />
         </label>
       )}
-      <Composer label={title !== undefined ? "Post" : "Edit your reply"} value={b} onChange={setB} rows={6}>
+      <Composer label={title !== undefined ? t("Post") : t("Edit your reply")} value={b} onChange={setB} rows={6}>
         {error && <p className="form-error" role="alert">{error}</p>}
         <div className="form-actions">
-          <button className="btn btn-primary btn-sm" disabled={busy}>{busy ? "Saving…" : "Save changes"}</button>
-          <button type="button" className="link-btn" onClick={onCancel} disabled={busy}>Cancel</button>
+          <button className="btn btn-primary btn-sm" disabled={busy}>{busy ? t("Saving…") : t("Save changes")}</button>
+          <button type="button" className="link-btn" onClick={onCancel} disabled={busy}>{t("Cancel")}</button>
         </div>
       </Composer>
     </form>

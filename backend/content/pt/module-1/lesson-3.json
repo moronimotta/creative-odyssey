@@ -1,0 +1,656 @@
+{
+  "n": 3,
+  "heading": "O Ciclope volta (Ὁ Κύκλωψ)",
+  "vocab": [
+    {
+      "gr": "φράττει",
+      "lemma": "φράττω",
+      "en": "bloqueia, tranca, fecha",
+      "pos": "v",
+      "id": "m1-l3-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ ἡμέρα, -ας",
+      "en": "dia",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ ἑσπέρα, -ας",
+      "en": "tarde, entardecer",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ θύρα, -ας",
+      "en": "porta",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ χώρα, -ας",
+      "en": "terra, país",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ Τροία, -ας",
+      "en": "Troia",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ γῆ, γῆς",
+      "en": "terra, chão",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ φωνή, -ῆς",
+      "en": "voz, som",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l3-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ νῆσος, -ου",
+      "en": "ilha",
+      "pos": "n",
+      "gender": "f",
+      "note": "substantivo feminino em -ος: o artigo mostra o gênero",
+      "id": "m1-l3-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ ναύτης, -ου",
+      "en": "marinheiro",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l3-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "οἱ Ἀχαιοί, -ῶν",
+      "en": "os aqueus (gregos)",
+      "pos": "n",
+      "gender": "m",
+      "note": "substantivo no plural",
+      "id": "m1-l3-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἀγαθός, -ή, -όν",
+      "en": "bom, valente",
+      "pos": "adj",
+      "id": "m1-l3-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "σοφός, -ή, -όν",
+      "en": "sábio, esperto",
+      "pos": "adj",
+      "id": "m1-l3-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "μικρός, -ά, -όν",
+      "en": "pequeno, curto",
+      "pos": "adj",
+      "id": "m1-l3-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πολύς, πολλή, πολύ",
+      "en": "muito (sg.), muitos (pl.)",
+      "pos": "adj",
+      "note": "irregular",
+      "id": "m1-l3-v14",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐγώ",
+      "en": "I",
+      "pos": "pron",
+      "id": "m1-l3-v15",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "σύ",
+      "en": "você, tu (singular)",
+      "pos": "pron",
+      "id": "m1-l3-v16",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡμεῖς",
+      "en": "nós",
+      "pos": "pron",
+      "id": "m1-l3-v17",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὑμεῖς",
+      "en": "vocês, vós (plural)",
+      "pos": "pron",
+      "id": "m1-l3-v18",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τίς; τί;",
+      "en": "quem? o quê? (nominativo: τίς; plural τίνες)",
+      "pos": "pron",
+      "note": "as outras formas na Lição 6",
+      "id": "m1-l3-v19",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "καλῶς",
+      "en": "bem",
+      "pos": "adv",
+      "id": "m1-l3-v20",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ὁ Κύκλωψ",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ἑσπέρα ἐστίν· ὁ Ὀδυσσεὺς καὶ οἱ ἑταῖροι ἔνδον μένουσιν.",
+        "en": "É tarde. Odisseu e os companheiros esperam lá dentro."
+      },
+      {
+        "n": 2,
+        "gr": "ὁ Κύκλωψ ἄγει τὰ πρόβατα εἰς τὸ ἄντρον.",
+        "en": "O Ciclope leva as ovelhas para dentro da caverna."
+      },
+      {
+        "n": 3,
+        "gr": "φέρει λίθον μέγαν καὶ φράττει τὴν θύραν.",
+        "en": "Ele carrega uma pedra enorme e bloqueia a porta."
+      },
+      {
+        "n": 4,
+        "gr": "οἱ ἑταῖροι οὐ χαίρουσιν· ὁ γὰρ Κύκλωψ ἰσχυρός ἐστιν.",
+        "en": "Os companheiros não estão contentes, pois o Ciclope é forte."
+      },
+      {
+        "n": 5,
+        "gr": "ὁ Κύκλωψ τοὺς ξένους βλέπει καὶ λέγει· «τίνες ἐστέ, ὦ ξένοι;»",
+        "en": "O Ciclope vê os estrangeiros e diz: “Quem são vocês, estrangeiros?”"
+      },
+      {
+        "n": 6,
+        "gr": "ὁ δὲ Ὀδυσσεύς· «ἡμεῖς Ἀχαιοί ἐσμεν, ὦ Κύκλωψ, καὶ ξένοι· φέρομεν οἶνον καλόν.»",
+        "en": "E Odisseu diz: “Somos aqueus, Ciclope, e estrangeiros. Trazemos um bom vinho.”"
+      },
+      {
+        "n": 7,
+        "gr": "ὁ Κύκλωψ· «ἐγὼ μέγας εἰμὶ καὶ ἰσχυρός, ὑμεῖς δὲ μικροί ἐστε.»",
+        "en": "O Ciclope diz: “Eu sou grande e forte, mas vocês são pequenos.”"
+      },
+      {
+        "n": 8,
+        "gr": "οἱ ἑταῖροι οὐ χαίρουσιν, ὁ δὲ Ὀδυσσεὺς οὐ σπεύδει· σοφὸς γάρ ἐστιν.",
+        "en": "Os companheiros não estão contentes, mas Odisseu não se apressa, pois é esperto."
+      }
+    ]
+  },
+  "word_study": {
+    "items": [
+      {
+        "word": "geografia",
+        "parts": "γῆ + γράφω ('escrever')",
+        "a": "'escrita da terra'; descrição da terra"
+      },
+      {
+        "word": "fonética / telefone",
+        "parts": "φωνή",
+        "a": "palavras sobre voz ou som; tele = longe, então 'voz distante'"
+      },
+      {
+        "word": "efêmero",
+        "parts": "ἐπί + ἡμέρα",
+        "a": "que dura só um dia"
+      },
+      {
+        "word": "náutico / astronauta",
+        "parts": "ναύτης (de ναῦς 'navio')",
+        "a": "relativo a navios; 'navegador das estrelas'"
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l3-verb-phero",
+      "kind": "verb",
+      "lemma": "φέρω",
+      "stem": "φερ-",
+      "cells": {
+        "1sg": "φέρω",
+        "2sg": "φέρεις",
+        "3sg": "φέρει",
+        "1pl": "φέρομεν",
+        "2pl": "φέρετε",
+        "3pl": "φέρουσι(ν)"
+      }
+    },
+    {
+      "id": "m1l3-verb-eimi",
+      "kind": "verb",
+      "lemma": "εἰμί",
+      "stem": "",
+      "cells": {
+        "1sg": "εἰμί",
+        "2sg": "εἶ",
+        "3sg": "ἐστί(ν)",
+        "1pl": "ἐσμέν",
+        "2pl": "ἐστέ",
+        "3pl": "εἰσί(ν)"
+      }
+    },
+    {
+      "id": "m1l3-noun-hemera",
+      "kind": "noun",
+      "lemma": "ἡμέρα",
+      "gender": "f",
+      "stem": "ἡμερ-",
+      "cells": {
+        "nom_sg": "ἡ ἡμέρα",
+        "gen_sg": "τῆς ἡμέρας",
+        "dat_sg": "τῇ ἡμέρᾳ",
+        "acc_sg": "τὴν ἡμέραν",
+        "nom_pl": "αἱ ἡμέραι",
+        "gen_pl": "τῶν ἡμερῶν",
+        "dat_pl": "ταῖς ἡμέραις",
+        "acc_pl": "τὰς ἡμέρας"
+      }
+    },
+    {
+      "id": "m1l3-noun-phone",
+      "kind": "noun",
+      "lemma": "φωνή",
+      "gender": "f",
+      "stem": "φων-",
+      "cells": {
+        "nom_sg": "ἡ φωνή",
+        "gen_sg": "τῆς φωνῆς",
+        "dat_sg": "τῇ φωνῇ",
+        "acc_sg": "τὴν φωνήν",
+        "nom_pl": "αἱ φωναί",
+        "gen_pl": "τῶν φωνῶν",
+        "dat_pl": "ταῖς φωναῖς",
+        "acc_pl": "τὰς φωνάς"
+      }
+    },
+    {
+      "id": "m1l3-noun-nautes",
+      "kind": "noun",
+      "lemma": "ναύτης",
+      "gender": "m",
+      "stem": "ναυτ-",
+      "cells": {
+        "nom_sg": "ὁ ναύτης",
+        "gen_sg": "τοῦ ναύτου",
+        "dat_sg": "τῷ ναύτῃ",
+        "acc_sg": "τὸν ναύτην",
+        "nom_pl": "οἱ ναῦται",
+        "gen_pl": "τῶν ναυτῶν",
+        "dat_pl": "τοῖς ναύταις",
+        "acc_pl": "τοὺς ναύτας"
+      }
+    },
+    {
+      "id": "m1l3-adj-kalos",
+      "kind": "adjective",
+      "lemma": "καλός",
+      "cells": {
+        "nom_sg_m": "καλός",
+        "nom_sg_f": "καλή",
+        "nom_sg_n": "καλόν",
+        "acc_sg_m": "καλόν",
+        "acc_sg_f": "καλήν",
+        "acc_sg_n": "καλόν",
+        "nom_pl_m": "καλοί",
+        "nom_pl_f": "καλαί",
+        "nom_pl_n": "καλά",
+        "acc_pl_m": "καλούς",
+        "acc_pl_f": "καλάς",
+        "acc_pl_n": "καλά"
+      }
+    }
+  ],
+  "grammar_html": "<p><strong>1. Presente: todas as pessoas.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><th scope=\"row\">1ª</th><td><span lang=\"grc\" class=\"greek\">φέρω</span> <em>eu carrego</em></td><td><span lang=\"grc\" class=\"greek\">φέρομεν</span> <em>nós carregamos</em></td></tr><tr><th scope=\"row\">2ª</th><td><span lang=\"grc\" class=\"greek\">φέρεις</span> <em>tu carregas / você carrega</em></td><td><span lang=\"grc\" class=\"greek\">φέρετε</span> <em>vós carregais / vocês carregam</em></td></tr><tr><th scope=\"row\">3ª</th><td><span lang=\"grc\" class=\"greek\">φέρει</span> <em>ele/ela carrega</em></td><td><span lang=\"grc\" class=\"greek\">φέρουσι(ν)</span> <em>eles carregam</em></td></tr></tbody></table>\n</div>\n<p>Como em português, o grego pode omitir o pronome. Use <strong><span lang=\"grc\" class=\"greek\">ἐγώ, σύ, ἡμεῖς, ὑμεῖς</span></strong> para dar ênfase ou contrastar: <span lang=\"grc\" class=\"greek\">ἐγὼ μέγας εἰμί, ὑμεῖς δὲ μικροί ἐστε</span>.</p>\n<p><strong>2. <span lang=\"grc\" class=\"greek\">εἰμί</span> (ser).</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><th scope=\"row\">1ª</th><td><span lang=\"grc\" class=\"greek\">εἰμί</span></td><td><span lang=\"grc\" class=\"greek\">ἐσμέν</span></td></tr><tr><th scope=\"row\">2ª</th><td><span lang=\"grc\" class=\"greek\">εἶ</span></td><td><span lang=\"grc\" class=\"greek\">ἐστέ</span></td></tr><tr><th scope=\"row\">3ª</th><td><span lang=\"grc\" class=\"greek\">ἐστί(ν)</span></td><td><span lang=\"grc\" class=\"greek\">εἰσί(ν)</span></td></tr></tbody></table>\n</div>\n<p>Todas as formas, exceto <strong><span lang=\"grc\" class=\"greek\">εἶ</span></strong>, são enclíticas: apoiam-se na palavra anterior e muitas vezes perdem o acento: <span lang=\"grc\" class=\"greek\">μέγας εἰμί, κακός ἐστιν, ξένοι ἐσμέν</span>. Três casos para lembrar:</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>A palavra antes da enclítica</th><th>O que acontece</th><th>Exemplo</th></tr></thead><tbody><tr><th scope=\"row\">acento na <strong>última</strong> sílaba (agudo ou circunflexo)</th><td>a enclítica perde o acento</td><td><span lang=\"grc\" class=\"greek\">κακός ἐστιν, ἐκεῖ ἐστιν</span></td></tr><tr><th scope=\"row\">agudo na <strong>penúltima</strong> sílaba</th><td>uma enclítica de uma sílaba perde o acento; uma de duas sílabas o mantém</td><td><span lang=\"grc\" class=\"greek\">ἄντρον ἐστίν, μέγας εἰμί</span></td></tr><tr><th scope=\"row\">circunflexo na penúltima sílaba, ou acento na antepenúltima</th><td>a palavra anterior ganha um <strong>agudo extra</strong> na última sílaba e a enclítica perde o acento</td><td><span lang=\"grc\" class=\"greek\">ἑταῖροί ἐσμεν, οἶνός ἐστιν</span></td></tr></tbody></table>\n</div>\n<p><strong>3. Primeira declinação.</strong> Substantivos femininos em -<span lang=\"grc\" class=\"greek\">α</span> ou -<span lang=\"grc\" class=\"greek\">η</span>, masculinos em -<span lang=\"grc\" class=\"greek\">ης</span>.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th><span lang=\"grc\" class=\"greek\">ἡ ἡμέρα</span> (dia)</th><th><span lang=\"grc\" class=\"greek\">ἡ φωνή</span> (voz)</th><th><span lang=\"grc\" class=\"greek\">ὁ ναύτης</span> (marinheiro)</th></tr></thead><tbody><tr><th scope=\"row\">Nom. sg.</th><td><span lang=\"grc\" class=\"greek\">ἡ ἡμέρα</span></td><td><span lang=\"grc\" class=\"greek\">ἡ φωνή</span></td><td><span lang=\"grc\" class=\"greek\">ὁ ναύτης</span></td></tr><tr><th scope=\"row\">Gen. sg.</th><td><span lang=\"grc\" class=\"greek\">τῆς ἡμέρας</span></td><td><span lang=\"grc\" class=\"greek\">τῆς φωνῆς</span></td><td><span lang=\"grc\" class=\"greek\">τοῦ ναύτου</span></td></tr><tr><th scope=\"row\">Dat. sg.</th><td><span lang=\"grc\" class=\"greek\">τῇ ἡμέρᾳ</span></td><td><span lang=\"grc\" class=\"greek\">τῇ φωνῇ</span></td><td><span lang=\"grc\" class=\"greek\">τῷ ναύτῃ</span></td></tr><tr><th scope=\"row\">Acus. sg.</th><td><span lang=\"grc\" class=\"greek\">τὴν ἡμέραν</span></td><td><span lang=\"grc\" class=\"greek\">τὴν φωνήν</span></td><td><span lang=\"grc\" class=\"greek\">τὸν ναύτην</span></td></tr><tr><th scope=\"row\">Voc. sg.</th><td><span lang=\"grc\" class=\"greek\">ὦ ἡμέρα</span></td><td><span lang=\"grc\" class=\"greek\">ὦ φωνή</span></td><td><span lang=\"grc\" class=\"greek\">ὦ ναῦτα</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">αἱ ἡμέραι</span></td><td><span lang=\"grc\" class=\"greek\">αἱ φωναί</span></td><td><span lang=\"grc\" class=\"greek\">οἱ ναῦται</span></td></tr><tr><th scope=\"row\">Gen. pl.</th><td><span lang=\"grc\" class=\"greek\">τῶν ἡμερῶν</span></td><td><span lang=\"grc\" class=\"greek\">τῶν φωνῶν</span></td><td><span lang=\"grc\" class=\"greek\">τῶν ναυτῶν</span></td></tr><tr><th scope=\"row\">Dat. pl.</th><td><span lang=\"grc\" class=\"greek\">ταῖς ἡμέραις</span></td><td><span lang=\"grc\" class=\"greek\">ταῖς φωναῖς</span></td><td><span lang=\"grc\" class=\"greek\">τοῖς ναύταις</span></td></tr><tr><th scope=\"row\">Acus. pl.</th><td><span lang=\"grc\" class=\"greek\">τὰς ἡμέρας</span></td><td><span lang=\"grc\" class=\"greek\">τὰς φωνάς</span></td><td><span lang=\"grc\" class=\"greek\">τοὺς ναύτας</span></td></tr></tbody></table>\n</div>\n<ul><li>Depois de <span lang=\"grc\" class=\"greek\">ε, ι</span> ou <span lang=\"grc\" class=\"greek\">ρ</span>, o singular mantém o <strong><span lang=\"grc\" class=\"greek\">α</span></strong> (<span lang=\"grc\" class=\"greek\">ἡμέρα, θύρα, χώρα, Τροία</span>). Nos outros casos, tem <strong><span lang=\"grc\" class=\"greek\">η</span></strong> (<span lang=\"grc\" class=\"greek\">φωνή, γῆ</span>).</li><li>Cuidado: <strong><span lang=\"grc\" class=\"greek\">ἡ νῆσος</span></strong> e <span lang=\"grc\" class=\"greek\">ἡ ὁδός</span> são femininos, mas seguem as desinências da 2ª declinação (<span lang=\"grc\" class=\"greek\">τὴν νῆσον</span>). O artigo mostra o gênero.</li></ul>\n<p><strong>4. Os adjetivos concordam</strong> com o substantivo em <strong>gênero, número e caso</strong>. A maioria tem três terminações:</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Masc.</th><th>Fem.</th><th>Neutro</th></tr></thead><tbody><tr><th scope=\"row\">Nom. sg.</th><td><span lang=\"grc\" class=\"greek\">καλός</span></td><td><span lang=\"grc\" class=\"greek\">καλή</span></td><td><span lang=\"grc\" class=\"greek\">καλόν</span></td></tr><tr><th scope=\"row\">Acus. sg.</th><td><span lang=\"grc\" class=\"greek\">καλόν</span></td><td><span lang=\"grc\" class=\"greek\">καλήν</span></td><td><span lang=\"grc\" class=\"greek\">καλόν</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">καλοί</span></td><td><span lang=\"grc\" class=\"greek\">καλαί</span></td><td><span lang=\"grc\" class=\"greek\">καλά</span></td></tr><tr><th scope=\"row\">Acus. pl.</th><td><span lang=\"grc\" class=\"greek\">καλούς</span></td><td><span lang=\"grc\" class=\"greek\">καλάς</span></td><td><span lang=\"grc\" class=\"greek\">καλά</span></td></tr></tbody></table>\n</div>\n<p>Depois de <span lang=\"grc\" class=\"greek\">ε, ι</span> ou <span lang=\"grc\" class=\"greek\">ρ</span>, o feminino termina em -<span lang=\"grc\" class=\"greek\">α</span>: <span lang=\"grc\" class=\"greek\">ἰσχυρά, μικρά</span>. Dois adjetivos comuns são irregulares; aprenda-os:</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Masc.</th><th>Fem.</th><th>Neutro</th></tr></thead><tbody><tr><th scope=\"row\">Nom. sg.</th><td><span lang=\"grc\" class=\"greek\">μέγας</span></td><td><span lang=\"grc\" class=\"greek\">μεγάλη</span></td><td><span lang=\"grc\" class=\"greek\">μέγα</span></td></tr><tr><th scope=\"row\">Acus. sg.</th><td><span lang=\"grc\" class=\"greek\">μέγαν</span></td><td><span lang=\"grc\" class=\"greek\">μεγάλην</span></td><td><span lang=\"grc\" class=\"greek\">μέγα</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">μεγάλοι</span></td><td><span lang=\"grc\" class=\"greek\">μεγάλαι</span></td><td><span lang=\"grc\" class=\"greek\">μεγάλα</span></td></tr><tr><th scope=\"row\"></th><td></td><td></td><td></td></tr><tr><th scope=\"row\">Nom. sg.</th><td><span lang=\"grc\" class=\"greek\">πολύς</span></td><td><span lang=\"grc\" class=\"greek\">πολλή</span></td><td><span lang=\"grc\" class=\"greek\">πολύ</span></td></tr><tr><th scope=\"row\">Acus. sg.</th><td><span lang=\"grc\" class=\"greek\">πολύν</span></td><td><span lang=\"grc\" class=\"greek\">πολλήν</span></td><td><span lang=\"grc\" class=\"greek\">πολύ</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">πολλοί</span></td><td><span lang=\"grc\" class=\"greek\">πολλαί</span></td><td><span lang=\"grc\" class=\"greek\">πολλά</span></td></tr></tbody></table>\n</div>\n<p>Nos outros casos, o adjetivo usa as mesmas desinências de um substantivo do seu gênero: masculino e neutro como <span lang=\"grc\" class=\"greek\">ἑταῖρος</span> e <span lang=\"grc\" class=\"greek\">πρόβατον</span> (Lição 2), feminino como <span lang=\"grc\" class=\"greek\">ἡμέρα</span> e <span lang=\"grc\" class=\"greek\">φωνή</span> (acima). Assim, &quot;ao grande carneiro&quot; é <span lang=\"grc\" class=\"greek\">τῷ μεγάλῳ κριῷ</span> e &quot;do dia curto&quot; é <span lang=\"grc\" class=\"greek\">τῆς μικρᾶς ἡμέρας</span>.</p>\n<p>O adjetivo pode vir depois do substantivo sem artigo (<span lang=\"grc\" class=\"greek\">λίθον μέγαν</span> = <em>uma pedra enorme</em>). O uso com artigo fica para a Lição 4.</p>\n<p><strong>5. Advérbios</strong> a partir de adjetivos: troque -<span lang=\"grc\" class=\"greek\">ός</span> por <strong>-<span lang=\"grc\" class=\"greek\">ῶς</span></strong>: <span lang=\"grc\" class=\"greek\">καλός</span> → <span lang=\"grc\" class=\"greek\">καλῶς; σοφός</span> → <span lang=\"grc\" class=\"greek\">σοφῶς</span>.</p>\n<p><strong>6. O artigo como placa de sinalização.</strong> Use o artigo para descobrir o gênero e o caso quando a desinência do substantivo for ambígua: <span lang=\"grc\" class=\"greek\">τὴν θύραν</span> (fem. acus.), <span lang=\"grc\" class=\"greek\">τοὺς ξένους</span> (masc. acus. pl.).</p>",
+  "exercises": [
+    {
+      "id": "m1l3-ex1",
+      "type": "match",
+      "generate_from": "vocab"
+    },
+    {
+      "id": "m1l3-ex2",
+      "type": "conjugate",
+      "title": "Presente de φέρω e εἰμί",
+      "paradigm": [
+        "m1l3-verb-phero",
+        "m1l3-verb-eimi"
+      ]
+    },
+    {
+      "id": "m1l3-ex3",
+      "type": "decline",
+      "title": "Decline os substantivos da 1ª declinação",
+      "paradigm": [
+        "m1l3-noun-hemera",
+        "m1l3-noun-phone",
+        "m1l3-noun-nautes"
+      ]
+    },
+    {
+      "id": "m1l3-ex4",
+      "type": "parse",
+      "title": "Pessoa e número",
+      "items": [
+        {
+          "gr": "φέρετε",
+          "answer": {
+            "person": 2,
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "φέρομεν",
+          "answer": {
+            "person": 1,
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "φέρεις",
+          "answer": {
+            "person": 2,
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "φέρουσιν",
+          "answer": {
+            "person": 3,
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "φέρω",
+          "answer": {
+            "person": 1,
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "εἶ",
+          "answer": {
+            "person": 2,
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "ἐστέ",
+          "answer": {
+            "person": 2,
+            "number": "pl"
+          }
+        },
+        {
+          "gr": "ἐσμέν",
+          "answer": {
+            "person": 1,
+            "number": "pl"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1l3-ex5",
+      "type": "fill_blank",
+      "title": "Faça o adjetivo concordar",
+      "items": [
+        {
+          "q": "ἡ νῆσος ___ ἐστίν. (bonita)",
+          "options": [
+            "καλός",
+            "καλή",
+            "καλόν"
+          ],
+          "a": 1
+        },
+        {
+          "q": "τὸ ἄντρον ___ ἐστίν. (grande)",
+          "options": [
+            "μέγας",
+            "μεγάλη",
+            "μέγα"
+          ],
+          "a": 2
+        },
+        {
+          "q": "ὁ ξένος ___ ἐστίν. (sábio)",
+          "options": [
+            "σοφός",
+            "σοφή",
+            "σοφόν"
+          ],
+          "a": 0
+        },
+        {
+          "q": "αἱ θύραι ___ εἰσίν. (grandes)",
+          "options": [
+            "μεγάλοι",
+            "μεγάλαι",
+            "μεγάλα"
+          ],
+          "a": 1
+        },
+        {
+          "q": "οἱ ἑταῖροι ___ εἰσίν. (pequenos)",
+          "options": [
+            "μικροί",
+            "μικραί",
+            "μικρά"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "m1l3-ex6",
+      "type": "translate_gr_en",
+      "items": [
+        {
+          "gr": "ὑμεῖς ξένοι ἐστέ, ἡμεῖς δὲ ἑταῖροί ἐσμεν.",
+          "model": "Vocês são estrangeiros, mas nós somos companheiros."
+        },
+        {
+          "gr": "ἐγὼ τὴν θύραν φράττω.",
+          "model": "Eu bloqueio a porta."
+        },
+        {
+          "gr": "σὺ τὴν νῆσον βλέπεις.",
+          "model": "Você (sg.) vê a ilha."
+        },
+        {
+          "gr": "ἡ ἡμέρα μικρά ἐστιν, ἡ δὲ θύρα μεγάλη.",
+          "model": "O dia é curto, mas a porta é grande."
+        },
+        {
+          "gr": "οἱ Ἀχαιοὶ ἰσχυροί εἰσιν.",
+          "model": "Os aqueus são fortes."
+        },
+        {
+          "gr": "ἡ φωνὴ τοῦ ἀνθρώπου μικρά ἐστιν.",
+          "model": "A voz do homem é pequena (fraca)."
+        }
+      ]
+    },
+    {
+      "id": "m1l3-ex7",
+      "type": "translate_en_gr",
+      "grading": "accents_optional",
+      "items": [
+        {
+          "en": "Nós temos um bom vinho.",
+          "accepted": [
+            "ἡμεῖς οἶνον ἀγαθὸν ἔχομεν.",
+            "οἶνον ἀγαθὸν ἔχομεν."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Você (sg.) é sábio, Odisseu.",
+          "accepted": [
+            "σοφὸς εἶ, ὦ Ὀδυσσεῦ.",
+            "σὺ σοφὸς εἶ, ὦ Ὀδυσσεῦ."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Os companheiros estão na ilha.",
+          "accepted": [
+            "οἱ ἑταῖροι ἐν τῇ νήσῳ εἰσίν."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Eu vejo uma porta grande.",
+          "accepted": [
+            "ἐγὼ θύραν μεγάλην βλέπω.",
+            "θύραν μεγάλην βλέπω."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l3-ex8",
+      "type": "word_study",
+      "items_from": "word_study"
+    },
+    {
+      "id": "m1l3-ex9",
+      "type": "comprehension",
+      "items": [
+        {
+          "q": "Por que os companheiros não se alegram quando o Ciclope chega?",
+          "a": "Porque o Ciclope é forte.",
+          "must_include": [
+            "forte"
+          ]
+        },
+        {
+          "q": "O que Odisseu diz que os homens trazem?",
+          "a": "um bom vinho",
+          "must_include": [
+            "vinho"
+          ]
+        },
+        {
+          "q": "Como o Ciclope descreve a si mesmo e aos homens?",
+          "a": "Ele é grande e forte; eles são pequenos.",
+          "must_include": [
+            "grande",
+            "pequenos"
+          ]
+        }
+      ]
+    }
+  ],
+  "homer": {
+    "ref": "Od. 9.19–20",
+    "source": "Perseus Digital Library",
+    "lines": [
+      {
+        "gr": "εἴμ᾽ Ὀδυσεὺς Λαερτιάδης, ὃς πᾶσι δόλοισιν",
+        "n": 19
+      },
+      {
+        "gr": "ἀνθρώποισι μέλω, καί μευ κλέος οὐρανὸν ἵκει.",
+        "n": 20
+      }
+    ],
+    "gloss": {
+      "εἴμ᾽": "= εἰμί, eu sou",
+      "Λαερτιάδης": "filho de Laertes",
+      "ὅς": "que, o qual",
+      "πᾶσι": "para todos",
+      "δόλοισιν": "ardis (dat. pl.)",
+      "ἀνθρώποισι": "pessoas (dat. pl. homérico)",
+      "μέλω": "eu sou motivo de interesse para",
+      "μευ": "= μου, minha",
+      "κλέος": "fama, glória",
+      "οὐρανόν": "céu, firmamento",
+      "ἵκει": "chega a"
+    },
+    "en": "Eu sou Odisseu, filho de Laertes, que por meus ardis sou motivo de interesse para todos os homens, e minha fama chega ao céu.",
+    "task": "Encontre a forma de εἰμί. Por que falta a última sílaba de εἴμ᾽? (Elisão.) Repare nas desinências homéricas -οισι(ν) em δόλοισιν e ἀνθρώποισι."
+  },
+  "wisdom": {
+    "text": "γνῶθι σεαυτόν.",
+    "gloss": {
+      "γνῶθι": "conhece! (ordem)",
+      "σεαυτόν": "a ti mesmo (você vai aprender isto na Lição 6)"
+    },
+    "en": "Conhece-te a ti mesmo.",
+    "attribution": "Máxima délfica, inscrita no templo de Apolo em Delfos"
+  },
+  "nt": {
+    "ref": "João 8:12 (trecho)",
+    "text": "ἐγώ εἰμι τὸ φῶς τοῦ κόσμου.",
+    "gloss": {
+      "φῶς": "luz (neutro)",
+      "κόσμος": "mundo",
+      "τοῦ κόσμου": "do mundo (genitivo)"
+    },
+    "en": "Eu sou a luz do mundo.",
+    "note": "Encontre o pronome e a forma de εἰμί. Em que caso está τοῦ κόσμου, e o que significa?",
+    "mounce_chapters": "Cap. 11 (pronomes pessoais), Cap. 8 (εἰμί) — leitura complementar",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "Os Ciclopes",
+    "text": "Em Homero, os Ciclopes são pastores gigantes e sem lei. Eles não plantam nem aram, porque a terra lhes dá tudo. Não fazem assembleias, não têm leis e, como Odisseu logo descobre, não temem os deuses. Para os ouvintes gregos, eles representavam tudo o que uma sociedade civilizada não era: gente sem agricultura, sem justiça e sem hospitalidade.\n"
+  },
+  "mastery_html": "<p>80% nos exercícios ex2, ex3, ex5, ex7. Leia as 8 linhas em voz alta.</p>",
+  "id": "m1-l3",
+  "title": "O Ciclope volta",
+  "greek_title": "Ὁ Κύκλωψ",
+  "est_minutes": 90,
+  "story_context": "Chega a tarde. O Ciclope leva as ovelhas para dentro da caverna e fecha a porta com uma pedra enorme. Ele vê os estrangeiros e pergunta quem são. Odisseu responde com educação e oferece vinho. O Ciclope responde com uma bravata.\n",
+  "odyssey_ref": "Od. 9.233–280 (aprox.)",
+  "caption": {
+    "gr": "ὁ Κύκλωψ τὰ πρόβατα εἰς τὸ ἄντρον ἄγει.",
+    "en": "O Ciclope leva as ovelhas para dentro da caverna."
+  },
+  "grammar_focus": [
+    "presente: todas as pessoas",
+    "εἰμί",
+    "femininos e masculinos da 1ª declinação",
+    "concordância do adjetivo",
+    "irregulares μέγας, πολύς",
+    "pronomes pessoais (nominativo)"
+  ],
+  "athenaze_ref": "Cap. 4",
+  "mounce_ref": "Cap. 6 (1ª decl.), 9, 11, 16"
+}

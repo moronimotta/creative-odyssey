@@ -4,6 +4,7 @@ import { UnitView } from "../components/exercises/Exercise";
 import { ErrorCard, Loading, TextSize, useDocumentTitle } from "../components/Layout";
 import { useProgress } from "../context/ProgressContext";
 import { sources, useContent } from "../lib/content";
+import { useT } from "../i18n";
 import { gradeUnit, initialAnswer, unitsFor, type Ctx, type Result, type Unit } from "../lib/grading";
 import type { Lesson, Module, ModuleTest } from "../lib/types";
 
@@ -19,6 +20,7 @@ export function TestPage() {
 }
 
 function TestView({ test, mod, lesson }: { test: ModuleTest; mod: Module; lesson: Lesson }) {
+  const t = useT();
   const progress = useProgress();
   // The test says "Accents required".
   const ctx: Ctx = useMemo(() => ({ lesson, paradigms: mod.paradigms, mode: "strict" }), [lesson, mod.paradigms]);
@@ -60,11 +62,11 @@ function TestView({ test, mod, lesson }: { test: ModuleTest; mod: Module; lesson
       <section className="page-banner">
         <div className="container banner-row">
           <div>
-            <nav className="breadcrumb" aria-label="Breadcrumb">
-              <Link to="/">Home</Link><span>/</span><Link to="/module-1">Module 1</Link><span>/</span>Test
+            <nav className="breadcrumb" aria-label={t("Breadcrumb")}>
+              <Link to="/">{t("Home")}</Link><span>/</span><Link to="/module-1">{t("Module 1")}</Link><span>/</span>{t("Test")}
             </nav>
             <h1>{test.title}</h1>
-            <p className="banner-meta">{test.items.length} questions · pass mark {Math.round(test.pass_mark * 100)}% · {test.instructions}</p>
+            <p className="banner-meta">{t("{n} questions · pass mark {pass}%", { n: test.items.length, pass: Math.round(test.pass_mark * 100) })} · {test.instructions}</p>
           </div>
           <TextSize />
         </div>
@@ -85,15 +87,15 @@ function TestView({ test, mod, lesson }: { test: ModuleTest; mod: Module; lesson
           ))}
         </ol>
         <div className="card test-submit">
-          <button type="button" className="btn btn-primary" onClick={submit}>{results ? "Re-check answers" : "Submit test"}</button>
+          <button type="button" className="btn btn-primary" onClick={submit}>{results ? t("Re-check answers") : t("Submit test")}</button>
           {scored && (
             <div aria-live="polite">
               <p className={`test-score ${passed ? "good" : "meh"}`}>
-                {Math.round(score * 100)}% on the auto-graded parts ({scored.right}/{scored.total}) —{" "}
-                {passed ? "passed! Ἰθάκη is in sight." : "not yet 80%. Review and try again."}
+                {t("{score}% on the auto-graded parts ({right}/{total})", { score: Math.round(score * 100), right: scored.right, total: scored.total })} —{" "}
+                {passed ? <>{t("passed!")} <span lang="grc">Ἰθάκη</span> {t("is in sight.")}</> : t("not yet 80%. Review and try again.")}
               </p>
-              {selfCount > 0 && <p className="muted">{selfCount} translation questions are self-checked: compare with the model answers now shown under each one.</p>}
-              <Link className="btn btn-ghost-dark" to="/module-1">← Back to the module</Link>
+              {selfCount > 0 && <p className="muted">{t("{n} translation questions are self-checked: compare with the model answers now shown under each one.", { n: selfCount })}</p>}
+              <Link className="btn btn-ghost-dark" to="/module-1">← {t("Back to the module")}</Link>
             </div>
           )}
         </div>

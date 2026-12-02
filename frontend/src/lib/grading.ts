@@ -2,6 +2,7 @@
 // components/exercises render these "units" and call gradeUnit().
 
 import { key, matches } from "./greek";
+import { getLang, msg, translate } from "../i18n";
 import { shuffle } from "./mastery";
 import type { Exercise, GradingMode, Item, Lesson, Paradigm } from "./types";
 
@@ -37,18 +38,32 @@ export type Unit =
 export type MatchAnswer = { deal: [string, string][]; picks: Record<string, string>; reversed: boolean };
 
 export const TAGS: [string, string][] = [
-  ["S", "subject"], ["V", "verb"], ["DO", "direct object"], ["IO", "indirect object"],
-  ["PN", "predicate noun"], ["PA", "predicate adjective"], ["GEN", "genitive"],
+  ["S", msg("subject")], ["V", msg("verb")], ["DO", msg("direct object")], ["IO", msg("indirect object")],
+  ["PN", msg("predicate noun")], ["PA", msg("predicate adjective")], ["GEN", msg("genitive")],
 ];
 
+const tr = (text: string, vars?: Record<string, string | number>) => translate(getLang(), text, vars);
+
+/** Names of the parsing fields, for messages and labels. */
+export const FIELD_NAMES: Record<string, string> = {
+  gender: msg("gender"), case: msg("case"), number: msg("number"), person: msg("person"),
+  voice: msg("voice"), mood: msg("mood"), tense: msg("tense"),
+};
+
+/** "nom" → "nominative" / "nominativo" */
+export function fieldLabel(field: string, code: string): string {
+  const hit = FIELD_OPTIONS[field]?.find(([v]) => v === code);
+  return hit ? tr(hit[1]) : code;
+}
+
 export const FIELD_OPTIONS: Record<string, [string, string][]> = {
-  gender: [["m", "masculine"], ["f", "feminine"], ["n", "neuter"]],
-  case: [["nom", "nominative"], ["gen", "genitive"], ["dat", "dative"], ["acc", "accusative"], ["voc", "vocative"], ["nom/acc", "nominative or accusative"]],
-  number: [["sg", "singular"], ["pl", "plural"]],
-  person: [["1", "1st"], ["2", "2nd"], ["3", "3rd"]],
-  voice: [["active", "active"], ["middle/deponent", "middle / deponent"], ["passive", "passive"]],
-  mood: [["indicative", "indicative"], ["imperative", "imperative"], ["infinitive", "infinitive"]],
-  tense: [["present", "present"]],
+  gender: [["m", msg("masculine")], ["f", msg("feminine")], ["n", msg("neuter")]],
+  case: [["nom", msg("nominative")], ["gen", msg("genitive")], ["dat", msg("dative")], ["acc", msg("accusative")], ["voc", msg("vocative")], ["nom/acc", msg("nominative or accusative")]],
+  number: [["sg", msg("singular")], ["pl", msg("plural")]],
+  person: [["1", msg("1st")], ["2", msg("2nd")], ["3", msg("3rd")]],
+  voice: [["active", msg("active")], ["middle/deponent", msg("middle / deponent")], ["passive", msg("passive")]],
+  mood: [["indicative", msg("indicative")], ["imperative", msg("imperative")], ["infinitive", msg("infinitive")]],
+  tense: [["present", msg("present")]],
 };
 
 /** Options for a parse field, always including the expected answer. */
@@ -97,7 +112,7 @@ export function unitsFor(ex: Exercise, ctx: Ctx): Unit[] {
     case "decline":
       return ([] as string[]).concat(ex.paradigm ?? []).map((id): Unit => {
         const paradigm = ctx.paradigms[id];
-        return paradigm ? { kind: "paradigm", key: id, paradigm } : { kind: "info", key: id, text: `Paradigm ${id} not found.` };
+        return paradigm ? { kind: "paradigm", key: id, paradigm } : { kind: "info", key: id, text: tr("Paradigm {id} not found.", { id }) };
       });
     case "match":
       return [{ kind: "match", key: "match", pairs: matchPairs(ex, ctx.lesson) }];
@@ -146,7 +161,7 @@ export function gradeUnit(u: Unit, answer: unknown, ex: Pick<Exercise, "grading"
       const picked = answer as number | null;
       const ok = picked != null && picked === u.item.a;
       const why = u.item.why;
-      return { right: ok ? 1 : 0, total: 1, ok, msg: picked == null ? "Pick an answer." : ok ? (why ? `✓ ${why}` : undefined) : why };
+      return { right: ok ? 1 : 0, total: 1, ok, msg: picked == null ? tr("Pick an answer.") : ok ? (why ? `✓ ${why}` : undefined) : why };
     }
     case "label": {
       const given = answer as Record<string, string>;
@@ -157,7 +172,7 @@ export function gradeUnit(u: Unit, answer: unknown, ex: Pick<Exercise, "grading"
         if (marks[chunk]) right++;
       }
       const total = Object.keys(marks).length;
-      return { right, total, ok: right === total, marks, msg: right === total ? undefined : `${right} of ${total} right. Answers: ${Object.values(u.item.tags ?? {}).join(", ")}` };
+      return { right, total, ok: right === total, marks, msg: right === total ? undefined : tr("{right} of {total} right. Answers: {answers}", { right, total, answers: Object.values(u.item.tags ?? {}).join(", ") }) };
     }
     case "parse": {
       const given = answer as Record<string, string>;
@@ -178,7 +193,10 @@ export function gradeUnit(u: Unit, answer: unknown, ex: Pick<Exercise, "grading"
       const ok = right === fields.length;
       return {
         right, total: fields.length, ok, marks,
-        msg: ok ? undefined : `Answer: ${fields.map(([f, v]) => `${f} ${v}`).join(" · ")}${alts.length ? ` (also accepted: ${alts.join(", ")})` : ""}`,
+        msg: ok
+          ? undefined
+          : tr("Answer: {answer}", { answer: fields.map(([f, v]) => `${tr(FIELD_NAMES[f] ?? f)} ${fieldLabel(f, String(v))}`).join(" · ") }) +
+            (alts.length ? ` ${tr("(also accepted: {alts})", { alts: alts.map((a) => fieldLabel("case", a)).join(", ") })}` : ""),
       };
     }
     case "en_gr": {
@@ -190,21 +208,23 @@ export function gradeUnit(u: Unit, answer: unknown, ex: Pick<Exercise, "grading"
       if (!ok) {
         const hint = (u.item.hints ?? []).find((h) => typeof h === "string" || new RegExp(h.pattern, "u").test(given));
         const hintText = hint ? (typeof hint === "string" ? hint : hint.message) + " — " : "";
-        msg = `${hintText}One right answer: ${accepted[0]}`;
+        msg = `${hintText}${tr("One right answer: {answer}", { answer: accepted[0] })}`;
       }
       return { right: ok ? 1 : 0, total: 1, ok, msg };
     }
     case "exact": {
-      const v = (answer as string).trim().toLowerCase();
+      // Typed in English or Portuguese: case and accents don't matter ("Poseidon" = "Posêidon").
+      const plain = (x: string) => x.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+      const v = plain(answer as string);
       const accepted = u.item.accepted ?? [];
-      const ok = accepted.some((a) => a.toLowerCase() === v);
-      return { right: ok ? 1 : 0, total: 1, ok, msg: ok ? undefined : `Accepted: ${accepted.join(" / ")}` };
+      const ok = accepted.some((a) => plain(a) === v);
+      return { right: ok ? 1 : 0, total: 1, ok, msg: ok ? undefined : tr("Accepted: {answers}", { answers: accepted.join(" / ") }) };
     }
     case "stem": {
       const a = answer as { stem: string; ending: string };
       const okS = matches(clean(a.stem), clean(u.item.stem ?? ""), { mode: "accents_optional" });
       const okE = matches(clean(a.ending), clean(u.item.ending ?? ""), { mode: "accents_optional" });
-      return { right: +okS + +okE, total: 2, ok: okS && okE, marks: { stem: okS, ending: okE }, msg: okS && okE ? undefined : `Answer: ${u.item.stem} + ${u.item.ending}` };
+      return { right: +okS + +okE, total: 2, ok: okS && okE, marks: { stem: okS, ending: okE }, msg: okS && okE ? undefined : tr("Answer: {answer}", { answer: `${u.item.stem} + ${u.item.ending}` }) };
     }
     case "paradigm": {
       const given = answer as Record<string, string>;
@@ -222,7 +242,7 @@ export function gradeUnit(u: Unit, answer: unknown, ex: Pick<Exercise, "grading"
         else corrections[k] = ans;
       }
       const ok = right === cells.length;
-      return { right, total: cells.length, ok, marks, corrections, msg: ok ? undefined : `${right} of ${cells.length} cells right — corrections are shown under each wrong cell.` };
+      return { right, total: cells.length, ok, marks, corrections, msg: ok ? undefined : tr("{right} of {total} cells right — corrections are shown under each wrong cell.", { right, total: cells.length }) };
     }
     case "match": {
       const a = answer as MatchAnswer;
@@ -234,7 +254,7 @@ export function gradeUnit(u: Unit, answer: unknown, ex: Pick<Exercise, "grading"
         marks[left] = a.picks[left] === want;
         if (marks[left]) right++;
       }
-      return { right, total: a.deal.length, ok: right === a.deal.length, marks, msg: `${right} of ${a.deal.length} matched.` };
+      return { right, total: a.deal.length, ok: right === a.deal.length, marks, msg: tr("{right} of {total} matched.", { right, total: a.deal.length }) };
     }
     default:
       return null;

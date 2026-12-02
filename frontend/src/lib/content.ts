@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "../context/AuthContext";
+import { getLang, useI18n } from "../i18n";
 import { api, ApiError } from "./api";
 import type { Lesson, Module, ModuleTest } from "./types";
 
@@ -8,20 +9,24 @@ import type { Lesson, Module, ModuleTest } from "./types";
 const pending = new Map<string, Promise<unknown>>();
 const resolved = new Map<string, unknown>();
 
+// Cached per language: "pt/lesson-3.json". The course exists in English and Portuguese.
+const cacheKey = (file: string) => `${getLang()}/${file}`;
+
 function load<T>(file: string): Promise<T> {
-  let p = pending.get(file) as Promise<T> | undefined;
+  const key = cacheKey(file);
+  let p = pending.get(key) as Promise<T> | undefined;
   if (!p) {
-    p = api<T>("GET", `/api/modules/1/${file}`).then(
+    p = api<T>("GET", `/api/modules/1/${file}?lang=${getLang()}`).then(
       (data) => {
-        resolved.set(file, data);
+        resolved.set(key, data);
         return data;
       },
       (err) => {
-        pending.delete(file);
+        pending.delete(key);
         throw err;
       }
     );
-    pending.set(file, p);
+    pending.set(key, p);
   }
   return p;
 }
@@ -43,15 +48,15 @@ export function clearContent() {
 type Loader<T> = { key: string; load: () => Promise<T>; peek: () => T | undefined };
 
 export const sources = {
-  module: (): Loader<Module> => ({ key: "module", load: loadModule, peek: () => resolved.get("module.json") as Module | undefined }),
-  test: (): Loader<ModuleTest> => ({ key: "test", load: loadTest, peek: () => resolved.get("test.json") as ModuleTest | undefined }),
+  module: (): Loader<Module> => ({ key: `${getLang()}/module`, load: loadModule, peek: () => resolved.get(cacheKey("module.json")) as Module | undefined }),
+  test: (): Loader<ModuleTest> => ({ key: `${getLang()}/test`, load: loadTest, peek: () => resolved.get(cacheKey("test.json")) as ModuleTest | undefined }),
   allLessons: (): Loader<Lesson[]> => ({
-    key: "all",
+    key: `${getLang()}/all`,
     load: loadAllLessons,
     peek: () => {
-      const mod = resolved.get("module.json") as Module | undefined;
+      const mod = resolved.get(cacheKey("module.json")) as Module | undefined;
       if (!mod) return undefined;
-      const all = mod.lesson_summaries.map((s) => resolved.get(`lesson-${s.n}.json`) as Lesson | undefined);
+      const all = mod.lesson_summaries.map((s) => resolved.get(cacheKey(`lesson-${s.n}.json`)) as Lesson | undefined);
       return all.every(Boolean) ? (all as Lesson[]) : undefined;
     },
   }),
@@ -60,6 +65,7 @@ export const sources = {
 /** Load content, rendering synchronously from cache when it's already there. */
 export function useContent<T>(source: Loader<T>): { data?: T; error?: Error } {
   const { sessionExpired } = useAuth();
+  useI18n(); // re-render (and so reload) when the language changes
   const [state, setState] = useState<{ key: string; data?: T; error?: Error }>(() => ({ key: source.key, data: source.peek() }));
 
   useEffect(() => {

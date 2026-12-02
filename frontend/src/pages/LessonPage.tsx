@@ -10,18 +10,20 @@ import type { Ctx } from "../lib/grading";
 import { masteryFor } from "../lib/mastery";
 import { Gk, InlineMd, TrustedHtml } from "../lib/text";
 import type { GlossedText, Lesson, Module } from "../lib/types";
+import { useT } from "../i18n";
 
 export function LessonPage() {
   const { lessonSlug = "" } = useParams();
   const n = Number(/^lesson-(\d+)$/.exec(lessonSlug)?.[1] ?? NaN);
   const mod = useContent(sources.module());
   const lessons = useContent(sources.allLessons());
+  const t = useT();
 
   const error = mod.error ?? lessons.error;
   if (error) return <ErrorCard error={error} />;
-  if (!mod.data || !lessons.data) return <Loading label="Loading lesson…" />;
+  if (!mod.data || !lessons.data) return <Loading label={t("Loading lesson…")} />;
   const lesson = lessons.data.find((l) => l.n === n);
-  if (!lesson) return <ErrorCard error={new Error("There is no lesson with that number.")} />;
+  if (!lesson) return <ErrorCard error={new Error(t("There is no lesson with that number."))} />;
   return <LessonView mod={mod.data} lesson={lesson} earlier={lessons.data.filter((l) => l.n <= n)} all={lessons.data} />;
 }
 
@@ -40,16 +42,18 @@ function GlossList({ gloss }: { gloss?: Record<string, string> }) {
 }
 
 function Task({ text }: { text?: string }) {
-  return text ? <p className="task"><strong>Task:</strong> <Gk text={text} /></p> : null;
+  const t = useT();
+  return text ? <p className="task"><strong>{t("Task:")}</strong> <Gk text={text} /></p> : null;
 }
 
 function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson; earlier: Lesson[]; all: Lesson[] }) {
   const progress = useProgress();
+  const t = useT();
   const rec = progress.get(lesson.id);
   const n = lesson.n;
   const mode = n <= 3 ? "accents_optional" : "strict"; // spec §3.2 rule 6
   const [captionShown, setCaptionShown] = useState(false);
-  useDocumentTitle(`Lesson ${n} · ${lesson.title}`);
+  useDocumentTitle(`${t("Lesson {n}", { n })} · ${lesson.title}`);
 
   const { update } = progress;
   useEffect(() => {
@@ -79,12 +83,12 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
   const sections: { id: string; title: string; eyebrow?: string; body: ReactNode; className?: string }[] = [];
   const add = (id: string, title: string, eyebrow: string | undefined, body: ReactNode, className?: string) => sections.push({ id, title, eyebrow, body, className });
 
-  add("where", "Where are we?", lesson.odyssey_ref, (
+  add("where", t("Where are we?"), lesson.odyssey_ref, (
     <>
       <p>{lesson.story_context}</p>
       {n > 0 && (
         <p className="muted">
-          <strong>The Odyssey so far: </strong>
+          <strong>{t("The Odyssey so far:")} </strong>
           {mod.story_recap_en.split(". ").slice(0, 2).join(". ")}.
         </p>
       )}
@@ -92,15 +96,15 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
   ));
 
   if (lesson.caption) {
-    add("picture", "Picture and caption", "Guess first", (
+    add("picture", t("Picture and caption"), t("Guess first"), (
       <>
         {/* Illustrations aren't licensed yet (see LAUNCH.md); until then the caption stands on its own. */}
         <figure className="picture">
           <figcaption><p className="caption-gr" lang="grc">{lesson.caption.gr}</p></figcaption>
         </figure>
         <div className="guess-row">
-          <input className="text-input" placeholder="Your guess…" aria-label="Your guess at the caption's meaning" />
-          {!captionShown && <button type="button" className="btn btn-ghost-dark btn-sm" onClick={() => setCaptionShown(true)}>Reveal meaning</button>}
+          <input className="text-input" placeholder={t("Your guess…")} aria-label={t("Your guess at the caption's meaning")} />
+          {!captionShown && <button type="button" className="btn btn-ghost-dark btn-sm" onClick={() => setCaptionShown(true)}>{t("Reveal meaning")}</button>}
         </div>
         {captionShown && <p className="caption-en reveal-in">“{lesson.caption.en}”</p>}
       </>
@@ -108,11 +112,11 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
   }
 
   if (lesson.alphabet) {
-    add("alphabet", "The alphabet", "24 letters", (
+    add("alphabet", t("The alphabet"), t("24 letters"), (
       <>
         <div className="table-wrap">
           <table className="md-table alphabet">
-            <thead><tr><th>Upper</th><th>Lower</th><th>Name</th><th>Sound (approx.)</th><th>IPA</th></tr></thead>
+            <thead><tr><th>{t("Upper")}</th><th>{t("Lower")}</th><th>{t("Name")}</th><th>{t("Sound (approx.)")}</th><th>{t("IPA")}</th></tr></thead>
             <tbody>
               {lesson.alphabet.map((a) => (
                 <tr key={a.lower}>
@@ -133,11 +137,11 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
 
   if (lesson.vocab?.length) {
     const hasTranslit = lesson.vocab.some((v) => v.translit);
-    add("vocabulary", "Vocabulary", `${lesson.vocab.length} words`, (
+    add("vocabulary", t("Vocabulary"), t("{n} words", { n: lesson.vocab.length }), (
       <>
         <div className="table-wrap">
           <table className="vocab-table">
-            <thead><tr><th>Greek</th><th>Meaning</th>{hasTranslit && <th>Say it</th>}<th>Notes</th></tr></thead>
+            <thead><tr><th>{t("Greek")}</th><th>{t("Meaning")}</th>{hasTranslit && <th>{t("Say it")}</th>}<th>{t("Notes")}</th></tr></thead>
             <tbody>
               {lesson.vocab.map((v) => (
                 <tr key={v.id}>
@@ -145,7 +149,7 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
                   <td>{v.en}</td>
                   {hasTranslit && <td className="muted">{v.translit}</td>}
                   <td className="muted">
-                    <Gk text={[v.lemma && v.lemma !== v.gr ? `from ${v.lemma}` : "", v.note, v.freq_tier === "extra" && n > 0 ? "recognition only" : ""].filter(Boolean).join(" · ")} />
+                    <Gk text={[v.lemma && v.lemma !== v.gr ? t("from {lemma}", { lemma: v.lemma }) : "", v.note, v.freq_tier === "extra" && n > 0 ? t("recognition only") : ""].filter(Boolean).join(" · ")} />
                   </td>
                 </tr>
               ))}
@@ -158,77 +162,77 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
   }
 
   if (lesson.reading?.lines.length) {
-    add("reading", `Reading · ${lesson.reading.title ?? ""}`, "Read aloud first", (
+    add("reading", `${t("Reading")} · ${lesson.reading.title ?? ""}`, t("Read aloud first"), (
       <Reader lesson={lesson} earlier={earlier} onFinishedHidden={() => update(lesson.id, (r) => void (r.readingDone = true))} />
     ));
   }
 
   if (lesson.word_study?.items.length) {
-    add("word-study", "Word study", "Greek inside English", (
+    add("word-study", t("Word study"), t("Greek inside English"), (
       <ul className="word-study">
         {lesson.word_study.items.map((w) => (
           <li key={w.word}>
             <strong>{w.word}</strong> <span className="muted">— <Gk text={w.parts} /></span>{" "}
-            <details><summary>meaning</summary><span>{w.a}</span></details>
+            <details><summary>{t("meaning")}</summary><span>{w.a}</span></details>
           </li>
         ))}
       </ul>
     ));
   }
 
-  if (lesson.grammar_html) add("grammar", "Grammar", (lesson.grammar_focus ?? []).slice(0, 3).join(" · "), <TrustedHtml html={lesson.grammar_html} />);
+  if (lesson.grammar_html) add("grammar", t("Grammar"), (lesson.grammar_focus ?? []).slice(0, 3).join(" · "), <TrustedHtml html={lesson.grammar_html} />);
 
   if (lesson.exercises?.length) {
-    add("exercises", "Exercises", `${lesson.exercises.length} sets`, (
+    add("exercises", t("Exercises"), t("{n} sets", { n: lesson.exercises.length }), (
       <>
         {lesson.exercises.map((ex) => <Exercise key={ex.id} ex={ex} ctx={ctx} onResult={onResult} onSelf={onSelf} />)}
       </>
     ), "exercises-wrap");
   }
 
-  const glossed = (t: GlossedText, extra: ReactNode) => (
+  const glossed = (g: GlossedText, extra: ReactNode) => (
     <>
       {extra}
-      <GlossList gloss={t.gloss} />
-      <details><summary>Translation</summary><p>{t.en}</p></details>
-      {t.note && <p><Gk text={t.note} /></p>}
-      <Task text={t.task} />
+      <GlossList gloss={g.gloss} />
+      <details><summary>{t("Translation")}</summary><p>{g.en}</p></details>
+      {g.note && <p><Gk text={g.note} /></p>}
+      <Task text={g.task} />
     </>
   );
 
   if (lesson.homer) {
     const h = lesson.homer;
-    add("homer", "Homer Window", h.ref, (
+    add("homer", t("Homer Window"), h.ref, (
       <>
         {glossed(h, (
           <>
-            <p className="muted">Real lines of Homer's hexameter. Read them aloud; tap through the glosses. No need to master the forms yet.</p>
+            <p className="muted">{t("Real lines of Homer's hexameter. Read them aloud; tap through the glosses. No need to master the forms yet.")}</p>
             <ol className="homer-lines">{h.lines?.map((l) => <li key={l.n} value={l.n} lang="grc">{l.gr}</li>)}</ol>
           </>
         ))}
-        <p className="source">Source: {h.source}</p>
+        <p className="source">{t("Source:")} {h.source}</p>
       </>
     ));
   }
 
   if (lesson.nt) {
-    const t = lesson.nt;
-    add("nt", "Biblical Greek corner", t.ref, (
+    const nt = lesson.nt;
+    add("nt", t("Biblical Greek corner"), nt.ref, (
       <>
-        {glossed(t, (
+        {glossed(nt, (
           <>
-            <p className="verse" lang="grc">{t.text}</p>
-            {t.translit && <p className="muted">{t.translit}</p>}
+            <p className="verse" lang="grc">{nt.text}</p>
+            {nt.translit && <p className="muted">{nt.translit}</p>}
           </>
         ))}
-        <p className="source">Further reading: Mounce, {t.mounce_chapters}. Text: {t.source_text}.</p>
+        <p className="source">{t("Further reading: Mounce, {chapters}. Text: {source}.", { chapters: nt.mounce_chapters ?? "", source: nt.source_text ?? "" })}</p>
       </>
     ));
   }
 
   if (lesson.wisdom) {
     const w = lesson.wisdom;
-    add("wisdom", "Greek wisdom", w.attribution, (
+    add("wisdom", t("Greek wisdom"), w.attribution, (
       <>
         <p className="verse" lang="grc">{w.text}</p>
         <GlossList gloss={w.gloss} />
@@ -237,9 +241,9 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
     ));
   }
 
-  if (lesson.culture) add("culture", lesson.culture.title ?? "Culture note", "Culture note", <p className="culture">{lesson.culture.text}</p>);
+  if (lesson.culture) add("culture", lesson.culture.title ?? t("Culture note"), t("Culture note"), <p className="culture">{lesson.culture.text}</p>);
 
-  add("mastery", "Mastery check", "Progress, not a score", (
+  add("mastery", t("Mastery check"), t("Progress, not a score"), (
     <>
       <TrustedHtml html={lesson.mastery_html} />
       <ul className="checklist">
@@ -251,11 +255,11 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
         ))}
       </ul>
       <div className="lesson-pager">
-        {prev ? <Link className="btn btn-ghost-dark" to={`/module-1/lesson-${prev.n}`}>← Lesson {prev.n}</Link> : <Link className="btn btn-ghost-dark" to="/module-1">← Module overview</Link>}
+        {prev ? <Link className="btn btn-ghost-dark" to={`/module-1/lesson-${prev.n}`}>← {t("Lesson {n}", { n: prev.n })}</Link> : <Link className="btn btn-ghost-dark" to="/module-1">← {t("Module overview")}</Link>}
         {next ? (
-          <Link className="btn btn-primary" to={`/module-1/lesson-${next.n}`}>{mastery.mastered ? "" : "Suggested next: "}Lesson {next.n} · {next.title} →</Link>
+          <Link className="btn btn-primary" to={`/module-1/lesson-${next.n}`}>{mastery.mastered ? "" : `${t("Suggested next:")} `}{t("Lesson {n}", { n: next.n })} · {next.title} →</Link>
         ) : (
-          <Link className="btn btn-primary" to="/module-1/test">Take the Module 1 test →</Link>
+          <Link className="btn btn-primary" to="/module-1/test">{t("Take the Module 1 test →")}</Link>
         )}
       </div>
     </>
@@ -266,13 +270,13 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
       <section className="page-banner">
         <div className="container banner-row">
           <div>
-            <nav className="breadcrumb" aria-label="Breadcrumb">
-              <Link to="/">Home</Link><span>/</span><Link to="/module-1">Module 1 · The Cyclops</Link><span>/</span>Lesson {n}
+            <nav className="breadcrumb" aria-label={t("Breadcrumb")}>
+              <Link to="/">{t("Home")}</Link><span>/</span><Link to="/module-1">{t("Module 1 · The Cyclops")}</Link><span>/</span>{t("Lesson {n}", { n })}
             </nav>
-            <h1>Lesson {n} · {lesson.title}</h1>
+            <h1>{t("Lesson {n}", { n })} · {lesson.title}</h1>
             <p className="greek banner-greek" lang="grc">{lesson.greek_title}</p>
             <p className="banner-meta">
-              {[lesson.est_minutes && `about ${lesson.est_minutes} min`, lesson.odyssey_ref, `accents ${mode === "strict" ? "required" : "optional"} in typed Greek`].filter(Boolean).join(" · ")}
+              {[lesson.est_minutes && t("about {n} min", { n: lesson.est_minutes }), lesson.odyssey_ref, mode === "strict" ? t("accents required in typed Greek") : t("accents optional in typed Greek")].filter(Boolean).join(" · ")}
             </p>
           </div>
           <TextSize />
@@ -281,8 +285,8 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
 
       <main className="container course-layout">
         <aside className="lesson-side">
-          <nav className="card lesson-nav" aria-label="Lessons in this module">
-            <h2>Module 1 lessons</h2>
+          <nav className="card lesson-nav" aria-label={t("Lessons in this module")}>
+            <h2>{t("Module 1 lessons")}</h2>
             <ol>
               {all.map((l) => {
                 const m = masteryFor(l, progress.get(l.id));
@@ -297,8 +301,8 @@ function LessonView({ mod, lesson, earlier, all }: { mod: Module; lesson: Lesson
               })}
             </ol>
           </nav>
-          <nav className="card lesson-nav toc" aria-label="On this page">
-            <h2>On this page</h2>
+          <nav className="card lesson-nav toc" aria-label={t("On this page")}>
+            <h2>{t("On this page")}</h2>
             <ol>{sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.title}</a></li>)}</ol>
           </nav>
         </aside>

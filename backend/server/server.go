@@ -166,8 +166,9 @@ func sameOriginWrites(allowed []string) gin.HandlerFunc {
 	}
 }
 
+// errorJSON answers with {"error": msg}, translated into the reader's language.
 func errorJSON(c *gin.Context, status int, msg string) {
-	c.AbortWithStatusJSON(status, gin.H{"error": msg})
+	c.AbortWithStatusJSON(status, gin.H{"error": tr(c, msg)})
 }
 
 func serverError(c *gin.Context, err error) {

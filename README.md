@@ -199,6 +199,26 @@ cd backend && set -a && source .env && set +a && go run . migrate
 Rate limits are stored in the database (`rate_hits`), so they hold across those processes. The start-up log line
 "Visitor IP: from the X-Real-IP header" confirms visitors' real IPs are used; set `CLIENT_IP_HEADER` yourself if not.
 
+## Languages (English / Portuguese)
+
+The **EN | PT** switch in the header changes the whole site instantly. Brazilian browsers start in Portuguese; the
+choice is remembered in the browser.
+
+| What | Where the Portuguese lives |
+|---|---|
+| Site text (menus, buttons, pages) | `frontend/src/i18n/pt.json`: English text → Portuguese. Wrap new English strings in `t("…")`. |
+| Server messages and emails | `backend/server/i18n.go` (`ptMessages`) and `backend/server/email.go` |
+| The course (lessons, test, story) | `content/i18n/pt.json`: English string → Portuguese, applied by `ruby tools/build_content.rb` |
+| Dictionary origins and Portuguese derived words | `content/dictionary-origins.pt.yaml` |
+
+Safety nets:
+- `npm test` fails if a `t("…")` string has no Portuguese.
+- `go test` fails if a server message has no Portuguese.
+- `build_content.rb` keeps the English for any course translation that changes the Greek, and lists untranslated
+  course strings in `content/i18n/pt-todo.json`.
+
+The Portuguese was written with AI help; a native speaker should proofread it, especially the course.
+
 ## Contributing and licences
 
 Corrections to the Greek and English are very welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).

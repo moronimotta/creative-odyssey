@@ -44,7 +44,20 @@ func (s *Server) dictionary(c *gin.Context) {
 
 // serveContent sends one JSON file from the lesson data, with an ETag so browsers can revalidate cheaply.
 func (s *Server) serveContent(c *gin.Context, name, cacheControl, notFound string) {
-	data, err := fs.ReadFile(s.content, name)
+	// ?lang=pt (or the X-Lang header) picks the Portuguese copy; English is the fallback.
+	lang := c.Query("lang")
+	if lang == "" {
+		lang = langOf(c)
+	}
+	var data []byte
+	var err error
+	if lang == "pt" {
+		data, err = fs.ReadFile(s.content, "pt/"+name)
+	}
+	if lang != "pt" || err != nil {
+		data, err = fs.ReadFile(s.content, name)
+	}
+	c.Header("Vary", "X-Lang")
 	if err != nil {
 		errorJSON(c, http.StatusNotFound, notFound)
 		return

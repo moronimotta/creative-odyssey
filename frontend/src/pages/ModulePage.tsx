@@ -3,11 +3,13 @@ import { ErrorCard, Loading, useDocumentTitle } from "../components/Layout";
 import { useProgress } from "../context/ProgressContext";
 import { sources, useContent } from "../lib/content";
 import { masteryFor } from "../lib/mastery";
+import { useT } from "../i18n";
 
 export function ModulePage() {
   const mod = useContent(sources.module());
   const lessons = useContent(sources.allLessons());
   const progress = useProgress();
+  const t = useT();
   useDocumentTitle("Module 1 · The Cyclops");
 
   const error = mod.error ?? lessons.error;
@@ -23,12 +25,12 @@ export function ModulePage() {
     <>
       <section className="page-banner">
         <div className="container">
-          <nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span>/</span>Module 1</nav>
+          <nav className="breadcrumb" aria-label={t("Breadcrumb")}><Link to="/">{t("Home")}</Link><span>/</span>{t("Module 1")}</nav>
           <h1>{mod.data.title}</h1>
           <p className="greek banner-greek" lang="grc">Ὀδύσσεια ι · ὁ Κύκλωψ</p>
           <p className="banner-meta">{mod.data.subtitle}</p>
           <div className="progress">
-            <div className="progress-label"><span>Lessons mastered</span><span>{mastered} of {all.length}</span></div>
+            <div className="progress-label"><span>{t("Lessons mastered")}</span><span>{t("{done} of {total}", { done: mastered, total: all.length })}</span></div>
             <div className="progress-bar"><span style={{ width: `${Math.round((mastered / all.length) * 100)}%` }} /></div>
           </div>
         </div>
@@ -36,17 +38,17 @@ export function ModulePage() {
 
       <main className="container module-page">
         <section className="card recap">
-          <span className="eyebrow">The story so far</span>
-          <h2>Where are we?</h2>
+          <span className="eyebrow">{t("The story so far")}</span>
+          <h2>{t("Where are we?")}</h2>
           <p>{mod.data.story_recap_en}</p>
         </section>
 
         <section aria-labelledby="lessons-h">
-          <h2 id="lessons-h" className="section-title">Lessons</h2>
+          <h2 id="lessons-h" className="section-title">{t("Lessons")}</h2>
           <ol className="lesson-cards">
             {all.map(({ l, m }) => {
               const done = m.items.filter((i) => i.done).length;
-              const [label, cls] = m.mastered ? ["Mastered", "tag-open"] : m.started ? [`In progress · ${done}/${m.items.length}`, "tag-pinned"] : ["Not started", ""];
+              const [label, cls] = m.mastered ? [t("Mastered"), "tag-open"] : m.started ? [t("In progress · {done}/{total}", { done, total: m.items.length }), "tag-pinned"] : [t("Not started"), ""];
               return (
                 <li key={l.id}>
                   <Link className={`card lesson-card${m.mastered ? " is-done" : ""}`} to={`/module-1/lesson-${l.n}`}>
@@ -66,26 +68,26 @@ export function ModulePage() {
 
         <section className="capstones">
           <Link className="card capstone-card" to="/module-1/story">
-            <span className="eyebrow">Capstone</span>
-            <h3>Read the whole story</h3>
-            <p>Every reading from Lessons 1–7 joined into one continuous tale, read at sight.</p>
-            <span className={`tag${story.readingDone ? " tag-open" : ""}`}>{story.readingDone ? "Read ✓" : "Not read yet"}</span>
+            <span className="eyebrow">{t("Capstone")}</span>
+            <h3>{t("Read the whole story")}</h3>
+            <p>{t("Every reading from Lessons 1–7 joined into one continuous tale, read at sight.")}</p>
+            <span className={`tag${story.readingDone ? " tag-open" : ""}`}>{story.readingDone ? t("Read ✓") : t("Not read yet")}</span>
           </Link>
           <Link className="card capstone-card" to="/module-1/test">
-            <span className="eyebrow">Module test</span>
-            <h3>Prove your seamanship</h3>
-            <p>18 questions across the whole module. Pass mark 80%. Accents required.</p>
+            <span className="eyebrow">{t("Module test")}</span>
+            <h3>{t("Prove your seamanship")}</h3>
+            <p>{t("18 questions across the whole module. Pass mark 80%. Accents required.")}</p>
             <span className={`tag${test && test.best >= 0.8 ? " tag-open" : ""}`}>
-              {test ? `Best score ${Math.round(test.best * 100)}%${test.best >= 0.8 ? " · passed ✓" : ""}` : "Not taken yet"}
+              {test ? t("Best score {score}%", { score: Math.round(test.best * 100) }) + (test.best >= 0.8 ? ` · ${t("passed ✓")}` : "") : t("Not taken yet")}
             </span>
           </Link>
         </section>
 
         <section className="card upcoming">
-          <span className="eyebrow">Coming next</span>
+          <span className="eyebrow">{t("Coming next")}</span>
           <div className="upcoming-grid">
-            <div><h3>Module 2 · Calypso and the Raft</h3><p className="muted">Odyssey 5 — imperfect, aorist, participles.</p></div>
-            <div><h3>Module 3 · Nausicaa</h3><p className="muted">Odyssey 6 — purpose clauses, comparatives, polite requests.</p></div>
+            <div><h3>{t("Module 2 · Calypso and the Raft")}</h3><p className="muted">{t("Odyssey 5 — imperfect, aorist, participles.")}</p></div>
+            <div><h3>{t("Module 3 · Nausicaa")}</h3><p className="muted">{t("Odyssey 6 — purpose clauses, comparatives, polite requests.")}</p></div>
           </div>
         </section>
       </main>

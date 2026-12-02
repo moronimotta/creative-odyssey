@@ -1,0 +1,695 @@
+{
+  "n": 1,
+  "heading": "Odisseu e a caverna (Ὁ Ὀδυσσεὺς καὶ τὸ ἄντρον)",
+  "vocab": [
+    {
+      "gr": "ἄγει",
+      "lemma": "ἄγω",
+      "en": "conduz, leva, pilota",
+      "pos": "v",
+      "id": "m1-l1-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "βλέπει",
+      "lemma": "βλέπω",
+      "en": "olha para, vê",
+      "pos": "v",
+      "id": "m1-l1-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἔχει",
+      "lemma": "ἔχω",
+      "en": "tem, segura",
+      "pos": "v",
+      "id": "m1-l1-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "εὑρίσκει",
+      "lemma": "εὑρίσκω",
+      "en": "encontra",
+      "pos": "v",
+      "id": "m1-l1-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐσθίει",
+      "lemma": "ἐσθίω",
+      "en": "come",
+      "pos": "v",
+      "id": "m1-l1-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πίνει",
+      "lemma": "πίνω",
+      "en": "bebe",
+      "pos": "v",
+      "id": "m1-l1-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "φέρει",
+      "lemma": "φέρω",
+      "en": "carrega, traz",
+      "pos": "v",
+      "id": "m1-l1-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "χαίρει",
+      "lemma": "χαίρω",
+      "en": "alegra-se, fica contente",
+      "pos": "v",
+      "id": "m1-l1-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐστί(ν)",
+      "lemma": "εἰμί",
+      "en": "é",
+      "pos": "v",
+      "note": "enclítico; o ν é 'móvel' (veja a Gramática 6)",
+      "id": "m1-l1-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ ἄνθρωπος, -ου",
+      "en": "pessoa, homem",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l1-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ ἑταῖρος, -ου",
+      "en": "companheiro",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l1-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ λίθος, -ου",
+      "en": "pedra",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l1-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ οἶνος, -ου",
+      "en": "vinho",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l1-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ τυρός, -οῦ",
+      "en": "queijo",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l1-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ Ὀδυσσεύς",
+      "en": "Odisseu",
+      "pos": "n",
+      "gender": "m",
+      "note": "por enquanto só o nominativo; as outras formas vêm na Lição 6",
+      "id": "m1-l1-v14",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ Κύκλωψ",
+      "en": "o Ciclope",
+      "pos": "n",
+      "gender": "m",
+      "note": "por enquanto só o nominativo; as outras formas vêm na Lição 6",
+      "id": "m1-l1-v15",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τὸ ἄντρον, -ου",
+      "en": "caverna",
+      "pos": "n",
+      "gender": "n",
+      "id": "m1-l1-v16",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τὸ δῶρον, -ου",
+      "en": "presente, dádiva",
+      "pos": "n",
+      "gender": "n",
+      "id": "m1-l1-v17",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τὸ πλοῖον, -ου",
+      "en": "navio, barco",
+      "pos": "n",
+      "gender": "n",
+      "id": "m1-l1-v18",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τὸ πρόβατον, -ου",
+      "en": "ovelha",
+      "pos": "n",
+      "gender": "n",
+      "id": "m1-l1-v19",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "μέγας, μεγάλη, μέγα",
+      "en": "grande",
+      "pos": "adj",
+      "note": "irregular; o neutro é μέγα",
+      "id": "m1-l1-v20",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἰσχυρός, -ά, -όν",
+      "en": "forte",
+      "pos": "adj",
+      "id": "m1-l1-v21",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κακός, -ή, -όν",
+      "en": "mau, ruim",
+      "pos": "adj",
+      "id": "m1-l1-v22",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "καλός, -ή, -όν",
+      "en": "belo, bonito, bom",
+      "pos": "adj",
+      "id": "m1-l1-v23",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "καί",
+      "en": "e",
+      "pos": "conj",
+      "id": "m1-l1-v24",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "δέ",
+      "en": "mas, e",
+      "pos": "part",
+      "note": "pospositiva: nunca vem em primeiro lugar na oração",
+      "id": "m1-l1-v25",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "οὐ, οὐκ, οὐχ",
+      "en": "não",
+      "pos": "adv",
+      "note": "οὐ antes de consoante, οὐκ antes de vogal com espírito brando, οὐχ antes de espírito áspero",
+      "id": "m1-l1-v26",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἀλλά",
+      "en": "mas",
+      "pos": "conj",
+      "id": "m1-l1-v27",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "γάρ",
+      "en": "pois, porque",
+      "pos": "part",
+      "note": "pospositiva",
+      "id": "m1-l1-v28",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "οὖν",
+      "en": "então, portanto",
+      "pos": "part",
+      "note": "pospositiva",
+      "id": "m1-l1-v29",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ὁ Ὀδυσσεύς",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ὁ Ὀδυσσεύς ἐστιν ἄνθρωπος ἰσχυρός.",
+        "en": "Odisseu é um homem forte."
+      },
+      {
+        "n": 2,
+        "gr": "ὁ Ὀδυσσεὺς ἄγει τὸ πλοῖον.",
+        "en": "Odisseu pilota o navio."
+      },
+      {
+        "n": 3,
+        "gr": "ὁ ἑταῖρος βλέπει τὸ ἄντρον.",
+        "en": "O companheiro vê a caverna."
+      },
+      {
+        "n": 4,
+        "gr": "τὸ ἄντρον μέγα ἐστίν.",
+        "en": "A caverna é grande."
+      },
+      {
+        "n": 5,
+        "gr": "ὁ ἑταῖρος εὑρίσκει τὸν τυρὸν καὶ τὸ πρόβατον.",
+        "en": "O companheiro encontra o queijo e a ovelha."
+      },
+      {
+        "n": 6,
+        "gr": "ὁ Ὀδυσσεὺς ἔχει τὸν οἶνον.",
+        "en": "Odisseu tem o vinho."
+      },
+      {
+        "n": 7,
+        "gr": "ὁ Κύκλωψ φέρει τὸν λίθον.",
+        "en": "O Ciclope carrega a pedra."
+      },
+      {
+        "n": 8,
+        "gr": "ὁ Κύκλωψ κακός ἐστιν.",
+        "en": "O Ciclope é mau."
+      },
+      {
+        "n": 9,
+        "gr": "ὁ Κύκλωψ ἐσθίει τὸν ἑταῖρον.",
+        "en": "O Ciclope come o companheiro."
+      },
+      {
+        "n": 10,
+        "gr": "ὁ δὲ Ὀδυσσεὺς οὐ χαίρει.",
+        "en": "Mas Odisseu não está contente."
+      }
+    ]
+  },
+  "word_study": {
+    "items": [
+      {
+        "word": "antropologia",
+        "parts": "ἄνθρωπος + λόγος ('palavra, estudo')",
+        "a": "o estudo dos seres humanos"
+      },
+      {
+        "word": "monólito",
+        "parts": "μόνος ('único') + λίθος",
+        "a": "uma única pedra grande"
+      },
+      {
+        "word": "enófilo",
+        "parts": "οἶνος + φίλος ('amigo, amante')",
+        "a": "um amante do vinho"
+      },
+      {
+        "word": "Ciclope",
+        "parts": "κύκλος ('círculo') + ὤψ ('olho')",
+        "a": "'olho redondo'"
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l1-verb-phero",
+      "kind": "verb",
+      "lemma": "φέρω",
+      "stem": "φερ-",
+      "cells": {
+        "3sg": "φέρει"
+      }
+    },
+    {
+      "id": "m1l1-noun-anthropos",
+      "kind": "noun",
+      "lemma": "ἄνθρωπος",
+      "gender": "m",
+      "stem": "ἀνθρωπ-",
+      "cells": {
+        "nom_sg": "ὁ ἄνθρωπος",
+        "acc_sg": "τὸν ἄνθρωπον"
+      }
+    },
+    {
+      "id": "m1l1-noun-doron",
+      "kind": "noun",
+      "lemma": "δῶρον",
+      "gender": "n",
+      "stem": "δωρ-",
+      "cells": {
+        "nom_sg": "τὸ δῶρον",
+        "acc_sg": "τὸ δῶρον"
+      }
+    }
+  ],
+  "grammar_html": "<p><strong>1. Radicais e desinências verbais.</strong> Um verbo grego tem um <strong>radical</strong> (o significado) e uma <strong>desinência</strong> (quem faz a ação). Nesta lição só se usa a 3ª pessoa do singular do presente: radical + <strong>-<span lang=\"grc\" class=\"greek\">ει</span></strong>.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Radical</th><th>3ª sg.</th><th>Significado</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">φερ</span>-</th><td><span lang=\"grc\" class=\"greek\">φέρει</span></td><td>ele/ela carrega, está carregando</td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ἀγ</span>-</th><td><span lang=\"grc\" class=\"greek\">ἄγει</span></td><td>ele/ela conduz</td></tr></tbody></table>\n</div>\n<p>O presente grego equivale ao nosso presente simples e ao progressivo (&quot;carrega / está carregando&quot;). Assim como em português, o sujeito pode ficar oculto: a desinência já diz quem é (&quot;carrega&quot; = ele ou ela carrega).</p>\n<p><strong>2. Os substantivos têm gênero e mudam de desinência.</strong> Os substantivos gregos são masculinos, femininos ou neutros. Nesta lição, todos os substantivos pertencem à <strong>2ª declinação</strong>: masculinos em <strong>-<span lang=\"grc\" class=\"greek\">ος</span></strong>, neutros em <strong>-<span lang=\"grc\" class=\"greek\">ον</span></strong>.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Masculino</th><th>Neutro</th></tr></thead><tbody><tr><th scope=\"row\">Nominativo (sujeito)</th><td><span lang=\"grc\" class=\"greek\">ὁ ἄνθρωπος</span></td><td><span lang=\"grc\" class=\"greek\">τὸ δῶρον</span></td></tr><tr><th scope=\"row\">Acusativo (objeto direto)</th><td><span lang=\"grc\" class=\"greek\">τὸν ἄνθρωπον</span></td><td><span lang=\"grc\" class=\"greek\">τὸ δῶρον</span></td></tr></tbody></table>\n</div>\n<p><strong>Regra dos neutros:</strong> o nominativo e o acusativo são sempre iguais. Olhe o verbo e o sentido para distinguir o sujeito do objeto.</p>\n<p><strong>3. É o caso, não a ordem das palavras, que mostra a função.</strong> Em português dizemos <em>o cão morde o homem</em> e a ordem das palavras mostra quem morde. O grego usa desinências:</p>\n<ul><li><span lang=\"grc\" class=\"greek\">ὁ ἑταῖρος εὑρίσκει τὸν λίθον</span>. <em>O companheiro encontra a pedra.</em></li><li><span lang=\"grc\" class=\"greek\">τὸν λίθον εὑρίσκει ὁ ἑταῖρος</span>. Mesmo significado: <strong><span lang=\"grc\" class=\"greek\">ὁ</span></strong> marca o sujeito, <strong><span lang=\"grc\" class=\"greek\">τόν</span></strong> o objeto.</li></ul>\n<p><strong>Repare:</strong> na linha 9 da leitura, quem é o sujeito? Quem é o objeto? Como você sabe?</p>\n<p><strong>4. O artigo.</strong> O grego tem artigo definido (<em>o, a</em>), mas não tem artigo indefinido (<em>um, uma</em>). Ele concorda com o seu substantivo.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Masc.</th><th>Fem. (Lição 3)</th><th>Neutro</th></tr></thead><tbody><tr><th scope=\"row\">Nominativo</th><td><span lang=\"grc\" class=\"greek\">ὁ</span></td><td><span lang=\"grc\" class=\"greek\">ἡ</span></td><td><span lang=\"grc\" class=\"greek\">τό</span></td></tr><tr><th scope=\"row\">Acusativo</th><td><span lang=\"grc\" class=\"greek\">τόν</span></td><td><span lang=\"grc\" class=\"greek\">τήν</span></td><td><span lang=\"grc\" class=\"greek\">τό</span></td></tr></tbody></table>\n</div>\n<p><strong>5. &quot;É&quot; e o predicativo.</strong> <span lang=\"grc\" class=\"greek\">ἐστί(ν)</span> liga o sujeito a um <strong>predicativo</strong>, que pode ser um substantivo ou um adjetivo (os dois no nominativo). O adjetivo concorda em gênero:</p>\n<ul><li><span lang=\"grc\" class=\"greek\">ὁ Ὀδυσσεύς ἐστιν ἰσχυρός</span>. (masculino <span lang=\"grc\" class=\"greek\">ἰσχυρός</span>)</li><li><span lang=\"grc\" class=\"greek\">τὸ ἄντρον μέγα ἐστίν</span>. (neutro <span lang=\"grc\" class=\"greek\">μέγα</span>)</li></ul>\n<p>Um substantivo predicativo geralmente não leva artigo: <span lang=\"grc\" class=\"greek\">ὁ Ὀδυσσεύς ἐστιν ἄνθρωπος</span>.</p>\n<p><strong>6. Palavrinhas.</strong> <em><span lang=\"grc\" class=\"greek\">οὐ</span></em> é a negação: <span lang=\"grc\" class=\"greek\">οὐ χαίρει</span>. As pospositivas (<span lang=\"grc\" class=\"greek\">δέ, γάρ, οὖν</span>) ficam em segundo lugar: <span lang=\"grc\" class=\"greek\">ὁ</span> <strong><span lang=\"grc\" class=\"greek\">δὲ</span></strong> <span lang=\"grc\" class=\"greek\">Ὀδυσσεύς, ὁ</span> <strong><span lang=\"grc\" class=\"greek\">οὖν</span></strong> <span lang=\"grc\" class=\"greek\">ἑταῖρος</span>.</p>\n<p><strong>7. Acentos (kit de sobrevivência).</strong></p>\n<ul><li>Copie os acentos exatamente. Aprenda cada palavra com o seu acento.</li><li>Um acento agudo na última sílaba vira <strong>grave</strong> quando vem outra palavra em seguida, sem pontuação: <span lang=\"grc\" class=\"greek\">τὸν τυρὸν καί</span>.</li><li><span lang=\"grc\" class=\"greek\">ἐστί(ν)</span> é <strong>enclítico</strong>: apoia-se na palavra anterior e muitas vezes perde o acento (<span lang=\"grc\" class=\"greek\">κακός ἐστιν</span>). Acrescente o <strong><span lang=\"grc\" class=\"greek\">ν</span></strong> móvel a <span lang=\"grc\" class=\"greek\">ἐστί</span> quando vier uma vogal ou uma pausa depois: <span lang=\"grc\" class=\"greek\">ἐστίν</span>.</li></ul>",
+  "exercises": [
+    {
+      "id": "m1l1-ex1",
+      "type": "match",
+      "title": "Vocabulário",
+      "generate_from": "vocab",
+      "instructions": "Relacione o grego com o português. Depois faça de novo, do português para o grego."
+    },
+    {
+      "id": "m1l1-ex2",
+      "type": "label",
+      "title": "Quem faz o quê?",
+      "instructions": "Marque cada palavra: S (sujeito), V (verbo), DO (objeto direto), PA (predicativo adjetivo).",
+      "items": [
+        {
+          "gr": "ὁ ἑταῖρος ἔχει τὸν οἶνον.",
+          "tags": {
+            "ὁ ἑταῖρος": "S",
+            "ἔχει": "V",
+            "τὸν οἶνον": "DO"
+          }
+        },
+        {
+          "gr": "τὸ πλοῖον μέγα ἐστίν.",
+          "tags": {
+            "τὸ πλοῖον": "S",
+            "μέγα": "PA",
+            "ἐστίν": "V"
+          }
+        },
+        {
+          "gr": "ὁ Κύκλωψ ἐσθίει τὸ πρόβατον.",
+          "tags": {
+            "ὁ Κύκλωψ": "S",
+            "ἐσθίει": "V",
+            "τὸ πρόβατον": "DO"
+          }
+        },
+        {
+          "gr": "τὸν λίθον ὁ Κύκλωψ φέρει.",
+          "tags": {
+            "τὸν λίθον": "DO",
+            "ὁ Κύκλωψ": "S",
+            "φέρει": "V"
+          }
+        },
+        {
+          "gr": "ὁ οἶνος καλός ἐστιν.",
+          "tags": {
+            "ὁ οἶνος": "S",
+            "καλός": "PA",
+            "ἐστιν": "V"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1l1-ex3",
+      "type": "translate_gr_en",
+      "title": "Traduza para o português",
+      "items": [
+        {
+          "gr": "ὁ ἄνθρωπος πίνει τὸν οἶνον.",
+          "model": "O homem bebe o vinho."
+        },
+        {
+          "gr": "ὁ ἑταῖρος οὐκ ἐσθίει τὸν τυρόν.",
+          "model": "O companheiro não come o queijo."
+        },
+        {
+          "gr": "τὸν ἑταῖρον βλέπει ὁ Κύκλωψ.",
+          "model": "O Ciclope vê o companheiro."
+        },
+        {
+          "gr": "ὁ ἑταῖρος εὑρίσκει τὸ ἄντρον καὶ χαίρει.",
+          "model": "O companheiro encontra a caverna e fica contente."
+        },
+        {
+          "gr": "τὸ δῶρον καλόν ἐστιν.",
+          "model": "O presente é bonito (belo)."
+        },
+        {
+          "gr": "ὁ Κύκλωψ ἔχει τὸν λίθον, ὁ δὲ Ὀδυσσεὺς ἔχει τὸν οἶνον.",
+          "model": "O Ciclope tem a pedra, mas Odisseu tem o vinho."
+        }
+      ]
+    },
+    {
+      "id": "m1l1-ex4",
+      "type": "translate_en_gr",
+      "title": "Traduza para o grego",
+      "instructions": "Mantenha a ordem das palavras da frase-modelo, a não ser que o exercício diga outra coisa.",
+      "grading": "accents_optional",
+      "items": [
+        {
+          "en": "O companheiro carrega a pedra.",
+          "accepted": [
+            "ὁ ἑταῖρος φέρει τὸν λίθον."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "O Ciclope não bebe o vinho.",
+          "accepted": [
+            "ὁ Κύκλωψ οὐ πίνει τὸν οἶνον."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "A ovelha é grande.",
+          "accepted": [
+            "τὸ πρόβατον μέγα ἐστίν."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "O homem encontra o navio e a caverna.",
+          "accepted": [
+            "ὁ ἄνθρωπος εὑρίσκει τὸ πλοῖον καὶ τὸ ἄντρον."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Odisseu não é mau.",
+          "accepted": [
+            "ὁ Ὀδυσσεὺς οὐ κακός ἐστιν."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l1-ex5",
+      "type": "parse",
+      "title": "Gênero, caso, número",
+      "instructions": "Indique o gênero (m/f/n), o caso (nominativo/acusativo; escreva os dois se a forma for ambígua) e o número.",
+      "items": [
+        {
+          "gr": "τὸν οἶνον",
+          "answer": {
+            "gender": "m",
+            "case": "acc",
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "ὁ λίθος",
+          "answer": {
+            "gender": "m",
+            "case": "nom",
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "τὸ ἄντρον",
+          "answer": {
+            "gender": "n",
+            "case": "nom/acc",
+            "number": "sg"
+          },
+          "accept_alt": [
+            "nom",
+            "acc"
+          ]
+        },
+        {
+          "gr": "τὸν ἄνθρωπον",
+          "answer": {
+            "gender": "m",
+            "case": "acc",
+            "number": "sg"
+          }
+        },
+        {
+          "gr": "τὸ πλοῖον",
+          "answer": {
+            "gender": "n",
+            "case": "nom/acc",
+            "number": "sg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1l1-ex6",
+      "type": "stem_id",
+      "title": "Radical e desinência",
+      "instructions": "Separe cada verbo em radical e desinência.",
+      "items": [
+        {
+          "form": "φέρει",
+          "stem": "φερ-",
+          "ending": "-ει"
+        },
+        {
+          "form": "ἄγει",
+          "stem": "ἀγ-",
+          "ending": "-ει"
+        },
+        {
+          "form": "βλέπει",
+          "stem": "βλεπ-",
+          "ending": "-ει"
+        },
+        {
+          "form": "πίνει",
+          "stem": "πιν-",
+          "ending": "-ει"
+        },
+        {
+          "form": "ἐσθίει",
+          "stem": "ἐσθι-",
+          "ending": "-ει"
+        }
+      ]
+    },
+    {
+      "id": "m1l1-ex7",
+      "type": "fill_blank",
+      "title": "Escolha o artigo",
+      "items": [
+        {
+          "q": "___ ἑταῖρος φέρει τὸν λίθον.",
+          "options": [
+            "ὁ",
+            "τόν",
+            "τό"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ὁ Κύκλωψ ἔχει ___ τυρόν.",
+          "options": [
+            "ὁ",
+            "τόν",
+            "τό"
+          ],
+          "a": 1
+        },
+        {
+          "q": "___ πρόβατον μέγα ἐστίν.",
+          "options": [
+            "ὁ",
+            "τόν",
+            "τό"
+          ],
+          "a": 2
+        },
+        {
+          "q": "ὁ ἄνθρωπος πίνει ___ οἶνον.",
+          "options": [
+            "ὁ",
+            "τόν",
+            "τό"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "m1l1-ex8",
+      "type": "word_study",
+      "title": "Do grego para o português",
+      "items_from": "word_study"
+    },
+    {
+      "id": "m1l1-ex9",
+      "type": "comprehension",
+      "title": "Sobre a leitura",
+      "items": [
+        {
+          "q": "O que Odisseu pilota?",
+          "a": "o navio",
+          "must_include": [
+            "navio"
+          ]
+        },
+        {
+          "q": "O que o companheiro encontra na caverna?",
+          "a": "o queijo e a ovelha",
+          "must_include": [
+            "queijo"
+          ]
+        },
+        {
+          "q": "O que o Ciclope faz com o companheiro?",
+          "a": "Ele o come.",
+          "must_include": [
+            "come"
+          ]
+        },
+        {
+          "q": "Como Odisseu se sente no final?",
+          "a": "Ele não está contente.",
+          "must_include": [
+            "não"
+          ]
+        }
+      ]
+    }
+  ],
+  "nt": {
+    "ref": "1 João 4:8b",
+    "text": "ὁ θεὸς ἀγάπη ἐστίν.",
+    "gloss": {
+      "θεός": "Deus",
+      "ἀγάπη": "amor (substantivo feminino; a forma é a mesma no nominativo)",
+      "ἐστίν": "é"
+    },
+    "en": "Deus é amor.",
+    "note": "Há dois substantivos no nominativo: θεός e ἀγάπη. Qual é o sujeito? O que tem artigo, ὁ θεός. Um substantivo predicativo geralmente não leva artigo (veja a Gramática 5).\n",
+    "mounce_chapters": "Cap. 6 (nominativo, o artigo e o predicativo no nominativo) — leitura complementar",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "A Odisseia",
+    "text": "A Odisseia é um poema grego de cerca de 12.000 versos, provavelmente composto por volta de 700 a.C. Ele acompanha Odisseu na sua viagem de volta para casa depois da Guerra de Troia. Odisseu é famoso mais pela astúcia do que pela força, e neste módulo ele vai precisar de toda ela. O poeta, chamado Homero, não escrevia para leitores, mas para ouvintes: o poema era cantado ou recitado em voz alta, verso após verso, num ritmo regular. Ler o grego em voz alta é a melhor forma de sentir como ele foi feito para ser ouvido.\n"
+  },
+  "mastery_html": "<p>80% nos exercícios ex2, ex4, ex5, ex6; leia as 10 linhas em voz alta com a tradução escondida.</p>",
+  "id": "m1-l1",
+  "title": "Odisseu e a caverna",
+  "greek_title": "Ὁ Ὀδυσσεὺς καὶ τὸ ἄντρον",
+  "est_minutes": 75,
+  "story_context": "Odisseu desembarcou na ilha dos Ciclopes. Escolheu doze homens e um odre de vinho forte e foi ver uma caverna perto da praia. A caverna está cheia de queijos e ovelhas, mas não há ninguém em casa.\n",
+  "odyssey_ref": "Od. 9.181–215 (aprox.)",
+  "caption": {
+    "gr": "ὁ Ὀδυσσεὺς τὸ ἄντρον βλέπει.",
+    "en": "Odisseu vê a caverna."
+  },
+  "grammar_focus": [
+    "presente, 3ª pessoa do singular",
+    "nominativo e acusativo (2ª declinação)",
+    "artigo ὁ τό",
+    "predicativo adjetivo",
+    "negação"
+  ],
+  "athenaze_ref": "Cap. 1",
+  "mounce_ref": "Cap. 6, 15–16"
+}
