@@ -357,7 +357,7 @@ Pronunciation here is the **restored classical Attic** scheme (an approximation,
 
 **Long and short vowels.** ε and ο are always short; η and ω are always long; α, ι, υ can be either.
 
-**Diphthongs** (two vowels, one syllable): αι (as in "high"), ει (as in "they"), οι (as in "oil"), υι, αυ (as in "how"), ευ (e + u run together), ου (as in "moon"). Note that ει and ου stand for single long vowels.
+**Diphthongs** (two vowels, one syllable): αι (as in "high"), ει (as in "they"), οι (as in "oil"), υι (like "we"), αυ (as in "how"), ευ (e + u run together), ου (as in "moon"). Note that ει and ου stand for single long vowels.
 
 **Iota subscript.** ᾳ ῃ ῳ are long vowels with a small ι underneath. It is not pronounced in this course.
 
@@ -400,7 +400,7 @@ Pronunciation here is the **restored classical Attic** scheme (an approximation,
 - id: m1l0-ex1
   type: match
   title: "Letter names"
-  instructions: "Match each letter to its name. (Generated from the alphabet table: 24 pairs, shown 8 at a time.)"
+  instructions: "Match each letter to its name."
   generate_from: alphabet_table
 - id: m1l0-ex2
   type: translate_gr_en
@@ -967,7 +967,7 @@ Neuter (πρόβατον): sg. πρόβατον, προβάτου, προβάτ�
   type: conjugate
   title: "Present, imperative, infinitive"
   paradigm: [m1l2-verb-phero-imp]
-  instructions: "Give 3sg, 3pl, the two commands, and the infinitive of μένω and ἄγω as well (generated from stems)."
+  instructions: "Give 3sg, 3pl, the two commands, and the infinitive of μένω and ἄγω as well."
 - id: m1l2-ex9
   type: stem_id
   title: "Stem and ending"
@@ -1283,7 +1283,7 @@ An adjective can follow its noun without the article (λίθον μέγαν = *a
 ```yaml
 # block: homer
 ref: "Od. 9.19–20"
-source: "Perseus Digital Library (verify licence and attribution before publishing)"
+source: "Perseus Digital Library"
 lines:
   - {gr: "εἴμ᾽ Ὀδυσεὺς Λαερτιάδης, ὃς πᾶσι δόλοισιν", n: 19}
   - {gr: "ἀνθρώποισι μέλω, καί μευ κλέος οὐρανὸν ἵκει.", n: 20}
@@ -2076,7 +2076,7 @@ The interrogative **always keeps its acute on the first syllable** and begins a 
 ```yaml
 # block: homer
 ref: "Od. 9.366–367 and 9.408"
-source: "Perseus Digital Library (verify licence and attribution before publishing)"
+source: "Perseus Digital Library"
 lines:
   - {n: 366, gr: "Οὖτις ἐμοί γ᾽ ὄνομα· Οὖτιν δέ με κικλήσκουσι"}
   - {n: 367, gr: "μήτηρ ἠδὲ πατὴρ ἠδ᾽ ἄλλοι πάντες ἑταῖροι."}
@@ -2212,7 +2212,7 @@ lines:
 | ὑπό | (Module 2) | under (at rest) | (Module 2) |
 | ἐπί | (Module 2) | on, at | (Module 2) |
 
-**3. Review chart: the three declensions at a glance.** The site's Reference page builds this chart from all `paradigms` of Lessons 2, 3 and 6. Add a link here.
+**3. Review: the three declensions.** Before the test, look back at the tables in Lessons 2 (second declension), 3 (first declension) and 6 (third declension) and compare the endings side by side.
 
 **4. From Attic to Homer.** The poet's Greek is the older Epic dialect. The most important differences you will see in the lines you read:
 
@@ -2267,7 +2267,7 @@ lines:
 - id: m1l7-ex6
   type: capstone
   title: "Read the whole story at sight"
-  instructions: "The site compiles the readings of Lessons 1–7 into one continuous text (headings removed, lines unnumbered, glosses hidden). The learner reads it aloud once, then answers 8 comprehension questions generated from the story outline below."
+  instructions: "The readings of Lessons 1–7 joined into one continuous text, with no headings, line numbers or glosses. Read it aloud once, then answer the 8 questions."
   compile_from: [m1-l1, m1-l2, m1-l3, m1-l4, m1-l5, m1-l6, m1-l7]
   outline_questions:
     - "Where does Odysseus first find the cheeses?"
@@ -2285,7 +2285,7 @@ lines:
 ```yaml
 # block: homer
 ref: "Od. 9.1 and 9.39"
-source: "Perseus Digital Library (verify licence and attribution before publishing)"
+source: "Perseus Digital Library"
 lines:
   - {n: 1,  gr: "Τὸν δ᾽ ἀπαμειβόμενος προσέφη πολύμητις Ὀδυσσεύς·"}
   - {n: 39, gr: "Ἰλιόθεν με φέρων ἄνεμος Κικόνεσσι πέλασσεν,"}

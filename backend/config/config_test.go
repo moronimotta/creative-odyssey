@@ -35,6 +35,12 @@ func TestPublicURL(t *testing.T) {
 	if got := publicURL("8090"); got != "https://acreativeodyssey.com" {
 		t.Fatalf("old name PUBLIC_URL without scheme = %s", got)
 	}
+	// A variable name typed into the value box is ignored, not put into links.
+	clear()
+	t.Setenv("SITE_URL", "PUBLIC_URL")
+	if got := publicURL("8090"); got != "http://localhost:8090" {
+		t.Fatalf("bogus SITE_URL = %s", got)
+	}
 	clear()
 	t.Setenv("VERCEL", "1")
 	t.Setenv("VERCEL_ENV", "production")
@@ -43,6 +49,11 @@ func TestPublicURL(t *testing.T) {
 	if got := publicURL("3000"); got != "https://www.acreativeodyssey.com" {
 		t.Fatalf("vercel production = %s", got)
 	}
+	t.Setenv("PUBLIC_URL", "PUBLIC_URL") // the mistake from the live site
+	if got := publicURL("3000"); got != "https://www.acreativeodyssey.com" {
+		t.Fatalf("vercel production with bogus PUBLIC_URL = %s", got)
+	}
+	t.Setenv("PUBLIC_URL", "")
 	t.Setenv("VERCEL_ENV", "preview")
 	if got := publicURL("3000"); got != "https://creative-odyssey-abc.vercel.app" {
 		t.Fatalf("vercel preview = %s", got)

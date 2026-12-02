@@ -124,7 +124,11 @@ func publicURL(port string) string {
 		if !strings.Contains(v, "://") {
 			v = "https://" + v // "acreativeodyssey.com" → "https://acreativeodyssey.com"
 		}
-		return strings.TrimRight(v, "/")
+		v = strings.TrimRight(v, "/")
+		if validSiteURL(v) {
+			return v
+		}
+		log.Printf("WARNING: SITE_URL/PUBLIC_URL is %q, which isn't a web address like https://www.acreativeodyssey.com; ignoring it", v)
 	}
 	if onVercel() {
 		if env("VERCEL_ENV", "") == "production" {
@@ -156,4 +160,15 @@ func onVercel() bool {
 		}
 	}
 	return false
+}
+
+// validSiteURL: http(s), and a host that looks like a real domain (has a dot) or localhost.
+// Catches values like "PUBLIC_URL" typed into the value box by mistake.
+func validSiteURL(v string) bool {
+	u, err := url.Parse(v)
+	if err != nil || (u.Scheme != "https" && u.Scheme != "http") {
+		return false
+	}
+	host := u.Hostname()
+	return host == "localhost" || (strings.Contains(host, ".") && !strings.ContainsAny(host, "_ "))
 }

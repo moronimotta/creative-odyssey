@@ -1,4 +1,7 @@
+import { getLang, translate } from "../i18n";
 import type { Exercise, Lesson, LessonProgress } from "./types";
+
+const tr = (text: string, vars?: Record<string, string | number>) => translate(getLang(), text, vars);
 
 const AUTO_TYPES = new Set(["match", "mcq", "fill_blank", "label", "parse", "translate_en_gr", "conjugate", "decline", "stem_id"]);
 
@@ -26,17 +29,21 @@ export function masteryFor(lesson: Lesson, rec: LessonProgress = emptyProgress()
   if (deck.length) {
     const seen = deck.filter((v) => rec.flashSeen.includes(v.id)).length;
     items.push({
-      label: core.length ? `See every core word in flashcards (${seen}/${deck.length})` : `Go through the names in flashcards (${seen}/${deck.length})`,
+      label: core.length
+        ? tr("See every core word in flashcards ({seen}/{total})", { seen, total: deck.length })
+        : tr("Go through the names in flashcards ({seen}/{total})", { seen, total: deck.length }),
       done: seen === deck.length,
     });
   }
   if (lesson.reading?.lines?.length) {
-    items.push({ label: "Read the passage once with the English hidden", done: rec.readingDone });
+    items.push({ label: tr("Read the passage once with the English hidden"), done: rec.readingDone });
   }
   for (const ex of (lesson.exercises ?? []).filter(isAutoGraded)) {
     const best = rec.ex[ex.id]?.best;
     items.push({
-      label: `${ex.title ?? "Exercise"}: 80% or better${best != null ? ` (best ${Math.round(best * 100)}%)` : ""}`,
+      label:
+        tr("{title}: 80% or better", { title: ex.title ?? tr("Exercise") }) +
+        (best != null ? ` ${tr("(best {score}%)", { score: Math.round(best * 100) })}` : ""),
       done: best != null && best >= 0.8,
     });
   }

@@ -121,7 +121,7 @@ func firstName(name string) string {
 }
 
 // emailLayout wraps a message in a simple, email-client-safe HTML page.
-func emailLayout(heading, intro, button, link, outro string) string {
+func emailLayout(heading, intro, button, link, outro, pasteLabel string) string {
 	e := html.EscapeString
 	return `<!doctype html><html><body style="margin:0;background:#f5ecd7;font-family:Georgia,serif;color:#2a1d15">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:32px 16px">
@@ -131,41 +131,88 @@ func emailLayout(heading, intro, button, link, outro string) string {
 <h1 style="font-size:22px;margin:0 0 12px">` + e(heading) + `</h1>
 <p style="margin:0 0 20px">` + e(intro) + `</p>
 <p style="margin:0 0 24px"><a href="` + e(link) + `" style="background:#b4532a;color:#fffaf0;text-decoration:none;padding:12px 22px;border-radius:999px;display:inline-block">` + e(button) + `</a></p>
-<p style="margin:0 0 8px;font-size:14px;color:#5a4a3c">Or paste this link into your browser:<br><a href="` + e(link) + `" style="color:#4a1329;word-break:break-all">` + e(link) + `</a></p>
+<p style="margin:0 0 8px;font-size:14px;color:#5a4a3c">` + e(pasteLabel) + `<br><a href="` + e(link) + `" style="color:#4a1329;word-break:break-all">` + e(link) + `</a></p>
 <p style="margin:16px 0 0;font-size:14px;color:#5a4a3c">` + e(outro) + `</p>
 </td></tr></table></td></tr></table></body></html>`
 }
 
-func (s *Server) sendVerification(tx *gorm.DB, u db.User) error {
+// Email wording in each language. %s is the person's first name.
+type emailCopy struct {
+	subject, greeting, intro, button, linkLabel, outro string
+}
+
+var verifyCopy = map[string]emailCopy{
+	"en": {
+		subject:   "Confirm your email for A Creative Odyssey",
+		greeting:  "Χαῖρε, %s!",
+		intro:     "Thanks for joining A Creative Odyssey. Please confirm this is your email address, so you can take part in the Agora and get back into your account if you forget your password.",
+		button:    "Confirm my email",
+		linkLabel: "Confirm your email",
+		outro:     "The link works for 48 hours. If you didn't create an account, you can ignore this email.",
+	},
+	"pt": {
+		subject:   "Confirme seu e-mail na A Creative Odyssey",
+		greeting:  "Χαῖρε, %s!",
+		intro:     "Obrigado por entrar na A Creative Odyssey. Confirme que este é o seu endereço de e-mail, para poder participar da Ágora e recuperar sua conta se esquecer a senha.",
+		button:    "Confirmar meu e-mail",
+		linkLabel: "Confirme seu e-mail",
+		outro:     "O link vale por 48 horas. Se você não criou uma conta, pode ignorar este e-mail.",
+	},
+}
+
+var resetCopy = map[string]emailCopy{
+	"en": {
+		subject:   "Reset your password for A Creative Odyssey",
+		greeting:  "Χαῖρε, %s,",
+		intro:     "Someone (hopefully you) asked to reset the password for your A Creative Odyssey account. Use the link below to choose a new one.",
+		button:    "Choose a new password",
+		linkLabel: "Reset your password",
+		outro:     "The link works for 1 hour. If you didn't ask for this, ignore this email: your password stays the same.",
+	},
+	"pt": {
+		subject:   "Redefina sua senha na A Creative Odyssey",
+		greeting:  "Χαῖρε, %s,",
+		intro:     "Alguém (esperamos que você) pediu para redefinir a senha da sua conta na A Creative Odyssey. Use o link abaixo para escolher uma nova.",
+		button:    "Escolher uma nova senha",
+		linkLabel: "Redefina sua senha",
+		outro:     "O link vale por 1 hora. Se você não fez esse pedido, ignore este e-mail: sua senha continua a mesma.",
+	},
+}
+
+var pasteLinkLabel = map[string]string{
+	"en": "Or paste this link into your browser:",
+	"pt": "Ou cole este link no seu navegador:",
+}
+
+func (s *Server) sendCopy(u db.User, lang string, copies map[string]emailCopy, link string) {
+	cp, ok := copies[lang]
+	if !ok {
+		lang, cp = "en", copies["en"]
+	}
+	greeting := fmt.Sprintf(cp.greeting, firstName(u.Name))
+	s.send(Email{
+		To:      u.Email,
+		Subject: cp.subject,
+		Text:    fmt.Sprintf("%s\n\n%s\n\n%s: %s\n\n%s\n", greeting, cp.intro, cp.linkLabel, link, cp.outro),
+		HTML:    emailLayout(greeting, cp.intro, cp.button, link, cp.outro, pasteLinkLabel[lang]),
+	})
+}
+
+// sendVerification emails a confirmation link, in the language the person is using the site in.
+func (s *Server) sendVerification(tx *gorm.DB, u db.User, lang string) error {
 	token, err := newEmailToken(tx, u.ID, purposeVerify, verifyTTL)
 	if err != nil {
 		return err
 	}
-	link := s.cfg.PublicURL + "/verify-email?token=" + token
-	intro := "Thanks for joining A Creative Odyssey. Please confirm this is your email address, so you can take part in the Agora and get back into your account if you forget your password."
-	outro := "The link works for 48 hours. If you didn't create an account, you can ignore this email."
-	s.send(Email{
-		To:      u.Email,
-		Subject: "Confirm your email for A Creative Odyssey",
-		Text:    fmt.Sprintf("Χαῖρε, %s!\n\n%s\n\nConfirm your email: %s\n\n%s\n", firstName(u.Name), intro, link, outro),
-		HTML:    emailLayout("Χαῖρε, "+firstName(u.Name)+"!", intro, "Confirm my email", link, outro),
-	})
+	s.sendCopy(u, lang, verifyCopy, s.cfg.PublicURL+"/verify-email?token="+token)
 	return nil
 }
 
-func (s *Server) sendPasswordReset(tx *gorm.DB, u db.User) error {
+func (s *Server) sendPasswordReset(tx *gorm.DB, u db.User, lang string) error {
 	token, err := newEmailToken(tx, u.ID, purposeReset, resetTTL)
 	if err != nil {
 		return err
 	}
-	link := s.cfg.PublicURL + "/reset-password?token=" + token
-	intro := "Someone (hopefully you) asked to reset the password for your A Creative Odyssey account. Use the link below to choose a new one."
-	outro := "The link works for 1 hour. If you didn't ask for this, ignore this email: your password stays the same."
-	s.send(Email{
-		To:      u.Email,
-		Subject: "Reset your password for A Creative Odyssey",
-		Text:    fmt.Sprintf("Χαῖρε, %s,\n\n%s\n\nReset your password: %s\n\n%s\n", firstName(u.Name), intro, link, outro),
-		HTML:    emailLayout("Reset your password", intro, "Choose a new password", link, outro),
-	})
+	s.sendCopy(u, lang, resetCopy, s.cfg.PublicURL+"/reset-password?token="+token)
 	return nil
 }

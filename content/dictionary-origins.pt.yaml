@@ -1,0 +1,495 @@
+# Origens das palavras para o dicionário, em português.
+#
+# Mesmas chaves (palavras-cabeça) que dictionary-origins.yaml.
+#   origin:  de onde a palavra vem (curto, em português simples)
+#   derived: palavras portuguesas que vêm dela
+#
+# Revise antes da publicação, como a versão em inglês.
+
+# ---- nomes ----
+"Ὀδυσσεύς":
+  origin: Incerta, provavelmente anterior ao grego. Homero a liga a ὀδύσσομαι “irritar-se com, odiar” (Odisseia 19.407). A forma latina Ulixes deu o português “Ulisses”.
+  derived: [odisseia, Ulisses]
+"Κύκλωψ":
+  origin: κύκλος “círculo, roda” + ὤψ “olho, rosto”, ou seja, “olho redondo”.
+  derived: [ciclope, ciclópico, ciclo, bicicleta, óptica]
+"Πολύφημος":
+  origin: πολύς “muito” + φήμη “fala, rumor, fama”, ou seja, “muito falado, famoso” (ou “de muitas vozes”).
+  derived: [polifonia, fama]
+"Ζεύς":
+  origin: Do protoindo-europeu *dyēus “céu, luz do dia” (genitivo Διός). Aparentado ao latim Iuppiter (“pai do céu”) e diēs “dia”, de onde vem o português “dia”.
+  derived: [Júpiter, jovial]
+"Ἀθηνᾶ":
+  origin: Desconhecida, provavelmente anterior ao grego. Muito ligada à cidade de Ἀθῆναι, Atenas.
+  derived: [Atenas, ateneu]
+"Ποσειδῶν":
+  origin: Incerta. Muitas vezes explicada como πόσις “senhor, marido” + Δᾶ, uma palavra antiga para terra, ou seja, “marido da terra”. Já aparece em micênico como po-se-da-o.
+  derived: [Posêidon]
+"Τροία":
+  origin: Nome derivado do lendário rei Tros (Τρώς).
+  derived: [troiano]
+"Ἰθάκη":
+  origin: Desconhecida; um antigo nome de lugar anterior ao grego.
+  derived: [Ítaca]
+"Πηνελόπη":
+  origin: Incerta. Autores antigos a ligavam a πηνέλοψ, um tipo de pato; outros a πήνη “fio no carretel”, bem a propósito para a tecelã.
+  derived: [Penélope]
+"Τηλέμαχος":
+  origin: τῆλε “longe” + μάχη “batalha”, ou seja, “que luta longe”, provavelmente uma alusão ao pai em Troia.
+  derived: [telefone, telescópio, televisão]
+"Κίρκη":
+  origin: Possivelmente de κίρκος “falcão”, palavra que também significava “anel”.
+  derived: [Circe]
+"Καλυψώ":
+  origin: De καλύπτω “cobrir, esconder”, ou seja, “a que esconde”.
+  derived: [apocalipse, eucalipto]
+"Ναυσικάα":
+  origin: A primeira parte é ναῦς “navio”; a segunda é discutida.
+  derived: [náutico]
+"Αἴολος":
+  origin: De αἰόλος “ágil, cambiante, multicolorido”, bem a propósito para o guardião dos ventos.
+  derived: [eólico, eólio]
+"Σειρῆνες":
+  origin: Incerta. Às vezes ligada a σειρά “corda”, como se fossem “as que prendem”.
+  derived: [sereia, sirene]
+"Σκύλλα":
+  origin: Muitas vezes ligada a σκύλαξ “filhote de cachorro”; Homero diz que a voz dela soa como a de um cãozinho.
+  derived: [“entre Cila e Caríbdis”]
+"Χάρυβδις":
+  origin: Desconhecida, provavelmente anterior ao grego.
+  derived: [“entre Cila e Caríbdis”]
+"Ὅμηρος":
+  origin: Como substantivo comum, ὅμηρος significa “refém, garantia”. Como o poeta recebeu esse nome é discutido.
+  derived: [homérico]
+"Ἀχαιοί":
+  origin: Um dos nomes que Homero dá aos gregos, ao lado de dânaos e argivos. Textos hititas provavelmente os chamam de Ahhiyawa.
+  derived: [aqueu]
+
+# ---- verbos ----
+"ἄγω":
+  origin: Protoindo-europeu *h₂eǵ- “conduzir”; mesma raiz do latim agō “conduzir, fazer”, de onde vem o português “agir”.
+  derived: [pedagogo, sinagoga, demagogo, agente]
+"βλέπω":
+  origin: Incerta; sem parentes seguros fora do grego. Ainda é a palavra comum para “ver” no grego moderno.
+  derived: [ablepsia]
+"ἔχω":
+  origin: Protoindo-europeu *seǵʰ- “segurar”. O s perdido aparece como o espírito áspero do futuro ἕξω.
+  derived: [época, esquema, héctico]
+"εὑρίσκω":
+  origin: Raiz εὑρ-. O perfeito εὕρηκα “encontrei!” é o que Arquimedes teria gritado.
+  derived: [eureca, heurística]
+"ἐσθίω":
+  origin: Protoindo-europeu *h₁ed- “comer”, mesma raiz do latim edō (de onde vem “comestível”, por comedere). O aoristo ἔφαγον dá as palavras com -fag-.
+  derived: [esôfago, sarcófago]
+"πίνω":
+  origin: Protoindo-europeu *peh₃- “beber”. A raiz πο- aparece em συμπόσιον “beber juntos”; o latim potio deu “poção”.
+  derived: [simpósio, poção, potável]
+"φέρω":
+  origin: Protoindo-europeu *bʰer- “carregar”, mesma raiz do latim ferō, de onde vêm “transferir” e “oferecer”.
+  derived: [metáfora, euforia, fósforo, Cristóvão]
+"χαίρω":
+  origin: Ligada a χάρις “graça, favor”. O imperativo χαῖρε é a saudação grega do dia a dia.
+  derived: [carisma, Eucaristia]
+"εἰμί":
+  origin: Protoindo-europeu *h₁es- “ser”, mesma raiz do latim est, de onde vem o português “é”. O particípio ὤν, ὄντος dá “onto-”.
+  derived: [ontologia]
+"ἀκούω":
+  origin: Ligada a ἀκοή “audição”.
+  derived: [acústico, acústica]
+"λέγω":
+  origin: Protoindo-europeu *leǵ- “juntar, escolher”; latim legō “juntar, ler”, de onde vem “ler”. Ligada a λόγος “palavra, razão” e λέξις “fala”.
+  derived: [lógica, diálogo, léxico, -logia]
+"μένω":
+  origin: Protoindo-europeu *men- “ficar”; latim maneō, de onde vêm “permanecer” e “mansão”.
+  derived: [permanecer, permanente]
+"σπεύδω":
+  origin: Ligada a σπουδή “pressa, empenho, seriedade”.
+  derived: []
+"κελεύω":
+  origin: Ligada a κέλομαι “incitar, ordenar”.
+  derived: []
+"εἰσβαίνω":
+  origin: εἰς “para dentro” + βαίνω “pisar, ir”. βαίνω vem do protoindo-europeu *gʷem-, mesma raiz do latim veniō, de onde vem “vir”.
+  derived: [base, acrobata]
+"ἐκβαίνω":
+  origin: ἐκ “para fora de” + βαίνω “pisar, ir”.
+  derived: [base]
+"φράττω":
+  origin: Raiz φραγ-, como em φραγμός “cerca”.
+  derived: [diafragma]
+"ὁράω":
+  origin: Protoindo-europeu *wer- “vigiar”, mesma raiz do germânico que deu “guardar”. O substantivo ὅραμα significa “visão, espetáculo”.
+  derived: [panorama]
+"ποιέω":
+  origin: Raiz ποιε- “fazer”; ποίημα “coisa feita”, ποιητής “quem faz, poeta”.
+  derived: [poema, poeta, onomatopeia]
+"φιλέω":
+  origin: De φίλος “querido, amigo”.
+  derived: [filosofia, filantropia, Filadélfia, bibliófilo]
+"καλέω":
+  origin: Protoindo-europeu *kelh₁- “chamar”. ἐκκλησία, “os chamados para fora”, é uma assembleia e, no Novo Testamento, a igreja.
+  derived: [igreja, eclesiástico, Paráclito]
+"σκοπέω":
+  origin: Raiz σκεπ-/σκοπ- “olhar”; σκοπός “vigia, alvo”, ἐπίσκοπος “supervisor”.
+  derived: [telescópio, microscópio, escopo, cético, bispo]
+"τιμάω":
+  origin: De τιμή “honra, valor, preço”.
+  derived: [Timóteo, timocracia]
+"νικάω":
+  origin: De νίκη “vitória”.
+  derived: [Nice, Nicolau, Niceia]
+"ἐρωτάω":
+  origin: Ligada a ἔρομαι “perguntar”. Não tem relação com ἔρως “amor”, apesar da aparência.
+  derived: [erotemático]
+"βοάω":
+  origin: De βοή “grito”, provavelmente imitando o som.
+  derived: []
+"γελάω":
+  origin: De γέλως “riso”.
+  derived: [gelotologia]
+"λαμβάνω":
+  origin: Raiz λαβ-/ληβ-; λῆμμα “algo tomado”, συλλαβή “o que se toma junto”, ἐπίληψις “um ataque”.
+  derived: [lema, dilema, sílaba, epilepsia]
+"κλαίω":
+  origin: Raiz κλαF- (com a letra perdida digama).
+  derived: []
+"ἔρχομαι":
+  origin: Os outros tempos vêm de raízes diferentes (aoristo ἦλθον). A raiz ἐλυθ- dá προσήλυτος “quem veio para o outro lado”.
+  derived: [prosélito]
+"δέχομαι":
+  origin: Protoindo-europeu *deḱ- “tomar, aceitar”. συνεκδοχή é “entender uma coisa junto com outra”.
+  derived: [sinédoque]
+"μάχομαι":
+  origin: De μάχη “batalha”.
+  derived: [Telêmaco, Andrômaca, logomaquia]
+"πορεύομαι":
+  origin: De πόρος “passagem, caminho”; protoindo-europeu *per- “atravessar”, mesma raiz do latim porta e portus, de onde vêm “porta” e “porto”. ἔμπορος é um viajante ou comerciante.
+  derived: [poro, empório]
+"ἥδομαι":
+  origin: Ligada a ἡδύς “doce” e ἡδονή “prazer”; protoindo-europeu *sweh₂d-, mesma raiz do latim suavis, de onde vem “suave”.
+  derived: [hedonismo]
+"φοβέομαι":
+  origin: De φόβος, que em Homero significa “pânico, fuga” e depois “medo”.
+  derived: [fobia, claustrofobia]
+"γίγνομαι":
+  origin: Protoindo-europeu *ǵenh₁- “nascer, gerar”; latim gignō e genus, de onde vêm “gênero” e “gerar”. γένεσις significa “origem, nascimento”.
+  derived: [gênese, genealogia, gene]
+"βούλομαι":
+  origin: Ligada a βουλή “plano, vontade, conselho”. O conselho de Atenas era a Βουλή.
+  derived: [abulia]
+"παρασκευάζομαι":
+  origin: παρά “ao lado” + σκευάζω “equipar” (σκεῦος “equipamento, vaso”). παρασκευή, “dia da preparação”, é a véspera do sábado nos Evangelhos (Marcos 15:42) e ainda é a palavra grega para sexta-feira.
+  derived: []
+"καθεύδω":
+  origin: κατά “para baixo” + εὕδω “dormir”.
+  derived: []
+"βλάπτω":
+  origin: Incerta. Talvez seja a primeira parte de βλασφημία “falar mal”, mas isso é discutido.
+  derived: [blasfêmia (talvez)]
+"ἐμβάλλω":
+  origin: ἐν “em” + βάλλω “atirar”. ἔμβλημα é “algo inserido”; διάβολος, de διαβάλλω, é um caluniador.
+  derived: [emblema, símbolo, problema, balística, diabo]
+"θερμαίνω":
+  origin: De θερμός “quente”.
+  derived: [térmico, termômetro, garrafa térmica]
+"καθίζω":
+  origin: κατά “para baixo” + ἵζω “sentar”; protoindo-europeu *sed-, mesma raiz do latim sedeo, de onde vêm “sede” e “sessão”. καθέδρα é um assento.
+  derived: [catedral, cátedra]
+"ἐξάγω":
+  origin: ἐκ “para fora de” + ἄγω “conduzir”.
+  derived: []
+"ψηλαφάω":
+  origin: Incerta. No Novo Testamento, “para ver se, tateando, o pudessem achar” (Atos 17:27), “apalpai-me e vede” (Lucas 24:39).
+  derived: []
+"κρύπτω":
+  origin: Raiz κρυφ-/κρυβ-; κρυπτός “escondido”.
+  derived: [cripta, críptico, criptografia, Apócrifos]
+"κολάζω":
+  origin: De κόλος “cortado, aparado”, ou seja, primeiro “podar, conter” e depois “castigar”. Compare κόλασις (Mateus 25:46).
+  derived: []
+
+# ---- substantivos ----
+"ἄνθρωπος":
+  origin: Incerta. Autores antigos propuseram explicações fantasiosas; ninguém sabe ao certo.
+  derived: [antropologia, filantropia, misantropo]
+"ἑταῖρος":
+  origin: Provavelmente ligada a ἔτης “parente, membro do clã”.
+  derived: [hetera]
+"λίθος":
+  origin: Desconhecida.
+  derived: [monólito, litografia, Neolítico]
+"οἶνος":
+  origin: Originalmente ϝοῖνος (com digama), aparentada ao latim vīnum, de onde vem “vinho”; provavelmente emprestada de uma língua mediterrânea.
+  derived: [enologia, enófilo]
+"τυρός":
+  origin: Incerta. βούτυρον “queijo de vaca” passou pelo latim butyrum e deu “butírico”.
+  derived: [butírico]
+"ἄντρον":
+  origin: Incerta.
+  derived: [antro]
+"δῶρον":
+  origin: Da raiz de δίδωμι “dar”; protoindo-europeu *deh₃-, como no latim dōnum, de onde vêm “dom” e “doar”.
+  derived: [Doroteia, Teodoro]
+"πλοῖον":
+  origin: De πλέω “navegar”; protoindo-europeu *plew- “flutuar, fluir”, mesma raiz do latim pluvia, de onde vem “chuva”.
+  derived: []
+"πρόβατον":
+  origin: πρό “para a frente” + a raiz de βαίνω “pisar”, ou seja, “o animal que anda para a frente”, gado em movimento. João 5:2 menciona a Porta das Ovelhas (ἡ προβατική).
+  derived: [probática]
+"θεός":
+  origin: Discutida. Não tem parentesco com o latim deus, apesar da semelhança.
+  derived: [teologia, ateu, entusiasmo, Teodoro]
+"ξένος":
+  origin: Incerta. ξενία, o vínculo entre hóspede e anfitrião, é o que o Ciclope viola.
+  derived: [xenofobia, xenônio]
+"φίλος":
+  origin: Incerta.
+  derived: [filosofia, filantropia, bibliófilo]
+"ἀγρός":
+  origin: Protoindo-europeu *h₂éǵros “campo”; latim ager, de onde vem “agrário”.
+  derived: [agronomia, agricultura, agrário]
+"οἶκος":
+  origin: Originalmente ϝοῖκος; protoindo-europeu *weyḱ- “povoado”, como no latim vīcus, de onde vem “vizinho”. οἰκονομία é a administração da casa; οἰκουμένη é o mundo habitado.
+  derived: [economia, ecologia, ecumênico]
+"ἡμέρα":
+  origin: Incerta. ἐφήμερος significa “que dura um dia”.
+  derived: [efêmero]
+"ἑσπέρα":
+  origin: Protoindo-europeu *wesperos “tarde”, mesma raiz do latim vesper, de onde vem “véspera”.
+  derived: [véspera, vésperas, Hespérides]
+"θύρα":
+  origin: Protoindo-europeu *dʰwer-, mesma raiz do latim forēs “porta”, de onde vem “fora”. θυρεός, um escudo em forma de porta, deu “tireoide”.
+  derived: [tireoide]
+"χώρα":
+  origin: Incerta. ἀναχωρέω “retirar-se (para o campo)” dá ἀναχωρητής, um eremita.
+  derived: [anacoreta]
+"γῆ":
+  origin: Incerta. γεωργός “quem trabalha a terra” é um agricultor.
+  derived: [geografia, geologia, geometria, Jorge]
+"φωνή":
+  origin: Da raiz φα-/φη- “falar, dizer”.
+  derived: [fone, telefone, sinfonia, fonética]
+"νῆσος":
+  origin: Incerta. Πελοπόννησος é “a ilha de Pélops”.
+  derived: [Peloponeso, Polinésia, Indonésia]
+"ναύτης":
+  origin: De ναῦς “navio”.
+  derived: [náutico, astronauta, argonauta]
+"μοχλός":
+  origin: Incerta; qualquer barra ou alavanca.
+  derived: []
+"ἀνήρ":
+  origin: Protoindo-europeu *h₂nḗr “homem”. Ἀνδρέας significa “viril”.
+  derived: [androide, poliandria, André]
+"πατήρ":
+  origin: Protoindo-europeu *ph₂tḗr, mesma raiz do latim pater, de onde vem “pai”.
+  derived: [patriarca, pátria, patronímico]
+"μήτηρ":
+  origin: Protoindo-europeu *méh₂tēr, mesma raiz do latim māter, de onde vem “mãe”. μητρόπολις é uma cidade-mãe.
+  derived: [metrópole]
+"παῖς":
+  origin: Incerta. παιδεία é educação; παιδαγωγός era o escravo que levava o menino à escola.
+  derived: [pediatria, pedagogo, enciclopédia]
+"νύξ":
+  origin: Protoindo-europeu *nókʷts, mesma raiz do latim nox, de onde vem “noite”.
+  derived: [nictofobia]
+"ὄνομα":
+  origin: Protoindo-europeu *h₁nómn̥, mesma raiz do latim nōmen, de onde vem “nome”.
+  derived: [onomatopeia, anônimo, sinônimo, pseudônimo]
+"πῦρ":
+  origin: Protoindo-europeu *péh₂wr̥, mesma raiz do inglês “fire” e do alemão “Feuer”.
+  derived: [pira, piromaníaco, pirotecnia]
+"χείρ":
+  origin: Incerta. χειρουργία, “trabalho manual”, deu “cirurgia”.
+  derived: [cirurgia, quiroprata]
+"ναῦς":
+  origin: Protoindo-europeu *neh₂us “barco”; latim nāvis, de onde vêm “nave” e “navio”. ναυσία, enjoo do mar, deu “náusea”.
+  derived: [náutico, náusea, nave]
+"ὀφθαλμός":
+  origin: Formada sobre a raiz ὀπ- “ver”, como em ὤψ “olho” e ὄψομαι “verei”.
+  derived: [oftalmologia]
+"κριός":
+  origin: Incerta.
+  derived: []
+
+# ---- adjetivos ----
+"μέγας":
+  origin: Protoindo-europeu *meǵh₂- “grande”, mesma raiz do latim magnus, de onde vem “magno”.
+  derived: [megafone, megálito, megalomania]
+"ἰσχυρός":
+  origin: De ἰσχύς “força”.
+  derived: []
+"κακός":
+  origin: Incerta.
+  derived: [cacofonia]
+"καλός":
+  origin: Incerta. καλλιγραφία é a bela escrita; um caleidoscópio mostra “belas formas”.
+  derived: [caligrafia, caleidoscópio]
+"ἀγαθός":
+  origin: Incerta.
+  derived: [Ágata]
+"σοφός":
+  origin: Incerta. σοφία é a sabedoria.
+  derived: [filosofia, sofisticado, Sofia]
+"μικρός":
+  origin: Incerta; forma mais antiga σμικρός.
+  derived: [microscópio, micróbio, micro-]
+"πολύς":
+  origin: Protoindo-europeu *pelh₁- “encher”, mesma raiz do latim plūs, de onde vem “plural” (e “pleno”).
+  derived: [polígono, politeísmo, poli-]
+"μακρός":
+  origin: Protoindo-europeu *meh₂ḱ- “longo, magro”; latim macer, de onde vem “magro”.
+  derived: [macro-, mácron, macrobiótico]
+"ἄλλος":
+  origin: Protoindo-europeu *h₂élyos “outro”, mesma raiz do latim alius, de onde vem “alheio”.
+  derived: [alegoria, alergia]
+"τυφλός":
+  origin: Provavelmente ligada a τῦφος “fumaça, névoa”, ou seja, “enevoado”.
+  derived: [tiflologia]
+
+# ---- pronomes ----
+"ἐγώ":
+  origin: Protoindo-europeu *eǵ-, mesma raiz do latim ego, de onde vem o português “eu”.
+  derived: [ego, egoísmo]
+"σύ":
+  origin: Protoindo-europeu *tú, mesma raiz do latim tū, de onde vem o português “tu”.
+  derived: []
+"ἡμεῖς":
+  origin: Herdado dos pronomes plurais do protoindo-europeu.
+  derived: []
+"ὑμεῖς":
+  origin: Herdado dos pronomes plurais do protoindo-europeu.
+  derived: []
+"τίς":
+  origin: Protoindo-europeu *kʷis “quem?”, mesma raiz do latim quis, de onde vem “quem”.
+  derived: []
+"τις":
+  origin: O parceiro sem acento (enclítico) de τίς “quem?”.
+  derived: []
+"αὐτός":
+  origin: Incerta. αὐτοψία é “ver com os próprios olhos”.
+  derived: [autógrafo, automático, autonomia, autópsia]
+"οὐδείς":
+  origin: οὐδέ “nem mesmo” + εἷς “um”, ou seja, “nem um sequer”.
+  derived: []
+"ἐμαυτόν":
+  origin: ἐμέ “me” + αὐτόν “mesmo”; da mesma forma σε-αυτόν e ἑ-αυτόν.
+  derived: []
+
+# ---- números ----
+"δύο":
+  origin: Protoindo-europeu *dwóh₁, mesma raiz do latim duo, de onde vem “dois”.
+  derived: [díade, dueto]
+"εἷς":
+  origin: Protoindo-europeu *sem- “um”, mesma raiz do latim semel “uma vez”. ὑφ’ ἕν “sob um” deu “hífen”.
+  derived: [hífen, henoteísmo]
+"τρεῖς":
+  origin: Protoindo-europeu *tréyes, mesma raiz do latim trēs, de onde vem “três”.
+  derived: [tripé, trilogia]
+"τέτταρες":
+  origin: Protoindo-europeu *kʷetwóres, mesma raiz do latim quattuor, de onde vem “quatro”.
+  derived: [tetraedro, tetrarca, Tetragrama]
+"πέντε":
+  origin: Protoindo-europeu *pénkʷe, mesma raiz do latim quinque, de onde vem “cinco”. πεντηκοστή é “o quinquagésimo (dia)”.
+  derived: [pentágono, Pentateuco, Pentecostes]
+"ἕξ":
+  origin: Protoindo-europeu *swéḱs, mesma raiz do latim sex, de onde vem “seis”. A métrica de Homero é o hexâmetro, de seis pés.
+  derived: [hexágono, hexâmetro]
+"ἑπτά":
+  origin: Protoindo-europeu *septḿ̥, mesma raiz do latim septem, de onde vem “sete”.
+  derived: [heptágono, heptatlo]
+"ὀκτώ":
+  origin: Protoindo-europeu *oḱtṓw, mesma raiz do latim octō, de onde vem “oito”.
+  derived: [octógono, octaedro, octópode]
+"ἐννέα":
+  origin: Protoindo-europeu *h₁néwn̥, mesma raiz do latim novem, de onde vem “nove”.
+  derived: [enéade]
+"δέκα":
+  origin: Protoindo-europeu *déḱm̥, mesma raiz do latim decem, de onde vem “dez”. δεκάλογος são os Dez Mandamentos.
+  derived: [década, Decálogo, decatlo]
+
+# ---- preposições, advérbios, partículas ----
+"εἰς":
+  origin: De uma forma mais antiga ἐνς, variante de ἐν.
+  derived: [eisegese]
+"ἐκ":
+  origin: Protoindo-europeu *h₁eǵʰs “para fora”; latim ex.
+  derived: [êxodo, exegese, eclipse, êxtase]
+"ἐν":
+  origin: Protoindo-europeu *h₁en, mesma raiz do latim in, de onde vem “em”.
+  derived: [energia, entusiasmo, enciclopédia]
+"πρός":
+  origin: Herdada; compare o sânscrito práti “em direção a”.
+  derived: [prótese, prosélito, prosódia]
+"ἀπό":
+  origin: Protoindo-europeu *h₂epo, mesma raiz do latim ab. ἀπόστολος é “o enviado”.
+  derived: [apóstolo, apologia, apocalipse]
+"σύν":
+  origin: Incerta. Vira συμ-, συλ-, συγ- antes de algumas consoantes.
+  derived: [sinagoga, síntese, sinônimo, simpatia, sílaba]
+"ὑπό":
+  origin: Protoindo-europeu *(s)upo “debaixo”; latim sub, de onde vem “sob”. ὑποκριτής é um ator, quem responde de dentro de uma máscara.
+  derived: [hipótese, hipodérmico, hipócrita]
+"ἐπί":
+  origin: Protoindo-europeu *h₁epi “sobre, junto a”.
+  derived: [epidemia, epílogo, epitáfio, Epifania, episcopal]
+"ἐνθάδε":
+  origin: ἔνθα “lá, aqui” + o sufixo -δε “em direção a”.
+  derived: []
+"ἐκεῖ":
+  origin: Ligada ao demonstrativo ἐκεῖνος “aquele”.
+  derived: []
+"ἔνδον":
+  origin: De ἐν “em”.
+  derived: [endoscópio, endo-]
+"ἔξω":
+  origin: De ἐξ “para fora de”. ἐξωτικός significa “estrangeiro”.
+  derived: [exótico, exoesqueleto]
+"πάλιν":
+  origin: Incerta. παλίνδρομος é “que corre de volta”.
+  derived: [palíndromo, palimpsesto]
+"πρῶτον":
+  origin: De πρό “antes”.
+  derived: [protótipo, protagonista, protocolo, próton]
+"ὕστατον":
+  origin: Superlativo de ὕστερος “posterior”. A figura de linguagem ὕστερον πρότερον põe primeiro o que vem depois.
+  derived: [hysteron proteron]
+"εὐθύς":
+  origin: Originalmente o adjetivo “reto, direto”. O Evangelho de Marcos usa εὐθύς mais de quarenta vezes.
+  derived: []
+"οὕτως":
+  origin: Advérbio de οὗτος “este”.
+  derived: []
+"καλῶς":
+  origin: Advérbio de καλός “belo, bom”.
+  derived: []
+"ἔπειτα":
+  origin: ἐπί + εἶτα “depois”.
+  derived: []
+"ἔτι":
+  origin: Protoindo-europeu *eti “além, além disso”, mesma raiz do latim et, de onde vem “e”.
+  derived: []
+"μή":
+  origin: Protoindo-europeu *meh₁, a negação do “não faça!”; sânscrito mā.
+  derived: []
+"οὐ":
+  origin: Incerta.
+  derived: []
+"ὦ":
+  origin: Uma interjeição, usada para chamar alguém.
+  derived: []
+"καί":
+  origin: Incerta.
+  derived: []
+"δέ":
+  origin: Uma partícula antiga, ligada ao -δε de ἐνθάδε.
+  derived: []
+"ἀλλά":
+  origin: De ἄλλα, o neutro plural de ἄλλος “outro”, ou seja, “de outro modo”.
+  derived: []
+"γάρ":
+  origin: Das partículas γε + ἄρα.
+  derived: []
+"οὖν":
+  origin: Incerta.
+  derived: []

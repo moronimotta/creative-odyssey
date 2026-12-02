@@ -1,0 +1,686 @@
+{
+  "n": 6,
+  "heading": "\"Ninguém\" (Οὖτις)",
+  "vocab": [
+    {
+      "gr": "ὁ ἀνήρ, ἀνδρός",
+      "en": "homem (do sexo masculino), marido",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l6-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ πατήρ, πατρός",
+      "en": "pai",
+      "pos": "n",
+      "gender": "m",
+      "note": "vocativo πάτερ",
+      "id": "m1-l6-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ μήτηρ, μητρός",
+      "en": "mãe",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l6-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ / ἡ παῖς, παιδός",
+      "en": "criança, menino, menina; escravo",
+      "pos": "n",
+      "gender": "m/f",
+      "id": "m1-l6-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ νύξ, νυκτός",
+      "en": "noite",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l6-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τὸ ὄνομα, ὀνόματος",
+      "en": "nome",
+      "pos": "n",
+      "gender": "n",
+      "id": "m1-l6-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τὸ πῦρ, πυρός",
+      "en": "fogo",
+      "pos": "n",
+      "gender": "n",
+      "id": "m1-l6-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ χείρ, χειρός",
+      "en": "mão",
+      "pos": "n",
+      "gender": "f",
+      "id": "m1-l6-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἡ ναῦς, νεώς",
+      "en": "navio",
+      "pos": "n",
+      "gender": "f",
+      "note": "irregular; compare com τὸ πλοῖον",
+      "id": "m1-l6-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ Κύκλωψ, Κύκλωπος",
+      "en": "o Ciclope",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l6-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ Ὀδυσσεύς, Ὀδυσσέως",
+      "en": "Odisseu",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l6-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ Ποσειδῶν, Ποσειδῶνος",
+      "en": "Posêidon",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l6-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὁ ὀφθαλμός, -οῦ",
+      "en": "olho",
+      "pos": "n",
+      "gender": "m",
+      "id": "m1-l6-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "βλάπτει",
+      "lemma": "βλάπτω",
+      "en": "prejudica, machuca",
+      "pos": "v",
+      "id": "m1-l6-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐμβάλλει",
+      "lemma": "ἐμβάλλω",
+      "en": "atira dentro, enfia",
+      "pos": "v",
+      "id": "m1-l6-v14",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "θερμαίνει",
+      "lemma": "θερμαίνω",
+      "en": "aquece, esquenta",
+      "pos": "v",
+      "id": "m1-l6-v15",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τίς, τί",
+      "en": "quem? o quê? (adjetivo: qual? que?). τί também = por quê?",
+      "pos": "pron",
+      "id": "m1-l6-v16",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τις, τι",
+      "en": "alguém, algo; um certo (enclítico)",
+      "pos": "pron",
+      "id": "m1-l6-v17",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "οὐδείς, οὐδεμία, οὐδέν",
+      "en": "ninguém, nada; nenhum (adjetivo)",
+      "pos": "pron",
+      "id": "m1-l6-v18",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐμαυτόν, σεαυτόν, ἑαυτόν",
+      "en": "a mim mesmo, a ti mesmo, a si mesmo",
+      "pos": "pron",
+      "id": "m1-l6-v19",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "πρῶτον",
+      "en": "primeiro",
+      "pos": "adv",
+      "id": "m1-l6-v20",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ὕστατον",
+      "en": "por último",
+      "pos": "adv",
+      "id": "m1-l6-v21",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "εὐθύς",
+      "en": "imediatamente, logo",
+      "pos": "adv",
+      "id": "m1-l6-v22",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "οὕτως",
+      "en": "assim, deste modo, tão",
+      "pos": "adv",
+      "id": "m1-l6-v23",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Οὖτις",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ὁ Κύκλωψ ἔτι πίνει καὶ ἥδεται.",
+        "en": "O Ciclope ainda está bebendo e gostando."
+      },
+      {
+        "n": 2,
+        "gr": "ὁ Κύκλωψ τὸν ξένον ἐρωτᾷ· «τί ὄνομα ἔχεις, ὦ ξένε;»",
+        "en": "O Ciclope pergunta ao estrangeiro: “Que nome você tem, estrangeiro?”"
+      },
+      {
+        "n": 3,
+        "gr": "ὁ δὲ Ὀδυσσεὺς λέγει· «Οὖτις ἐγώ εἰμι· ἡ μήτηρ καὶ ὁ πατὴρ Οὖτιν καλοῦσιν ἐμέ.»",
+        "en": "Odisseu diz: “Eu sou Ninguém. Minha mãe e meu pai me chamam de Ninguém.”"
+      },
+      {
+        "n": 4,
+        "gr": "ὁ Κύκλωψ· «τοὺς ἄλλους ἑταίρους πρῶτον ἐσθίω, τὸν δὲ Οὖτιν ὕστατον.»",
+        "en": "O Ciclope: “Vou comer primeiro os outros companheiros, e Ninguém por último.”"
+      },
+      {
+        "n": 5,
+        "gr": "εὐθὺς δὲ καθεύδει.",
+        "en": "Imediatamente ele dorme."
+      },
+      {
+        "n": 6,
+        "gr": "ὁ Ὀδυσσεὺς καὶ οἱ ἑταῖροι τὸν μοχλὸν ἐν τῷ πυρὶ θερμαίνουσιν.",
+        "en": "Odisseu e os companheiros aquecem a estaca no fogo."
+      },
+      {
+        "n": 7,
+        "gr": "ἔπειτα εἰς τὸν ὀφθαλμὸν τοῦ Κύκλωπος ἐμβάλλουσιν αὐτόν.",
+        "en": "Depois eles a cravam no olho do Ciclope."
+      },
+      {
+        "n": 8,
+        "gr": "ὁ Κύκλωψ μέγα βοᾷ· «ὦ φίλοι, Οὖτίς με βλάπτει!»",
+        "en": "O Ciclope grita bem alto: “Amigos, Ninguém está me machucando!”",
+        "gloss": {
+          "μέγα": "bem alto (acusativo neutro usado como advérbio)"
+        }
+      },
+      {
+        "n": 9,
+        "gr": "οἱ ἄλλοι Κύκλωπες ἀκούουσι καὶ λέγουσιν· «τί βοᾷς, ὦ φίλε; οὐδείς σε βλάπτει.»",
+        "en": "Os outros Ciclopes ouvem e dizem: “Por que você está gritando, amigo? Ninguém está machucando você.”"
+      },
+      {
+        "n": 10,
+        "gr": "οὕτως οὐδὲν ποιοῦσιν· ὁ δὲ Ὀδυσσεὺς γελᾷ.",
+        "en": "Então eles não fazem nada, mas Odisseu ri."
+      }
+    ]
+  },
+  "word_study": {
+    "items": [
+      {
+        "word": "patriarca / paterno",
+        "parts": "πατήρ",
+        "a": "chefe da família; paternal"
+      },
+      {
+        "word": "androide",
+        "parts": "ἀνήρ (radical ἀνδρ-) + -ειδής ('com aparência de')",
+        "a": "um robô com forma humana"
+      },
+      {
+        "word": "pira / pirotecnia",
+        "parts": "πῦρ",
+        "a": "uma fogueira; habilidade com o fogo"
+      },
+      {
+        "word": "anônimo / sinônimo",
+        "parts": "ὄνομα com ἀν- ('sem') / σύν ('junto')",
+        "a": "sem nome; mesmo nome (significado)"
+      },
+      {
+        "word": "pedagogo",
+        "parts": "παῖς (radical παιδ-) + ἄγω ('conduzir')",
+        "a": "quem conduz a criança; um professor"
+      },
+      {
+        "word": "náutico",
+        "parts": "ναῦς",
+        "a": "relativo a navios"
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l6-noun-aner",
+      "kind": "noun",
+      "lemma": "ἀνήρ",
+      "gender": "m",
+      "stem": "ἀνδρ-",
+      "cells": {
+        "nom_sg": "ὁ ἀνήρ",
+        "gen_sg": "τοῦ ἀνδρός",
+        "dat_sg": "τῷ ἀνδρί",
+        "acc_sg": "τὸν ἄνδρα",
+        "nom_pl": "οἱ ἄνδρες",
+        "gen_pl": "τῶν ἀνδρῶν",
+        "dat_pl": "τοῖς ἀνδράσι(ν)",
+        "acc_pl": "τοὺς ἄνδρας"
+      }
+    },
+    {
+      "id": "m1l6-noun-nyx",
+      "kind": "noun",
+      "lemma": "νύξ",
+      "gender": "f",
+      "stem": "νυκτ-",
+      "cells": {
+        "nom_sg": "ἡ νύξ",
+        "gen_sg": "τῆς νυκτός",
+        "dat_sg": "τῇ νυκτί",
+        "acc_sg": "τὴν νύκτα",
+        "nom_pl": "αἱ νύκτες",
+        "gen_pl": "τῶν νυκτῶν",
+        "dat_pl": "ταῖς νυξί(ν)",
+        "acc_pl": "τὰς νύκτας"
+      }
+    },
+    {
+      "id": "m1l6-noun-pais",
+      "kind": "noun",
+      "lemma": "παῖς",
+      "gender": "m",
+      "stem": "παιδ-",
+      "cells": {
+        "nom_sg": "ὁ παῖς",
+        "gen_sg": "τοῦ παιδός",
+        "dat_sg": "τῷ παιδί",
+        "acc_sg": "τὸν παῖδα",
+        "nom_pl": "οἱ παῖδες",
+        "gen_pl": "τῶν παίδων",
+        "dat_pl": "τοῖς παισί(ν)",
+        "acc_pl": "τοὺς παῖδας"
+      }
+    },
+    {
+      "id": "m1l6-noun-kyklops",
+      "kind": "noun",
+      "lemma": "Κύκλωψ",
+      "gender": "m",
+      "stem": "Κυκλωπ-",
+      "cells": {
+        "nom_sg": "ὁ Κύκλωψ",
+        "gen_sg": "τοῦ Κύκλωπος",
+        "dat_sg": "τῷ Κύκλωπι",
+        "acc_sg": "τὸν Κύκλωπα",
+        "nom_pl": "οἱ Κύκλωπες",
+        "gen_pl": "τῶν Κυκλώπων",
+        "dat_pl": "τοῖς Κύκλωψι(ν)",
+        "acc_pl": "τοὺς Κύκλωπας"
+      }
+    },
+    {
+      "id": "m1l6-noun-onoma",
+      "kind": "noun",
+      "lemma": "ὄνομα",
+      "gender": "n",
+      "stem": "ὀνοματ-",
+      "cells": {
+        "nom_sg": "τὸ ὄνομα",
+        "gen_sg": "τοῦ ὀνόματος",
+        "dat_sg": "τῷ ὀνόματι",
+        "acc_sg": "τὸ ὄνομα",
+        "nom_pl": "τὰ ὀνόματα",
+        "gen_pl": "τῶν ὀνομάτων",
+        "dat_pl": "τοῖς ὀνόμασι(ν)",
+        "acc_pl": "τὰ ὀνόματα"
+      }
+    }
+  ],
+  "grammar_html": "<p><strong>1. Terceira declinação.</strong> Os substantivos da 3ª declinação têm radicais terminados em consoante. <strong>Descubra o radical pelo genitivo singular</strong>, tirando o -<span lang=\"grc\" class=\"greek\">ος</span> (<span lang=\"grc\" class=\"greek\">νυκτ-ός</span> → radical <strong><span lang=\"grc\" class=\"greek\">νυκτ</span>-</strong>), e depois acrescente as desinências:</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><th scope=\"row\">Nom.</th><td>(varia)</td><td>-<span lang=\"grc\" class=\"greek\">ες</span> (neutro -<span lang=\"grc\" class=\"greek\">α</span>)</td></tr><tr><th scope=\"row\">Gen.</th><td>-<span lang=\"grc\" class=\"greek\">ος</span></td><td>-<span lang=\"grc\" class=\"greek\">ων</span></td></tr><tr><th scope=\"row\">Dat.</th><td>-<span lang=\"grc\" class=\"greek\">ι</span></td><td>-<span lang=\"grc\" class=\"greek\">σι(ν)</span></td></tr><tr><th scope=\"row\">Acus.</th><td>-<span lang=\"grc\" class=\"greek\">α</span> (neutro: = nom.)</td><td>-<span lang=\"grc\" class=\"greek\">ας</span> (neutro -<span lang=\"grc\" class=\"greek\">α</span>)</td></tr></tbody></table>\n</div>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th><span lang=\"grc\" class=\"greek\">ὁ ἀνήρ</span></th><th><span lang=\"grc\" class=\"greek\">ἡ νύξ</span></th><th><span lang=\"grc\" class=\"greek\">ὁ παῖς</span></th><th><span lang=\"grc\" class=\"greek\">ὁ Κύκλωψ</span></th><th><span lang=\"grc\" class=\"greek\">τὸ ὄνομα</span></th></tr></thead><tbody><tr><th scope=\"row\">radical</th><td><span lang=\"grc\" class=\"greek\">ἀνδρ</span>-</td><td><span lang=\"grc\" class=\"greek\">νυκτ</span>-</td><td><span lang=\"grc\" class=\"greek\">παιδ</span>-</td><td><span lang=\"grc\" class=\"greek\">Κυκλωπ</span>-</td><td><span lang=\"grc\" class=\"greek\">ὀνοματ</span>-</td></tr><tr><th scope=\"row\">Nom. sg.</th><td><span lang=\"grc\" class=\"greek\">ἀνήρ</span></td><td><span lang=\"grc\" class=\"greek\">νύξ</span></td><td><span lang=\"grc\" class=\"greek\">παῖς</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωψ</span></td><td><span lang=\"grc\" class=\"greek\">ὄνομα</span></td></tr><tr><th scope=\"row\">Gen. sg.</th><td><span lang=\"grc\" class=\"greek\">ἀνδρός</span></td><td><span lang=\"grc\" class=\"greek\">νυκτός</span></td><td><span lang=\"grc\" class=\"greek\">παιδός</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωπος</span></td><td><span lang=\"grc\" class=\"greek\">ὀνόματος</span></td></tr><tr><th scope=\"row\">Dat. sg.</th><td><span lang=\"grc\" class=\"greek\">ἀνδρί</span></td><td><span lang=\"grc\" class=\"greek\">νυκτί</span></td><td><span lang=\"grc\" class=\"greek\">παιδί</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωπι</span></td><td><span lang=\"grc\" class=\"greek\">ὀνόματι</span></td></tr><tr><th scope=\"row\">Acus. sg.</th><td><span lang=\"grc\" class=\"greek\">ἄνδρα</span></td><td><span lang=\"grc\" class=\"greek\">νύκτα</span></td><td><span lang=\"grc\" class=\"greek\">παῖδα</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωπα</span></td><td><span lang=\"grc\" class=\"greek\">ὄνομα</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">ἄνδρες</span></td><td><span lang=\"grc\" class=\"greek\">νύκτες</span></td><td><span lang=\"grc\" class=\"greek\">παῖδες</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωπες</span></td><td><span lang=\"grc\" class=\"greek\">ὀνόματα</span></td></tr><tr><th scope=\"row\">Gen. pl.</th><td><span lang=\"grc\" class=\"greek\">ἀνδρῶν</span></td><td><span lang=\"grc\" class=\"greek\">νυκτῶν</span></td><td><span lang=\"grc\" class=\"greek\">παίδων</span></td><td><span lang=\"grc\" class=\"greek\">Κυκλώπων</span></td><td><span lang=\"grc\" class=\"greek\">ὀνομάτων</span></td></tr><tr><th scope=\"row\">Dat. pl.</th><td><span lang=\"grc\" class=\"greek\">ἀνδράσι(ν)</span></td><td><span lang=\"grc\" class=\"greek\">νυξί(ν)</span></td><td><span lang=\"grc\" class=\"greek\">παισί(ν)</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωψι(ν)</span></td><td><span lang=\"grc\" class=\"greek\">ὀνόμασι(ν)</span></td></tr><tr><th scope=\"row\">Acus. pl.</th><td><span lang=\"grc\" class=\"greek\">ἄνδρας</span></td><td><span lang=\"grc\" class=\"greek\">νύκτας</span></td><td><span lang=\"grc\" class=\"greek\">παῖδας</span></td><td><span lang=\"grc\" class=\"greek\">Κύκλωπας</span></td><td><span lang=\"grc\" class=\"greek\">ὀνόματα</span></td></tr></tbody></table>\n</div>\n<ul><li><strong>Mudanças de som.</strong> Uma oclusiva + <span lang=\"grc\" class=\"greek\">σ</span> forma uma letra nova: <span lang=\"grc\" class=\"greek\">κτ</span>+<span lang=\"grc\" class=\"greek\">σ</span> → <strong><span lang=\"grc\" class=\"greek\">ξ</span></strong> (<span lang=\"grc\" class=\"greek\">νυξί</span>), <span lang=\"grc\" class=\"greek\">π</span>+<span lang=\"grc\" class=\"greek\">σ</span> → <strong><span lang=\"grc\" class=\"greek\">ψ</span></strong> (<span lang=\"grc\" class=\"greek\">Κύκλωψι</span>), <span lang=\"grc\" class=\"greek\">τ</span>/<span lang=\"grc\" class=\"greek\">δ</span> antes de <span lang=\"grc\" class=\"greek\">σ</span> desaparecem (<span lang=\"grc\" class=\"greek\">παισί, ὀνόμασι</span>).</li><li><strong>Alguns substantivos para aprender como são:</strong> <span lang=\"grc\" class=\"greek\">ὁ πατήρ, πατρός, πατρί, πατέρα</span> (voc. <span lang=\"grc\" class=\"greek\">πάτερ</span>); <span lang=\"grc\" class=\"greek\">ἡ μήτηρ, μητρός, μητρί, μητέρα; ἡ χείρ, χειρός, χειρί, χεῖρα; τὸ πῦρ, πυρός, πυρί; ἡ ναῦς, νεώς, νηΐ, ναῦν</span>.</li><li><strong>Nomes em -<span lang=\"grc\" class=\"greek\">εύς</span> e -<span lang=\"grc\" class=\"greek\">ών</span>:</strong> <span lang=\"grc\" class=\"greek\">Ὀδυσσεύς, Ὀδυσσέως, Ὀδυσσεῖ, Ὀδυσσέα</span> (voc. <span lang=\"grc\" class=\"greek\">Ὀδυσσεῦ</span>); <span lang=\"grc\" class=\"greek\">Ποσειδῶν, Ποσειδῶνος, Ποσειδῶνι, Ποσειδῶνα</span> (voc. <span lang=\"grc\" class=\"greek\">Πόσειδον</span>).</li><li>Aprenda o <strong>acento</strong> com cada palavra; monossílabos como <span lang=\"grc\" class=\"greek\">παῖς</span> e <span lang=\"grc\" class=\"greek\">νύξ</span> põem o acento na desinência no genitivo e no dativo.</li></ul>\n<p><strong>2. Pronomes reflexivos</strong> remetem ao sujeito: <strong><span lang=\"grc\" class=\"greek\">ἐμαυτόν</span></strong> (a mim mesmo), <strong><span lang=\"grc\" class=\"greek\">σεαυτόν</span></strong> (a ti mesmo), <strong><span lang=\"grc\" class=\"greek\">ἑαυτόν</span></strong> (a si mesmo, a si mesma); plural <strong><span lang=\"grc\" class=\"greek\">ἡμᾶς αὐτούς, ὑμᾶς αὐτούς, ἑαυτούς</span></strong>. <span lang=\"grc\" class=\"greek\">ὁ ἀνὴρ ἑαυτὸν οὐ φιλεῖ</span>. <em>O homem não ama a si mesmo.</em></p>\n<p><strong>3. <span lang=\"grc\" class=\"greek\">τίς</span> e <span lang=\"grc\" class=\"greek\">τις</span>.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Interrogativo (quem? o quê?)</th><th>Indefinido (alguém, um certo)</th></tr></thead><tbody><tr><th scope=\"row\">Nom. m./f.</th><td><span lang=\"grc\" class=\"greek\">τίς</span></td><td><span lang=\"grc\" class=\"greek\">τις</span></td></tr><tr><th scope=\"row\">Nom. n.</th><td><span lang=\"grc\" class=\"greek\">τί</span></td><td><span lang=\"grc\" class=\"greek\">τι</span></td></tr><tr><th scope=\"row\">Gen.</th><td><span lang=\"grc\" class=\"greek\">τίνος</span></td><td><span lang=\"grc\" class=\"greek\">τινός</span></td></tr><tr><th scope=\"row\">Dat.</th><td><span lang=\"grc\" class=\"greek\">τίνι</span></td><td><span lang=\"grc\" class=\"greek\">τινί</span></td></tr><tr><th scope=\"row\">Acus. m./f.</th><td><span lang=\"grc\" class=\"greek\">τίνα</span></td><td><span lang=\"grc\" class=\"greek\">τινά</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">τίνες</span></td><td><span lang=\"grc\" class=\"greek\">τινές</span></td></tr></tbody></table>\n</div>\n<p>O interrogativo <strong>sempre mantém o agudo na primeira sílaba</strong> e inicia uma pergunta: <span lang=\"grc\" class=\"greek\">τίς ἐστιν</span>; <em>Quem é?</em> O indefinido é <strong>enclítico</strong>: <span lang=\"grc\" class=\"greek\">ἄνθρωπός τις</span> <em>um certo homem</em>. <span lang=\"grc\" class=\"greek\">τί βοᾷς</span>; <em>Por que você grita?</em> (<span lang=\"grc\" class=\"greek\">τί</span> também significa <em>por quê</em>).</p>\n<p><strong>4. <span lang=\"grc\" class=\"greek\">οὐδείς, οὐδεμία, οὐδέν</span></strong> <em>ninguém, nada, nenhum</em>: m. <span lang=\"grc\" class=\"greek\">οὐδείς, οὐδενός, οὐδενί, οὐδένα</span>; f. <span lang=\"grc\" class=\"greek\">οὐδεμία, οὐδεμιᾶς, οὐδεμιᾷ, οὐδεμίαν</span>; n. <span lang=\"grc\" class=\"greek\">οὐδέν. οὐδεὶς ἄνθρωπος</span> <em>nenhum homem</em>. Para ordens e infinitivos, usa-se <span lang=\"grc\" class=\"greek\">μηδείς</span>.</p>\n<p><strong>5. Adjetivos como substantivos.</strong> Um adjetivo com artigo pode aparecer sozinho: <strong><span lang=\"grc\" class=\"greek\">οἱ ἄλλοι</span></strong> <em>os outros</em>, <strong><span lang=\"grc\" class=\"greek\">οἱ ἰσχυροί</span></strong> <em>os fortes</em>, <strong><span lang=\"grc\" class=\"greek\">τὰ καλά</span></strong> <em>as coisas belas</em>. O gênero e o número dizem o que subentender.</p>",
+  "exercises": [
+    {
+      "id": "m1l6-ex1",
+      "type": "match",
+      "generate_from": "vocab"
+    },
+    {
+      "id": "m1l6-ex2",
+      "type": "decline",
+      "title": "Substantivos da terceira declinação",
+      "paradigm": [
+        "m1l6-noun-aner",
+        "m1l6-noun-nyx",
+        "m1l6-noun-pais",
+        "m1l6-noun-kyklops",
+        "m1l6-noun-onoma"
+      ]
+    },
+    {
+      "id": "m1l6-ex3",
+      "type": "stem_id",
+      "title": "Descubra o radical pelo genitivo",
+      "items": [
+        {
+          "form": "ἀνήρ, ἀνδρός",
+          "stem": "ἀνδρ-"
+        },
+        {
+          "form": "νύξ, νυκτός",
+          "stem": "νυκτ-"
+        },
+        {
+          "form": "ὄνομα, ὀνόματος",
+          "stem": "ὀνοματ-"
+        },
+        {
+          "form": "παῖς, παιδός",
+          "stem": "παιδ-"
+        },
+        {
+          "form": "πῦρ, πυρός",
+          "stem": "πυρ-"
+        },
+        {
+          "form": "Κύκλωψ, Κύκλωπος",
+          "stem": "Κυκλωπ-"
+        },
+        {
+          "form": "πατήρ, πατρός",
+          "stem": "πατρ-"
+        }
+      ]
+    },
+    {
+      "id": "m1l6-ex4",
+      "type": "translate_gr_en",
+      "items": [
+        {
+          "gr": "ὁ Κύκλωψ τὸν ἄνδρα ἐρωτᾷ· «τί ὄνομα ἔχεις;»",
+          "model": "O Ciclope pergunta ao homem: “Que nome você tem?”"
+        },
+        {
+          "gr": "οὐδεὶς ἄνθρωπος τὸν Κύκλωπα βλάπτει.",
+          "model": "Nenhum homem machuca o Ciclope."
+        },
+        {
+          "gr": "ὁ παῖς τῷ πατρὶ τὸ πῦρ φέρει.",
+          "model": "O menino leva o fogo ao pai."
+        },
+        {
+          "gr": "ὁ ἀνὴρ ἑαυτὸν οὐ φιλεῖ.",
+          "model": "O homem não ama a si mesmo."
+        },
+        {
+          "gr": "τίς σε βλάπτει;",
+          "model": "Quem está machucando você?"
+        },
+        {
+          "gr": "ἡ μήτηρ καὶ ὁ πατὴρ Οὖτιν καλοῦσιν ἐμέ.",
+          "model": "Minha mãe e meu pai me chamam de Ninguém."
+        }
+      ]
+    },
+    {
+      "id": "m1l6-ex5",
+      "type": "translate_en_gr",
+      "items": [
+        {
+          "en": "O Ciclope vê o navio.",
+          "accepted": [
+            "ὁ Κύκλωψ τὴν ναῦν ὁρᾷ."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Não há ninguém na caverna.",
+          "accepted": [
+            "οὐδεὶς ἐν τῷ ἄντρῳ ἐστίν."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "O pai chama o menino.",
+          "accepted": [
+            "ὁ πατὴρ καλεῖ τὸν παῖδα."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Quem é você? (singular)",
+          "accepted": [
+            "τίς εἶ;"
+          ],
+          "order": "fixed"
+        },
+        {
+          "en": "Eu não machuco ninguém.",
+          "accepted": [
+            "οὐδένα βλάπτω."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l6-ex6",
+      "type": "mcq",
+      "title": "τίς ou τις?",
+      "items": [
+        {
+          "q": "τίς ἐστιν;",
+          "options": [
+            "Quem é?",
+            "Alguém é."
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἄνθρωπός τις μένει.",
+          "options": [
+            "Que homem espera?",
+            "Um certo homem espera."
+          ],
+          "a": 1
+        },
+        {
+          "q": "τί ποιεῖς;",
+          "options": [
+            "O que você está fazendo?",
+            "Você faz alguma coisa."
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἀκούουσί τινα.",
+          "options": [
+            "Eles ouvem alguém.",
+            "Quem eles ouvem?"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "m1l6-ex7",
+      "type": "fill_blank",
+      "title": "Pronomes reflexivos",
+      "items": [
+        {
+          "q": "ἐγὼ ___ οὐ φιλῶ. (a mim mesmo)",
+          "options": [
+            "ἐμαυτόν",
+            "σεαυτόν",
+            "ἑαυτόν"
+          ],
+          "a": 0
+        },
+        {
+          "q": "σὺ ___ οὐ φιλεῖς. (a ti mesmo)",
+          "options": [
+            "ἐμαυτόν",
+            "σεαυτόν",
+            "ἑαυτόν"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ὁ Κύκλωψ ___ οὐ βλέπει. (a si mesmo)",
+          "options": [
+            "ἐμαυτόν",
+            "σεαυτόν",
+            "ἑαυτόν"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "m1l6-ex8",
+      "type": "comprehension",
+      "title": "A piada",
+      "items": [
+        {
+          "q": "Por que Odisseu diz que seu nome é Ninguém?",
+          "a": "Para que os outros Ciclopes pensem que ninguém está machucando Polifemo.",
+          "must_include": [
+            "ninguém"
+          ]
+        },
+        {
+          "q": "O que o Ciclope promete a Ninguém?",
+          "a": "Que vai comê-lo por último.",
+          "must_include": [
+            "por último"
+          ]
+        },
+        {
+          "q": "O que os outros Ciclopes fazem depois que o Ciclope grita?",
+          "a": "Não fazem nada.",
+          "must_include": [
+            "nada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l6-ex9",
+      "type": "word_study",
+      "items_from": "word_study"
+    },
+    {
+      "id": "m1l6-ex10",
+      "type": "comprehension",
+      "title": "Homero com as próprias palavras",
+      "items": [
+        {
+          "q": "Usando as glosas, traduza Od. 9.408.",
+          "a": "Amigos, Ninguém está me matando com astúcia ou com força.",
+          "must_include": [
+            "Ninguém",
+            "força"
+          ]
+        }
+      ]
+    }
+  ],
+  "homer": {
+    "ref": "Od. 9.366–367 e 9.408",
+    "source": "Perseus Digital Library",
+    "lines": [
+      {
+        "n": 366,
+        "gr": "Οὖτις ἐμοί γ᾽ ὄνομα· Οὖτιν δέ με κικλήσκουσι"
+      },
+      {
+        "n": 367,
+        "gr": "μήτηρ ἠδὲ πατὴρ ἠδ᾽ ἄλλοι πάντες ἑταῖροι."
+      },
+      {
+        "n": 408,
+        "gr": "ὦ φίλοι, Οὖτίς με κτείνει δόλῳ οὐδὲ βίηφιν."
+      }
+    ],
+    "gloss": {
+      "ἐμοί γ᾽": "(a) mim, pelo menos",
+      "κικλήσκουσι": "= καλοῦσι, chamam",
+      "ἠδέ": "e",
+      "ἠδ᾽": "e",
+      "πάντες": "todos",
+      "κτείνει": "mata",
+      "δόλῳ": "com astúcia",
+      "οὐδέ": "nem",
+      "βίηφιν": "pela força (uma forma homérica)"
+    },
+    "en": "'Ninguém é o meu nome; de Ninguém me chamam minha mãe, meu pai e todos os meus outros companheiros.' … 'Amigos, Ninguém me mata com astúcia, e não pela força.'",
+    "task": "Encontre as palavras que você já conhece. Em que o verso homérico é diferente da nossa versão na leitura?"
+  },
+  "nt": {
+    "ref": "Marcos 10:19 (trecho)",
+    "text": "τίμα τὸν πατέρα σου καὶ τὴν μητέρα.",
+    "gloss": {
+      "τίμα": "honra! (imperativo de τιμάω, Lição 4)",
+      "πατέρα": "pai (acusativo)",
+      "μητέρα": "mãe (acusativo)"
+    },
+    "en": "Honra teu pai e tua mãe.",
+    "note": "Identifique os dois acusativos singulares da terceira declinação e o pronome que indica posse.",
+    "mounce_chapters": "Cap. 10 (terceira declinação) — leitura complementar",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "A melhor piada da Odisseia",
+    "text": "A palavra Οὖτις parece um nome, mas é quase idêntica a οὔ τις, \"ninguém\". Quando os outros Ciclopes gritam pela porta da caverna perguntando quem está machucando Polifemo, ouvem a resposta \"Ninguém\", que em grego pode significar tanto \"um homem chamado Ninguém\" quanto \"nenhuma pessoa\" — exatamente como em português. Odisseu também faz um trocadilho com a palavra grega μῆτις, \"astúcia\", que soa como μή τις, \"não alguém\". O público deve ter adorado a ideia de um herói que vence um gigante com um truque de linguagem.\n"
+  },
+  "mastery_html": "<p>80% nos exercícios ex2, ex3, ex5; leia as 10 linhas em voz alta.</p>",
+  "id": "m1-l6",
+  "title": "Ninguém",
+  "greek_title": "Οὖτις",
+  "est_minutes": 100,
+  "story_context": "O Ciclope pergunta o nome do homem que lhe deu um vinho tão bom. Odisseu responde \"Ninguém\". O gigante promete a Ninguém um \"presente\": ele será comido por último. Depois ele dorme, a estaca é aquecida e os homens a cravam no único olho do Ciclope. Quando os outros Ciclopes vêm ver o que há de errado, o truque funciona perfeitamente.\n",
+  "odyssey_ref": "Od. 9.360–414 (aprox.)",
+  "caption": {
+    "gr": "ὁ μοχλὸς ἐν τῷ πυρί ἐστιν.",
+    "en": "A estaca está no fogo."
+  },
+  "grammar_focus": [
+    "3ª declinação (radicais em consoante)",
+    "pronomes reflexivos",
+    "τίς e τις",
+    "οὐδείς",
+    "adjetivos substantivados"
+  ],
+  "athenaze_ref": "Cap. 7",
+  "mounce_ref": "Cap. 10, 11, 13"
+}

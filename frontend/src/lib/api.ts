@@ -1,6 +1,8 @@
 // Same-origin JSON client for the Go API. The session is an HttpOnly cookie, so no token
 // handling here: the browser sends it automatically.
 
+import { getLang } from "../i18n";
+
 export class ApiError extends Error {
   constructor(message: string, readonly status: number) {
     super(message);
@@ -20,7 +22,8 @@ export async function api<T = unknown>(method: "GET" | "POST" | "PUT" | "DELETE"
       res = await fetch(path, {
         method,
         credentials: "same-origin",
-        headers: method === "GET" ? {} : { "Content-Type": "application/json" },
+        // X-Lang: the server answers error messages (and sends emails) in the reader's language.
+        headers: method === "GET" ? { "X-Lang": getLang() } : { "Content-Type": "application/json", "X-Lang": getLang() },
         body: method === "GET" ? undefined : JSON.stringify(body ?? {}),
       });
     } catch {

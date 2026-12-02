@@ -1,0 +1,647 @@
+{
+  "n": 4,
+  "heading": "O Ciclope come (Ὁ Κύκλωψ ἐσθίει)",
+  "vocab": [
+    {
+      "gr": "ὁρᾷ",
+      "lemma": "ὁράω",
+      "en": "vê",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l4-v0",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ποιεῖ",
+      "lemma": "ποιέω",
+      "en": "faz",
+      "pos": "v",
+      "note": "contrato em -εω",
+      "id": "m1-l4-v1",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "φιλεῖ",
+      "lemma": "φιλέω",
+      "en": "ama, gosta de",
+      "pos": "v",
+      "note": "contrato em -εω",
+      "id": "m1-l4-v2",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "καλεῖ",
+      "lemma": "καλέω",
+      "en": "chama",
+      "pos": "v",
+      "note": "contrato em -εω",
+      "id": "m1-l4-v3",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "σκοπεῖ",
+      "lemma": "σκοπέω",
+      "en": "olha para, examina",
+      "pos": "v",
+      "note": "contrato em -εω",
+      "id": "m1-l4-v4",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "τιμᾷ",
+      "lemma": "τιμάω",
+      "en": "honra",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l4-v5",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "νικᾷ",
+      "lemma": "νικάω",
+      "en": "vence, conquista",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l4-v6",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἐρωτᾷ",
+      "lemma": "ἐρωτάω",
+      "en": "pergunta",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l4-v7",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "βοᾷ",
+      "lemma": "βοάω",
+      "en": "grita",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l4-v8",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "γελᾷ",
+      "lemma": "γελάω",
+      "en": "ri",
+      "pos": "v",
+      "note": "contrato em -αω",
+      "id": "m1-l4-v9",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "λαμβάνει",
+      "lemma": "λαμβάνω",
+      "en": "pega, recebe",
+      "pos": "v",
+      "id": "m1-l4-v10",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "κλαίει",
+      "lemma": "κλαίω",
+      "en": "chora, lamenta",
+      "pos": "v",
+      "id": "m1-l4-v11",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "αὐτός, -ή, -ό",
+      "en": "ele, ela (nos casos oblíquos); mesmo (si próprio); o mesmo",
+      "pos": "pron",
+      "id": "m1-l4-v12",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "ἄλλος, -η, -ο",
+      "en": "outro",
+      "pos": "adj",
+      "note": "neutro ἄλλο (sem -ν)",
+      "id": "m1-l4-v13",
+      "freq_tier": "core"
+    },
+    {
+      "gr": "δύο",
+      "en": "dois",
+      "pos": "num",
+      "note": "indeclinável aqui",
+      "id": "m1-l4-v14",
+      "freq_tier": "core"
+    }
+  ],
+  "reading": {
+    "title": "Ὁ Κύκλωψ ἐσθίει",
+    "lines": [
+      {
+        "n": 1,
+        "gr": "ὁ Κύκλωψ τοὺς ξένους ὁρᾷ καὶ οὐ φιλεῖ αὐτούς.",
+        "en": "O Ciclope vê os estrangeiros e não gosta deles."
+      },
+      {
+        "n": 2,
+        "gr": "δύο ἑταίρους λαμβάνει καὶ ἐσθίει αὐτούς.",
+        "en": "Ele pega dois companheiros e os come."
+      },
+      {
+        "n": 3,
+        "gr": "οἱ ἄλλοι ἑταῖροι κλαίουσιν, ὁ δὲ Ὀδυσσεὺς σκοπεῖ·",
+        "en": "Os outros companheiros choram, mas Odisseu pondera:"
+      },
+      {
+        "n": 4,
+        "gr": "«τί ποιῶ; ὁ λίθος μέγας ἐστίν, ἐγὼ δὲ μικρός εἰμι.",
+        "en": "“O que eu faço? A pedra é grande, mas eu sou pequeno."
+      },
+      {
+        "n": 5,
+        "gr": "ἀλλὰ σοφός εἰμι· τὸν οἶνον ἔχω.»",
+        "en": "Mas eu sou esperto; tenho o vinho.”"
+      },
+      {
+        "n": 6,
+        "gr": "ὁ οὖν Ὀδυσσεὺς τὸν οἶνον τὸν καλὸν φέρει καὶ λέγει αὐτῷ· «πῖνε, ὦ Κύκλωψ.»",
+        "en": "Então Odisseu traz o bom vinho e lhe diz: “Beba, Ciclope.”",
+        "gloss": {
+          "πῖνε": "bebe! (imperativo de πίνω; o ι é longo, por isso o circunflexo)"
+        }
+      },
+      {
+        "n": 7,
+        "gr": "ὁ Κύκλωψ πίνει καὶ χαίρει· «ὁ οἶνος καλός ἐστιν,» λέγει.",
+        "en": "O Ciclope bebe e fica contente: “O vinho é bom”, diz ele."
+      }
+    ]
+  },
+  "word_study": {
+    "items": [
+      {
+        "word": "autógrafo",
+        "parts": "αὐτός + γράφω ('escrever')",
+        "a": "escrito pela própria pessoa"
+      },
+      {
+        "word": "automático",
+        "parts": "αὐτός + a raiz de 'pensar, mover'",
+        "a": "que se move ou age por si mesmo"
+      },
+      {
+        "word": "poema / poeta",
+        "parts": "ποιέω ('fazer')",
+        "a": "uma 'coisa feita'; aquele que faz"
+      },
+      {
+        "word": "filantropia",
+        "parts": "φιλέω + ἄνθρωπος",
+        "a": "amor à humanidade"
+      },
+      {
+        "word": "cético",
+        "parts": "σκοπέω",
+        "a": "aquele que examina ou pondera"
+      }
+    ]
+  },
+  "paradigms": [
+    {
+      "id": "m1l4-verb-poieo",
+      "kind": "verb",
+      "lemma": "ποιέω",
+      "stem": "ποιε-",
+      "cells": {
+        "1sg": "ποιῶ",
+        "2sg": "ποιεῖς",
+        "3sg": "ποιεῖ",
+        "1pl": "ποιοῦμεν",
+        "2pl": "ποιεῖτε",
+        "3pl": "ποιοῦσι(ν)",
+        "imp2sg": "ποίει",
+        "imp2pl": "ποιεῖτε",
+        "inf": "ποιεῖν"
+      }
+    },
+    {
+      "id": "m1l4-verb-horao",
+      "kind": "verb",
+      "lemma": "ὁράω",
+      "stem": "ὁρα-",
+      "cells": {
+        "1sg": "ὁρῶ",
+        "2sg": "ὁρᾷς",
+        "3sg": "ὁρᾷ",
+        "1pl": "ὁρῶμεν",
+        "2pl": "ὁρᾶτε",
+        "3pl": "ὁρῶσι(ν)",
+        "imp2sg": "ὅρα",
+        "imp2pl": "ὁρᾶτε",
+        "inf": "ὁρᾶν"
+      }
+    },
+    {
+      "id": "m1l4-verb-phileo",
+      "kind": "verb",
+      "lemma": "φιλέω",
+      "stem": "φιλε-",
+      "cells": {
+        "1sg": "φιλῶ",
+        "2sg": "φιλεῖς",
+        "3sg": "φιλεῖ",
+        "1pl": "φιλοῦμεν",
+        "2pl": "φιλεῖτε",
+        "3pl": "φιλοῦσι(ν)",
+        "imp2sg": "φίλει",
+        "imp2pl": "φιλεῖτε",
+        "inf": "φιλεῖν"
+      }
+    },
+    {
+      "id": "m1l4-pron-autos",
+      "kind": "pronoun",
+      "lemma": "αὐτός",
+      "cells": {
+        "nom_sg_m": "αὐτός",
+        "nom_sg_f": "αὐτή",
+        "nom_sg_n": "αὐτό",
+        "gen_sg_m": "αὐτοῦ",
+        "gen_sg_f": "αὐτῆς",
+        "gen_sg_n": "αὐτοῦ",
+        "dat_sg_m": "αὐτῷ",
+        "dat_sg_f": "αὐτῇ",
+        "dat_sg_n": "αὐτῷ",
+        "acc_sg_m": "αὐτόν",
+        "acc_sg_f": "αὐτήν",
+        "acc_sg_n": "αὐτό",
+        "nom_pl_m": "αὐτοί",
+        "nom_pl_f": "αὐταί",
+        "nom_pl_n": "αὐτά",
+        "gen_pl": "αὐτῶν",
+        "dat_pl_m": "αὐτοῖς",
+        "dat_pl_f": "αὐταῖς",
+        "dat_pl_n": "αὐτοῖς",
+        "acc_pl_m": "αὐτούς",
+        "acc_pl_f": "αὐτάς",
+        "acc_pl_n": "αὐτά"
+      }
+    }
+  ],
+  "grammar_html": "<p><strong>1. Verbos contratos.</strong> Verbos cujo radical termina em <strong><span lang=\"grc\" class=\"greek\">α</span></strong> ou <strong><span lang=\"grc\" class=\"greek\">ε</span></strong> fundem (&quot;contraem&quot;) essa vogal com a vogal da desinência. A forma de dicionário é escrita sem contração (<span lang=\"grc\" class=\"greek\">ποιέω</span>), mas você só vai ver as formas contraídas.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Vogais que se fundem</th><th>Resultado</th><th>Vogais que se fundem</th><th>Resultado</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ε</span> + <span lang=\"grc\" class=\"greek\">ε</span></th><td><span lang=\"grc\" class=\"greek\">ει</span></td><td><span lang=\"grc\" class=\"greek\">α</span> + <span lang=\"grc\" class=\"greek\">ε</span></td><td><span lang=\"grc\" class=\"greek\">α</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ε</span> + <span lang=\"grc\" class=\"greek\">ο</span></th><td><span lang=\"grc\" class=\"greek\">ου</span></td><td><span lang=\"grc\" class=\"greek\">α</span> + <span lang=\"grc\" class=\"greek\">ει</span></td><td><span lang=\"grc\" class=\"greek\">ᾳ</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ε</span> + <span lang=\"grc\" class=\"greek\">ω</span></th><td><span lang=\"grc\" class=\"greek\">ω</span></td><td><span lang=\"grc\" class=\"greek\">α</span> + <span lang=\"grc\" class=\"greek\">ο, α</span> + <span lang=\"grc\" class=\"greek\">ω</span></td><td><span lang=\"grc\" class=\"greek\">ω</span></td></tr><tr><th scope=\"row\"><span lang=\"grc\" class=\"greek\">ε</span> + <span lang=\"grc\" class=\"greek\">ει</span></th><td><span lang=\"grc\" class=\"greek\">ει</span></td><td><span lang=\"grc\" class=\"greek\">α</span> + <span lang=\"grc\" class=\"greek\">ου</span></td><td><span lang=\"grc\" class=\"greek\">ω</span></td></tr></tbody></table>\n</div>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th><span lang=\"grc\" class=\"greek\">ποιέω</span> (fazer)</th><th><span lang=\"grc\" class=\"greek\">ὁράω</span> (ver)</th><th><span lang=\"grc\" class=\"greek\">φιλέω</span> (amar)</th></tr></thead><tbody><tr><th scope=\"row\">1ª sg.</th><td><span lang=\"grc\" class=\"greek\">ποιῶ</span></td><td><span lang=\"grc\" class=\"greek\">ὁρῶ</span></td><td><span lang=\"grc\" class=\"greek\">φιλῶ</span></td></tr><tr><th scope=\"row\">2ª sg.</th><td><span lang=\"grc\" class=\"greek\">ποιεῖς</span></td><td><span lang=\"grc\" class=\"greek\">ὁρᾷς</span></td><td><span lang=\"grc\" class=\"greek\">φιλεῖς</span></td></tr><tr><th scope=\"row\">3ª sg.</th><td><span lang=\"grc\" class=\"greek\">ποιεῖ</span></td><td><span lang=\"grc\" class=\"greek\">ὁρᾷ</span></td><td><span lang=\"grc\" class=\"greek\">φιλεῖ</span></td></tr><tr><th scope=\"row\">1ª pl.</th><td><span lang=\"grc\" class=\"greek\">ποιοῦμεν</span></td><td><span lang=\"grc\" class=\"greek\">ὁρῶμεν</span></td><td><span lang=\"grc\" class=\"greek\">φιλοῦμεν</span></td></tr><tr><th scope=\"row\">2ª pl.</th><td><span lang=\"grc\" class=\"greek\">ποιεῖτε</span></td><td><span lang=\"grc\" class=\"greek\">ὁρᾶτε</span></td><td><span lang=\"grc\" class=\"greek\">φιλεῖτε</span></td></tr><tr><th scope=\"row\">3ª pl.</th><td><span lang=\"grc\" class=\"greek\">ποιοῦσι(ν)</span></td><td><span lang=\"grc\" class=\"greek\">ὁρῶσι(ν)</span></td><td><span lang=\"grc\" class=\"greek\">φιλοῦσι(ν)</span></td></tr><tr><th scope=\"row\">Imperativo sg./pl.</th><td><span lang=\"grc\" class=\"greek\">ποίει, ποιεῖτε</span></td><td><span lang=\"grc\" class=\"greek\">ὅρα, ὁρᾶτε</span></td><td><span lang=\"grc\" class=\"greek\">φίλει, φιλεῖτε</span></td></tr><tr><th scope=\"row\">Infinitivo</th><td><span lang=\"grc\" class=\"greek\">ποιεῖν</span></td><td><span lang=\"grc\" class=\"greek\">ὁρᾶν</span></td><td><span lang=\"grc\" class=\"greek\">φιλεῖν</span></td></tr></tbody></table>\n</div>\n<p><strong>Acento:</strong> uma sílaba contraída que leva o acento geralmente recebe circunflexo (<span lang=\"grc\" class=\"greek\">ποιέει</span> → <span lang=\"grc\" class=\"greek\">ποιεῖ</span>).</p>\n<p><strong>2. <span lang=\"grc\" class=\"greek\">αὐτός</span> tem três funções.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Uso</th><th>Posição</th><th>Significado</th><th>Exemplo</th></tr></thead><tbody><tr><th scope=\"row\">Pronome (só nos casos oblíquos)</th><td>qualquer lugar</td><td>o, a, os, as, lhe, lhes</td><td><span lang=\"grc\" class=\"greek\">οὐ φιλεῖ</span> <strong><span lang=\"grc\" class=\"greek\">αὐτούς</span></strong>.</td></tr><tr><th scope=\"row\">Intensivo</th><td>fora do bloco artigo + substantivo</td><td>(ele) mesmo</td><td><strong><span lang=\"grc\" class=\"greek\">αὐτὸς</span></strong> <span lang=\"grc\" class=\"greek\">ὁ Ὀδυσσεύς</span> / <span lang=\"grc\" class=\"greek\">ὁ Ὀδυσσεὺς</span> <strong><span lang=\"grc\" class=\"greek\">αὐτός</span></strong> <em>o próprio Odisseu</em></td></tr><tr><th scope=\"row\">&quot;o mesmo&quot;</th><td>entre o artigo e o substantivo</td><td>mesmo</td><td><span lang=\"grc\" class=\"greek\">ὁ</span> <strong><span lang=\"grc\" class=\"greek\">αὐτὸς</span></strong> <span lang=\"grc\" class=\"greek\">ἄνθρωπος</span> <em>o mesmo homem</em></td></tr></tbody></table>\n</div>\n<p>Nunca use o nominativo <span lang=\"grc\" class=\"greek\">αὐτός</span> como pronome sujeito &quot;ele&quot;: o &quot;ele&quot; já está na desinência do verbo.</p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>Masc.</th><th>Fem.</th><th>Neutro</th></tr></thead><tbody><tr><th scope=\"row\">Nom. sg.</th><td><span lang=\"grc\" class=\"greek\">αὐτός</span></td><td><span lang=\"grc\" class=\"greek\">αὐτή</span></td><td><span lang=\"grc\" class=\"greek\">αὐτό</span></td></tr><tr><th scope=\"row\">Gen. sg.</th><td><span lang=\"grc\" class=\"greek\">αὐτοῦ</span></td><td><span lang=\"grc\" class=\"greek\">αὐτῆς</span></td><td><span lang=\"grc\" class=\"greek\">αὐτοῦ</span></td></tr><tr><th scope=\"row\">Dat. sg.</th><td><span lang=\"grc\" class=\"greek\">αὐτῷ</span></td><td><span lang=\"grc\" class=\"greek\">αὐτῇ</span></td><td><span lang=\"grc\" class=\"greek\">αὐτῷ</span></td></tr><tr><th scope=\"row\">Acus. sg.</th><td><span lang=\"grc\" class=\"greek\">αὐτόν</span></td><td><span lang=\"grc\" class=\"greek\">αὐτήν</span></td><td><span lang=\"grc\" class=\"greek\">αὐτό</span></td></tr><tr><th scope=\"row\">Nom. pl.</th><td><span lang=\"grc\" class=\"greek\">αὐτοί</span></td><td><span lang=\"grc\" class=\"greek\">αὐταί</span></td><td><span lang=\"grc\" class=\"greek\">αὐτά</span></td></tr><tr><th scope=\"row\">Gen. pl.</th><td><span lang=\"grc\" class=\"greek\">αὐτῶν</span></td><td><span lang=\"grc\" class=\"greek\">αὐτῶν</span></td><td><span lang=\"grc\" class=\"greek\">αὐτῶν</span></td></tr><tr><th scope=\"row\">Dat. pl.</th><td><span lang=\"grc\" class=\"greek\">αὐτοῖς</span></td><td><span lang=\"grc\" class=\"greek\">αὐταῖς</span></td><td><span lang=\"grc\" class=\"greek\">αὐτοῖς</span></td></tr><tr><th scope=\"row\">Acus. pl.</th><td><span lang=\"grc\" class=\"greek\">αὐτούς</span></td><td><span lang=\"grc\" class=\"greek\">αὐτάς</span></td><td><span lang=\"grc\" class=\"greek\">αὐτά</span></td></tr></tbody></table>\n</div>\n<p><strong>3. Pronomes da 1ª e 2ª pessoa: todos os casos.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th></th><th>eu</th><th>tu / você</th><th>nós</th><th>vós / vocês</th></tr></thead><tbody><tr><th scope=\"row\">Nom.</th><td><span lang=\"grc\" class=\"greek\">ἐγώ</span></td><td><span lang=\"grc\" class=\"greek\">σύ</span></td><td><span lang=\"grc\" class=\"greek\">ἡμεῖς</span></td><td><span lang=\"grc\" class=\"greek\">ὑμεῖς</span></td></tr><tr><th scope=\"row\">Gen.</th><td><span lang=\"grc\" class=\"greek\">ἐμοῦ</span>, <strong><span lang=\"grc\" class=\"greek\">μου</span></strong></td><td><span lang=\"grc\" class=\"greek\">σοῦ</span>, <strong><span lang=\"grc\" class=\"greek\">σου</span></strong></td><td><span lang=\"grc\" class=\"greek\">ἡμῶν</span></td><td><span lang=\"grc\" class=\"greek\">ὑμῶν</span></td></tr><tr><th scope=\"row\">Dat.</th><td><span lang=\"grc\" class=\"greek\">ἐμοί</span>, <strong><span lang=\"grc\" class=\"greek\">μοι</span></strong></td><td><span lang=\"grc\" class=\"greek\">σοί</span>, <strong><span lang=\"grc\" class=\"greek\">σοι</span></strong></td><td><span lang=\"grc\" class=\"greek\">ἡμῖν</span></td><td><span lang=\"grc\" class=\"greek\">ὑμῖν</span></td></tr><tr><th scope=\"row\">Acus.</th><td><span lang=\"grc\" class=\"greek\">ἐμέ</span>, <strong><span lang=\"grc\" class=\"greek\">με</span></strong></td><td><span lang=\"grc\" class=\"greek\">σέ</span>, <strong><span lang=\"grc\" class=\"greek\">σε</span></strong></td><td><span lang=\"grc\" class=\"greek\">ἡμᾶς</span></td><td><span lang=\"grc\" class=\"greek\">ὑμᾶς</span></td></tr></tbody></table>\n</div>\n<p>As formas curtas em negrito são <strong>enclíticas</strong> (apoiam-se na palavra anterior). Use-as em frases comuns: <span lang=\"grc\" class=\"greek\">ὁ οἶνός μου</span> <em>meu vinho</em>; <span lang=\"grc\" class=\"greek\">λέγει μοι</span> <em>ele me diz</em>. Use as formas longas para dar ênfase e depois de preposições: <span lang=\"grc\" class=\"greek\">πρὸς ἐμέ</span> <em>para mim</em>. O <strong>genitivo</strong> de um pronome indica posse: <span lang=\"grc\" class=\"greek\">ὁ οἶκος αὐτοῦ</span> <em>a casa dele</em>.</p>\n<p><strong>4. Posição atributiva e predicativa.</strong></p>\n<div class=\"table-wrap\"><table class=\"md-table\"><thead><tr><th>Posição</th><th>Padrão</th><th>Significado</th></tr></thead><tbody><tr><th scope=\"row\">Atributiva</th><td><span lang=\"grc\" class=\"greek\">ὁ καλὸς οἶνος</span> / <span lang=\"grc\" class=\"greek\">ὁ οἶνος ὁ καλός</span></td><td><strong>o bom vinho</strong></td></tr><tr><th scope=\"row\">Predicativa</th><td><span lang=\"grc\" class=\"greek\">καλὸς ὁ οἶνος</span> / <span lang=\"grc\" class=\"greek\">ὁ οἶνος καλός</span></td><td><strong>o vinho é bom</strong></td></tr></tbody></table>\n</div>\n<p>Se o adjetivo tem o artigo <strong>logo antes dele</strong> (junto com um substantivo), ele é atributivo. Se fica fora do bloco artigo + substantivo, é predicativo, e o verbo &quot;é&quot; fica subentendido.</p>",
+  "exercises": [
+    {
+      "id": "m1l4-ex1",
+      "type": "match",
+      "generate_from": "vocab"
+    },
+    {
+      "id": "m1l4-ex2",
+      "type": "conjugate",
+      "title": "Verbos contratos",
+      "paradigm": [
+        "m1l4-verb-poieo",
+        "m1l4-verb-horao",
+        "m1l4-verb-phileo"
+      ]
+    },
+    {
+      "id": "m1l4-ex3",
+      "type": "parse",
+      "title": "Pessoa, número, verbo",
+      "instructions": "Indique a pessoa, o número e a forma de dicionário.",
+      "items": [
+        {
+          "gr": "ποιοῦσιν",
+          "answer": {
+            "person": 3,
+            "number": "pl",
+            "lemma": "ποιέω"
+          }
+        },
+        {
+          "gr": "ὁρᾶτε",
+          "answer": {
+            "person": 2,
+            "number": "pl",
+            "lemma": "ὁράω"
+          }
+        },
+        {
+          "gr": "φιλεῖς",
+          "answer": {
+            "person": 2,
+            "number": "sg",
+            "lemma": "φιλέω"
+          }
+        },
+        {
+          "gr": "βοῶμεν",
+          "answer": {
+            "person": 1,
+            "number": "pl",
+            "lemma": "βοάω"
+          }
+        },
+        {
+          "gr": "καλοῦσιν",
+          "answer": {
+            "person": 3,
+            "number": "pl",
+            "lemma": "καλέω"
+          }
+        },
+        {
+          "gr": "γελᾷ",
+          "answer": {
+            "person": 3,
+            "number": "sg",
+            "lemma": "γελάω"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1l4-ex4",
+      "type": "translate_gr_en",
+      "items": [
+        {
+          "gr": "ὁ Κύκλωψ τὸν ἑταῖρον ὁρᾷ καὶ ἐσθίει αὐτόν.",
+          "model": "O Ciclope vê o companheiro e o come."
+        },
+        {
+          "gr": "ὁ Κύκλωψ τοὺς ξένους οὐ φιλεῖ.",
+          "model": "O Ciclope não gosta dos estrangeiros."
+        },
+        {
+          "gr": "τί ποιεῖτε, ὦ ἑταῖροι;",
+          "model": "O que vocês estão fazendo, companheiros?"
+        },
+        {
+          "gr": "ὁ ἀγαθὸς ἑταῖρος καλεῖ τοὺς ἄλλους.",
+          "model": "O bom companheiro chama os outros."
+        },
+        {
+          "gr": "αὐτὸς ὁ Ὀδυσσεὺς τὸν λίθον οὐ φέρει.",
+          "model": "O próprio Odisseu não carrega a pedra."
+        },
+        {
+          "gr": "ὁ οἶνός μου καλός ἐστιν.",
+          "model": "Meu vinho é bom."
+        },
+        {
+          "gr": "ὁ ἑταῖρος γελᾷ, ὁ δὲ Κύκλωψ βοᾷ.",
+          "model": "O companheiro ri, mas o Ciclope grita."
+        }
+      ]
+    },
+    {
+      "id": "m1l4-ex5",
+      "type": "translate_en_gr",
+      "items": [
+        {
+          "en": "O Ciclope chama os companheiros.",
+          "accepted": [
+            "ὁ Κύκλωψ καλεῖ τοὺς ἑταίρους."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "Nós vemos a ilha.",
+          "accepted": [
+            "τὴν νῆσον ὁρῶμεν.",
+            "ἡμεῖς τὴν νῆσον ὁρῶμεν."
+          ],
+          "order": "free"
+        },
+        {
+          "en": "O que vocês estão fazendo?",
+          "accepted": [
+            "τί ποιεῖτε;"
+          ],
+          "order": "fixed"
+        },
+        {
+          "en": "O próprio homem grita.",
+          "accepted": [
+            "αὐτὸς ὁ ἄνθρωπος βοᾷ."
+          ],
+          "order": "free"
+        }
+      ]
+    },
+    {
+      "id": "m1l4-ex6",
+      "type": "mcq",
+      "title": "Atributivo ou predicativo?",
+      "items": [
+        {
+          "q": "ὁ καλὸς οἶνος",
+          "options": [
+            "o bom vinho",
+            "o vinho é bom"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ὁ οἶνος καλός",
+          "options": [
+            "o bom vinho",
+            "o vinho é bom"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ὁ οἶνος ὁ καλός",
+          "options": [
+            "o bom vinho",
+            "o vinho é bom"
+          ],
+          "a": 0
+        },
+        {
+          "q": "καλὸς ὁ οἶνος",
+          "options": [
+            "o bom vinho",
+            "o vinho é bom"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ὁ ἀγαθὸς ἑταῖρος",
+          "options": [
+            "o bom companheiro",
+            "o companheiro é bom"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ὁ ἑταῖρος ἀγαθός",
+          "options": [
+            "o bom companheiro",
+            "o companheiro é bom"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "m1l4-ex7",
+      "type": "mcq",
+      "title": "Que função αὐτός tem aqui?",
+      "options_shared": [
+        "pronome (o, a, os, as)",
+        "intensivo (mesmo, próprio)",
+        "'o mesmo'"
+      ],
+      "items": [
+        {
+          "q": "αὐτὸς ὁ Ὀδυσσεὺς βοᾷ.",
+          "a": 1
+        },
+        {
+          "q": "ὁ αὐτὸς ἄνθρωπος",
+          "a": 2
+        },
+        {
+          "q": "ὁ Κύκλωψ ἐσθίει αὐτούς.",
+          "a": 0
+        },
+        {
+          "q": "ὁ Ὀδυσσεὺς λέγει αὐτῷ.",
+          "a": 0
+        },
+        {
+          "q": "ὁ οἶκος αὐτῆς",
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "m1l4-ex8",
+      "type": "fill_blank",
+      "title": "Escolha o pronome",
+      "items": [
+        {
+          "q": "ὁ Κύκλωψ ___ ὁρᾷ. (nos)",
+          "options": [
+            "ἡμᾶς",
+            "ἡμῖν",
+            "ἡμῶν"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ὁ οἶνός ___ καλός ἐστιν. (meu)",
+          "options": [
+            "μου",
+            "μοι",
+            "με"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ὁ Ὀδυσσεὺς λέγει ___. (a nós)",
+          "options": [
+            "ἡμᾶς",
+            "ἡμῖν",
+            "ἡμῶν"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ὁ ἑταῖρος ___ φιλεῖ. (te, sg.)",
+          "options": [
+            "σου",
+            "σοι",
+            "σε"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "m1l4-ex9",
+      "type": "word_study",
+      "items_from": "word_study"
+    },
+    {
+      "id": "m1l4-ex10",
+      "type": "comprehension",
+      "items": [
+        {
+          "q": "O que o Ciclope faz com dois dos companheiros?",
+          "a": "Ele os pega e os come.",
+          "must_include": [
+            "come"
+          ]
+        },
+        {
+          "q": "Por que Odisseu não pode simplesmente matar o Ciclope?",
+          "a": "A pedra é grande demais para os homens moverem (eles ficariam presos).",
+          "must_include": [
+            "pedra"
+          ]
+        },
+        {
+          "q": "O que Odisseu tem que pode ajudar?",
+          "a": "o vinho",
+          "must_include": [
+            "vinho"
+          ]
+        },
+        {
+          "q": "O que Odisseu diz ao Ciclope?",
+          "a": "'Beba'",
+          "must_include": [
+            "beba"
+          ]
+        }
+      ]
+    }
+  ],
+  "wisdom": {
+    "text": "μηδὲν ἄγαν.",
+    "gloss": {
+      "μηδέν": "nada",
+      "ἄγαν": "demais"
+    },
+    "en": "Nada em excesso.",
+    "attribution": "Máxima délfica, muitas vezes atribuída a um dos Sete Sábios"
+  },
+  "nt": {
+    "ref": "João 10:27 (trecho)",
+    "text": "τὰ πρόβατα τὰ ἐμὰ τῆς φωνῆς μου ἀκούουσιν.",
+    "gloss": {
+      "ἐμά": "minhas (adjetivo neutro plural)",
+      "τῆς φωνῆς": "a voz (genitivo; ἀκούω pede genitivo para aquilo que se ouve)",
+      "μου": "minha (enclítico)"
+    },
+    "en": "As minhas ovelhas ouvem a minha voz.",
+    "note": "Qual palavra é o adjetivo em posição atributiva? (τὰ ἐμά)  Qual palavra é um pronome no genitivo indicando posse? (μου)",
+    "mounce_chapters": "Cap. 9 (adjetivos), Cap. 11 (pronomes pessoais) — leitura complementar",
+    "source_text": "SBLGNT / Westcott–Hort"
+  },
+  "culture": {
+    "title": "Odisseu pensa antes de agir",
+    "text": "O primeiro impulso de Odisseu é sacar a espada e golpear o Ciclope adormecido. Mas ele se contém: a pedra que fecha a entrada é grande demais para todos eles moverem, e, se o Ciclope morresse, eles ficariam presos na caverna. É esse o caráter que os gregos admiravam nele. Ele é polytropos, \"de muitas voltas\", e polymetis, \"de muitos planos\": um homem que pensa primeiro e depois encontra uma saída.\n"
+  },
+  "mastery_html": "<p>Acentos obrigatórios; 80% nos exercícios ex2, ex3, ex5, ex6.</p>",
+  "id": "m1-l4",
+  "title": "O Ciclope come",
+  "greek_title": "Ὁ Κύκλωψ ἐσθίει",
+  "est_minutes": 90,
+  "story_context": "O Ciclope vê os estrangeiros e, sem dizer uma palavra, come dois dos companheiros. Odisseu tem vontade de matá-lo enquanto ele dorme, mas percebe que a pedra enorme deixaria todos presos na caverna. Ele precisa de um plano, e tem um odre de vinho muito forte.\n",
+  "odyssey_ref": "Od. 9.287–316 (aprox.)",
+  "caption": {
+    "gr": "ὁ Κύκλωψ δύο ἑταίρους ἐσθίει.",
+    "en": "O Ciclope come dois companheiros."
+  },
+  "grammar_focus": [
+    "verbos contratos em -αω e -εω",
+    "αὐτός",
+    "formas oblíquas de ἐγώ, σύ, ἡμεῖς, ὑμεῖς",
+    "posição atributiva e predicativa"
+  ],
+  "athenaze_ref": "Cap. 5",
+  "mounce_ref": "Cap. 9, 11, 12, 17",
+  "accents_default": "strict"
+}

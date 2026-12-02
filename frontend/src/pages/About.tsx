@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router";
 import { useDocumentTitle } from "../components/Layout";
+import { useT } from "../i18n";
 
 const EMAIL = "moroni.art.motta@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/moronimotta";
@@ -41,6 +42,7 @@ function burstConfetti(host: HTMLElement) {
 
 export function About() {
   useDocumentTitle("About");
+  const t = useT();
   const photo = useRef<HTMLElement>(null);
   const [kudos, setKudos] = useState(0);
   const giveKudos = () => {
@@ -52,39 +54,35 @@ export function About() {
       <section className="page-banner">
         <div className="container">
           <h1 lang="el">ο άντρας, ο θρύλος, ο ήρωας</h1>
-          <p className="banner-greek">The man, the legend, the hero</p>
+          <p className="banner-greek">{t("The man, the legend, the hero")}</p>
         </div>
       </section>
 
       <main className="container about">
         <div className="about-side">
           <figure className="about-photo" ref={photo}>
-            <img src="/images/moroni.jpg" alt="Moroni Motta, the creator of A Creative Odyssey" width={675} height={900} />
+            <img src="/images/moroni.jpg" alt={t("Moroni Motta, the creator of A Creative Odyssey")} width={675} height={900} />
           </figure>
           <button type="button" className="btn btn-gold btn-block kudos-btn" onClick={giveKudos}>
-            🎉 Give me κῦδος
+            🎉 {t("Give me")} <span lang="grc">κῦδος</span>
           </button>
           <p className="kudos-thanks" role="status">
-            {kudos > 0 && (kudos === 1 ? "Ευχαριστώ! Thank you!" : `Ευχαριστώ! × ${kudos}`)}
+            {kudos > 0 && (kudos === 1 ? `Ευχαριστώ! ${t("Thank you!")}` : `Ευχαριστώ! × ${kudos}`)}
           </p>
         </div>
 
         <div className="about-text">
-          <h2>Χαῖρε! I'm Moroni.</h2>
+          <h2><span lang="grc">Χαῖρε!</span> {t("I'm Moroni.")}</h2>
+          <p>{t("I'm 25, I'm from Brazil, and I study Software Engineering at BYU–Idaho.")}</p>
           <p>
-            I'm 25, I'm from Brazil, and I study Software Engineering at BYU–Idaho.
+            {t("I love biblical studies. I plan to earn a master's degree and then a PhD in the study of religion, and that road runs straight through Greek, so I'm learning it too.")}
           </p>
           <p>
-            I love biblical studies. I plan to earn a master's degree and then a PhD in the study of religion, and that road runs straight
-            through Greek, so I'm learning it too.
-          </p>
-          <p>
-            A Creative Odyssey is my way of making ancient languages easier to approach: lively introductory lessons that are completely free.
-            If you spot a mistake, have an idea, or just want to say hello, I'd love to hear from you.
+            {t("A Creative Odyssey is my way of making ancient languages easier to approach: lively introductory lessons that are completely free. If you spot a mistake, have an idea, or just want to say hello, I'd love to hear from you.")}
           </p>
 
           <div className="card about-contact">
-            <h3>Get in touch</h3>
+            <h3>{t("Get in touch")}</h3>
             <ul>
               <li>
                 <span aria-hidden="true">✉</span> <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
@@ -97,10 +95,10 @@ export function About() {
           </div>
 
           <div className="card about-support">
-            <h3>Support the project</h3>
-            <p>If you like the project and want to help it grow, you can make a one-time gift of any amount.</p>
+            <h3>{t("Support the project")}</h3>
+            <p>{t("If you like the project and want to help it grow, you can make a one-time gift of any amount.")}</p>
             {/* A membership option can go here later. */}
-            <Link className="btn btn-primary" to="/support">☕ Support the project</Link>
+            <Link className="btn btn-primary" to="/support">☕ {t("Support the project")}</Link>
           </div>
         </div>
       </main>

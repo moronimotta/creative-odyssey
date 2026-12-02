@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
+import { useT } from "../i18n";
 import { api } from "../lib/api";
 
 interface DonateStatus {
@@ -18,6 +19,7 @@ export const formatUSD = (cents: number) =>
 
 /** "Pay what you like" donation form. Payment happens on Stripe's own checkout page. */
 export function DonateForm({ compact = false }: { compact?: boolean }) {
+  const t = useT();
   const [status, setStatus] = useState<DonateStatus | null>(null);
   const [preset, setPreset] = useState<number | null>(5);
   const [custom, setCustom] = useState("");
@@ -39,7 +41,7 @@ export function DonateForm({ compact = false }: { compact?: boolean }) {
 
   async function submit(e: FormEvent) {
     e.preventDefault();
-    if (!valid) return setError(`Please choose an amount between ${formatUSD(min)} and ${formatUSD(max)}.`);
+    if (!valid) return setError(t("Please choose an amount between {min} and {max}.", { min: formatUSD(min), max: formatUSD(max) }));
     setError("");
     setBusy(true);
     try {
@@ -56,15 +58,15 @@ export function DonateForm({ compact = false }: { compact?: boolean }) {
   if (loadFailed) {
     return (
       <div className="donate">
-        <p className="donate-note">We couldn't load the donation form just now.</p>
-        <button type="button" className="btn btn-ghost-dark btn-sm donate-submit" onClick={load}>Try again</button>
+        <p className="donate-note">{t("We couldn't load the donation form just now.")}</p>
+        <button type="button" className="btn btn-ghost-dark btn-sm donate-submit" onClick={load}>{t("Try again")}</button>
       </div>
     );
   }
 
   return (
     <form className={`donate${compact ? " donate-compact" : ""}`} onSubmit={submit}>
-      <div className="donate-amounts" role="group" aria-label="Choose an amount">
+      <div className="donate-amounts" role="group" aria-label={t("Choose an amount")}>
         {PRESETS.map((d) => (
           <button key={d} type="button" aria-pressed={preset === d} onClick={() => { setPreset(d); setError(""); }}>
             ${d}
@@ -74,8 +76,8 @@ export function DonateForm({ compact = false }: { compact?: boolean }) {
           <span aria-hidden="true">$</span>
           <input
             inputMode="decimal"
-            placeholder="Other"
-            aria-label="Other amount in US dollars"
+            placeholder={t("Other")}
+            aria-label={t("Other amount in US dollars")}
             value={custom}
             onFocus={() => setPreset(null)}
             onChange={(e) => { setCustom(e.target.value); setPreset(null); setError(""); }}
@@ -84,15 +86,15 @@ export function DonateForm({ compact = false }: { compact?: boolean }) {
       </div>
       {error && <p className="form-error" role="alert">{error}</p>}
       <button className="btn btn-primary donate-submit" disabled={busy || off || !status}>
-        {off ? "Donations open soon" : busy ? "Opening secure checkout…" : `Donate ${valid ? formatUSD(cents) : ""}`.trim()}
+        {off ? t("Donations open soon") : busy ? t("Opening secure checkout…") : valid ? t("Donate {amount}", { amount: formatUSD(cents) }) : t("Donate")}
       </button>
       <p className="donate-note">
         {off
-          ? "Online donations aren't switched on yet. Thank you for wanting to help!"
-          : <>🔒 Secure payment by Stripe. Your card details go straight to Stripe; this site never sees them. One-time gift in US dollars.</>}
+          ? t("Online donations aren't switched on yet. Thank you for wanting to help!")
+          : <>🔒 {t("Secure payment by Stripe. Your card details go straight to Stripe; this site never sees them. One-time gift in US dollars.")}</>}
       </p>
       {status?.test_mode && (
-        <p className="donate-test">Test mode: no real money moves. Use card 4242 4242 4242 4242, any future date and any CVC.</p>
+        <p className="donate-test">{t("Test mode: no real money moves. Use card 4242 4242 4242 4242, any future date and any CVC.")}</p>
       )}
     </form>
   );

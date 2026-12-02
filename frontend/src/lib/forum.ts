@@ -1,4 +1,5 @@
 // Agora (forum) API types and helpers.
+import { getLang, msg, translate } from "../i18n";
 import { api } from "./api";
 
 export interface Category {
@@ -87,20 +88,29 @@ export function initial(name: string): string {
   return DIGRAPHS[plain.slice(0, 2)] ?? LATIN_TO_GREEK[first] ?? "Ω";
 }
 
-/** "3 hours ago", "yesterday", "12 Mar 2026" */
+const tr = (text: string, vars?: Record<string, string | number>) => translate(getLang(), text, vars);
+
+/** "3 hours ago" / "há 3 horas", "yesterday", "12 Mar 2026" */
 export function timeAgo(iso: string, now = Date.now()): string {
   const s = Math.max(0, (now - new Date(iso).getTime()) / 1000);
-  if (s < 60) return "just now";
+  if (s < 60) return tr("just now");
   const m = Math.floor(s / 60);
-  if (m < 60) return `${m} minute${m === 1 ? "" : "s"} ago`;
+  if (m < 60) return m === 1 ? tr("{n} minute ago", { n: m }) : tr("{n} minutes ago", { n: m });
   const h = Math.floor(m / 60);
-  if (h < 24) return `${h} hour${h === 1 ? "" : "s"} ago`;
+  if (h < 24) return h === 1 ? tr("{n} hour ago", { n: h }) : tr("{n} hours ago", { n: h });
   const d = Math.floor(h / 24);
-  if (d === 1) return "yesterday";
-  if (d < 7) return `${d} days ago`;
-  return new Date(iso).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+  if (d === 1) return tr("yesterday");
+  if (d < 7) return tr("{n} days ago", { n: d });
+  return new Date(iso).toLocaleDateString(getLang() === "pt" ? "pt-BR" : "en", { day: "numeric", month: "short", year: "numeric" });
 }
 
-/** plural(2, "reply") → "2 replies"; plural(1, "view") → "1 view" */
-export const plural = (n: number, word: string) =>
-  `${n} ${n === 1 ? word : /[^aeiou]y$/.test(word) ? word.slice(0, -1) + "ies" : word + "s"}`;
+// Category names come from the server in English; shown translated by id.
+const CATEGORY_NAMES: Record<string, string> = {
+  grammar: msg("Grammar questions"),
+  translation: msg("Translation help"),
+  "module-1": msg("Module 1: The Cyclops"),
+  pronunciation: msg("Pronunciation & metre"),
+  symposium: msg("The Symposium (off-topic)"),
+};
+export const categoryName = (c: { id: string; name: string }) => tr(CATEGORY_NAMES[c.id] ?? c.name);
+

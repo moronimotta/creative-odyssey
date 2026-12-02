@@ -5,6 +5,7 @@ import { GreekInput } from "../context/GreekKeyboard";
 import { finalSigma } from "../lib/greek";
 import { avatarColor, forum, initial, type Author } from "../lib/forum";
 import { Gk } from "../lib/text";
+import { useI18n, useT } from "../i18n";
 
 export function Avatar({ author }: { author: Author }) {
   return (
@@ -17,12 +18,13 @@ export function Avatar({ author }: { author: Author }) {
 
 /** The author's name, with a crown for admins. */
 export function AuthorName({ author }: { author: Author }) {
+  const t = useT();
   return (
     <>
       {author.name}
       {author.is_admin && (
-        <span className="admin-badge" title="Admin of A Creative Odyssey">
-          <span aria-hidden="true">👑</span> Admin
+        <span className="admin-badge" title={t("Admin of A Creative Odyssey")}>
+          <span aria-hidden="true">👑</span> {t("Admin")}
         </span>
       )}
     </>
@@ -68,15 +70,16 @@ export function PostBody({ text }: { text: string }) {
 
 /** 🏺 "Pour a libation": the Agora's like button. */
 export function LibationButton({ kind, id, count, liked }: { kind: "t" | "r"; id: number; count: number; liked: boolean }) {
+  const { t, plural } = useI18n();
   const { user } = useAuth();
   const location = useLocation();
   const [state, setState] = useState({ count, liked });
   const [busy, setBusy] = useState(false);
-  const label = `${state.count} ${state.count === 1 ? "libation" : "libations"}`;
+  const label = plural(state.count, "libation", "libations");
 
   if (!user) {
     return (
-      <Link className="libation" to={`/login?next=${encodeURIComponent(location.pathname)}`} title="Log in to pour a libation">
+      <Link className="libation" to={`/login?next=${encodeURIComponent(location.pathname)}`} title={t("Log in to pour a libation")}>
         🏺 {label}
       </Link>
     );
@@ -96,7 +99,7 @@ export function LibationButton({ kind, id, count, liked }: { kind: "t" | "r"; id
   }
   return (
     <button type="button" className={`libation${state.liked ? " poured" : ""}`} aria-pressed={state.liked} onClick={toggle} disabled={busy}
-      title={state.liked ? "Take back your libation" : "Pour a libation (like this post)"}>
+      title={state.liked ? t("Take back your libation") : t("Pour a libation (like this post)")}>
       🏺 {label}
     </button>
   );
@@ -104,6 +107,7 @@ export function LibationButton({ kind, id, count, liked }: { kind: "t" | "r"; id
 
 /** Insert Greek into a textarea: type Beta Code (or use the keyboard), then insert it at the cursor. */
 function GreekInserter({ onInsert }: { onInsert(text: string): void }) {
+  const t = useT();
   const [greek, setGreek] = useState("");
   const insert = () => {
     if (!greek.trim()) return;
@@ -118,9 +122,9 @@ function GreekInserter({ onInsert }: { onInsert(text: string): void }) {
         insert();
       }
     }}>
-      <GreekInput value={greek} onChange={setGreek} placeholder="Type Greek: lo/gos → λόγος" ariaLabel="Greek to insert" />
+      <GreekInput value={greek} onChange={setGreek} placeholder={t("Type Greek: lo/gos → λόγος")} ariaLabel={t("Greek to insert")} />
       <button type="button" className="btn btn-ghost-dark btn-sm" disabled={!greek.trim()} onClick={insert}>
-        Insert Greek
+        {t("Insert Greek")}
       </button>
     </div>
   );
@@ -142,6 +146,7 @@ export function Composer({
   label: string;
   children?: ReactNode;
 }) {
+  const t = useT();
   const area = useRef<HTMLTextAreaElement>(null);
   const insert = (text: string) => {
     const el = area.current;
@@ -161,7 +166,7 @@ export function Composer({
         <textarea ref={area} className="text-input" rows={rows} value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} maxLength={10000} />
       </label>
       <GreekInserter onInsert={insert} />
-      <p className="composer-help">Plain text. Leave a blank line between paragraphs; start a line with <code>&gt; </code> to quote.</p>
+      <p className="composer-help">{t("Plain text. Leave a blank line between paragraphs; start a line with > to quote.")}</p>
       {children}
     </div>
   );

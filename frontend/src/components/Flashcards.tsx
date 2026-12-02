@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { shuffle } from "../lib/mastery";
 import type { Vocab } from "../lib/types";
+import { useT } from "../i18n";
 
 export function Flashcards({ vocab, seen, onSeen }: { vocab: Vocab[]; seen: string[]; onSeen(id: string): void }) {
+  const t = useT();
   const [deck, setDeck] = useState(vocab);
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -26,10 +28,10 @@ export function Flashcards({ vocab, seen, onSeen }: { vocab: Vocab[]; seen: stri
   return (
     <div className="flashcards">
       <div className="fc-head">
-        <h3>Flashcards</h3>
+        <h3>{t("Flashcards")}</h3>
         <div className="fc-tools">
           <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => { setDir((d) => (d === "gr" ? "en" : "gr")); setFlipped(false); }}>
-            {dir === "gr" ? "Greek → English" : "English → Greek"}
+            {dir === "gr" ? t("Greek → English") : t("English → Greek")}
           </button>
           <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => { setDeck(shuffle(vocab)); setI(0); setFlipped(false); }}>
             Shuffle
@@ -46,13 +48,13 @@ export function Flashcards({ vocab, seen, onSeen }: { vocab: Vocab[]; seen: stri
           ) : (
             <span className="fc-en">{card.en}</span>
           )}
-          {!flipped && <small className="fc-hint">tap to flip</small>}
+          {!flipped && <small className="fc-hint">{t("tap to flip")}</small>}
         </span>
       </button>
       {flipped && (
         <div className="fc-rate">
-          <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => next(false)}>Again</button>
-          <button type="button" className="btn btn-sm btn-olive" onClick={() => next(true)}>Got it</button>
+          <button type="button" className="btn btn-sm btn-ghost-dark" onClick={() => next(false)}>{t("Again")}</button>
+          <button type="button" className="btn btn-sm btn-olive" onClick={() => next(true)}>{t("Got it")}</button>
         </div>
       )}
       <p className="fc-count">

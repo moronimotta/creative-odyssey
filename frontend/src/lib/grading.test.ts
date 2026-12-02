@@ -44,3 +44,12 @@ describe("gradeUnit", () => {
     expect(gradeUnit({ kind: "self", key: "0", prompt: "", model: "" }, "", {}, ctx)).toBeNull();
   });
 });
+
+describe("answers typed in Portuguese", () => {
+  it("accepts a name with or without accents, in either language's spelling", () => {
+    const u: Unit = { kind: "exact", key: "0", item: { gr: "Ποσειδῶν", accepted: ["Posêidon", "Poseidon"] } };
+    expect(gradeUnit(u, "poseidon", {}, ctx)?.ok).toBe(true);
+    expect(gradeUnit(u, "Posêidon", {}, ctx)?.ok).toBe(true);
+    expect(gradeUnit(u, "Netuno", {}, ctx)?.ok).toBe(false);
+  });
+});

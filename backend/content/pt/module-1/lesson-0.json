@@ -1,0 +1,651 @@
+{
+  "n": 0,
+  "heading": "Letras e sons (Γράμματα)",
+  "alphabet": [
+    {
+      "upper": "Α",
+      "lower": "α",
+      "name": "ἄλφα",
+      "sound": "a de “pá” (breve); o longo é o mesmo som, só que mais demorado",
+      "ipa": "a / aː"
+    },
+    {
+      "upper": "Β",
+      "lower": "β",
+      "name": "βῆτα",
+      "sound": "b",
+      "ipa": "b"
+    },
+    {
+      "upper": "Γ",
+      "lower": "γ",
+      "name": "γάμμα",
+      "sound": "g de “gato”; **n** de “manga” antes de γ κ ξ χ",
+      "ipa": "g / ŋ"
+    },
+    {
+      "upper": "Δ",
+      "lower": "δ",
+      "name": "δέλτα",
+      "sound": "d",
+      "ipa": "d"
+    },
+    {
+      "upper": "Ε",
+      "lower": "ε",
+      "name": "ἒ ψιλόν",
+      "sound": "e fechado de “ele” (breve)",
+      "ipa": "e"
+    },
+    {
+      "upper": "Ζ",
+      "lower": "ζ",
+      "name": "ζῆτα",
+      "sound": "zd, como o “sd” de “desde”",
+      "ipa": "zd"
+    },
+    {
+      "upper": "Η",
+      "lower": "η",
+      "name": "ἦτα",
+      "sound": "e longo e aberto, como em “é”",
+      "ipa": "ɛː"
+    },
+    {
+      "upper": "Θ",
+      "lower": "θ",
+      "name": "θῆτα",
+      "sound": "t seguido de um sopro de ar",
+      "ipa": "tʰ"
+    },
+    {
+      "upper": "Ι",
+      "lower": "ι",
+      "name": "ἰῶτα",
+      "sound": "i de “pipa” (breve) ou de “aqui” (longo)",
+      "ipa": "i / iː"
+    },
+    {
+      "upper": "Κ",
+      "lower": "κ",
+      "name": "κάππα",
+      "sound": "k",
+      "ipa": "k"
+    },
+    {
+      "upper": "Λ",
+      "lower": "λ",
+      "name": "λάμβδα",
+      "sound": "l",
+      "ipa": "l"
+    },
+    {
+      "upper": "Μ",
+      "lower": "μ",
+      "name": "μῦ",
+      "sound": "m",
+      "ipa": "m"
+    },
+    {
+      "upper": "Ν",
+      "lower": "ν",
+      "name": "νῦ",
+      "sound": "n",
+      "ipa": "n"
+    },
+    {
+      "upper": "Ξ",
+      "lower": "ξ",
+      "name": "ξῖ",
+      "sound": "x de “táxi” (ks)",
+      "ipa": "ks"
+    },
+    {
+      "upper": "Ο",
+      "lower": "ο",
+      "name": "ὂ μικρόν",
+      "sound": "o fechado de “ovo” (breve)",
+      "ipa": "o"
+    },
+    {
+      "upper": "Π",
+      "lower": "π",
+      "name": "πῖ",
+      "sound": "p",
+      "ipa": "p"
+    },
+    {
+      "upper": "Ρ",
+      "lower": "ρ",
+      "name": "ῥῶ",
+      "sound": "r vibrante, como em “caro”",
+      "ipa": "r"
+    },
+    {
+      "upper": "Σ",
+      "lower": "σ ς",
+      "name": "σίγμα",
+      "sound": "s de “sapo” (ς no fim da palavra)",
+      "ipa": "s"
+    },
+    {
+      "upper": "Τ",
+      "lower": "τ",
+      "name": "ταῦ",
+      "sound": "t",
+      "ipa": "t"
+    },
+    {
+      "upper": "Υ",
+      "lower": "υ",
+      "name": "ὒ ψιλόν",
+      "sound": "como o *u* francês / o *ü* alemão",
+      "ipa": "y / yː"
+    },
+    {
+      "upper": "Φ",
+      "lower": "φ",
+      "name": "φῖ",
+      "sound": "p seguido de um sopro de ar",
+      "ipa": "pʰ"
+    },
+    {
+      "upper": "Χ",
+      "lower": "χ",
+      "name": "χῖ",
+      "sound": "k seguido de um sopro de ar",
+      "ipa": "kʰ"
+    },
+    {
+      "upper": "Ψ",
+      "lower": "ψ",
+      "name": "ψῖ",
+      "sound": "ps de “lapso”",
+      "ipa": "ps"
+    },
+    {
+      "upper": "Ω",
+      "lower": "ω",
+      "name": "ὦ μέγα",
+      "sound": "o longo e aberto, como em “avó”",
+      "ipa": "ɔː"
+    }
+  ],
+  "alphabet_html": "<p>A pronúncia aqui é o esquema do <strong>ático clássico restaurado</strong> (uma aproximação, pensada para ser fácil e consistente). O AFI serve de referência; as dicas em português são aproximadas.</p>\n<p><strong>Vogais longas e breves.</strong> <span lang=\"grc\" class=\"greek\">ε</span> e <span lang=\"grc\" class=\"greek\">ο</span> são sempre breves; <span lang=\"grc\" class=\"greek\">η</span> e <span lang=\"grc\" class=\"greek\">ω</span> são sempre longas; <span lang=\"grc\" class=\"greek\">α, ι, υ</span> podem ser uma coisa ou outra.</p>\n<p><strong>Ditongos</strong> (duas vogais, uma sílaba): <span lang=\"grc\" class=\"greek\">αι</span> (como em &quot;pai&quot;), <span lang=\"grc\" class=\"greek\">ει</span> (como em &quot;lei&quot;), <span lang=\"grc\" class=\"greek\">οι</span> (como em &quot;boi&quot;), <span lang=\"grc\" class=\"greek\">υι</span> (ü + i juntos), <span lang=\"grc\" class=\"greek\">αυ</span> (como em &quot;mau&quot;), <span lang=\"grc\" class=\"greek\">ευ</span> (e + u juntos, como em &quot;meu&quot;), <span lang=\"grc\" class=\"greek\">ου</span> (como em &quot;lua&quot;). Repare que <span lang=\"grc\" class=\"greek\">ει</span> e <span lang=\"grc\" class=\"greek\">ου</span> representam vogais longas simples.</p>\n<p><strong>Iota subscrito.</strong> <span lang=\"grc\" class=\"greek\">ᾳ ῃ ῳ</span> são vogais longas com um pequeno <span lang=\"grc\" class=\"greek\">ι</span> embaixo. Neste curso ele não é pronunciado.</p>\n<p><strong>Espíritos.</strong> Toda palavra que começa com vogal (ou com <span lang=\"grc\" class=\"greek\">ρ</span>) leva um sinal: <strong>áspero</strong> <span lang=\"grc\" class=\"greek\">῾</span> = um som de <em>h</em> aspirado, como o h do inglês (<span lang=\"grc\" class=\"greek\">ἑταῖρος</span> <em>hetairos</em>); <strong>brando</strong> <span lang=\"grc\" class=\"greek\">᾿</span> = sem <em>h</em> (<span lang=\"grc\" class=\"greek\">ἄνθρωπος</span>). Num ditongo o sinal vai na segunda vogal (<span lang=\"grc\" class=\"greek\">οὐ, εὐ</span>). O <span lang=\"grc\" class=\"greek\">ρ</span> inicial sempre tem espírito áspero: <span lang=\"grc\" class=\"greek\">ῥ</span>.</p>\n<p><strong>Acentos.</strong> Agudo ´, grave `, circunflexo <span lang=\"grc\" class=\"greek\">῀</span>. Neste curso, leia a palavra com a tônica na sílaba acentuada. Aprenda o acento de cada palavra como parte da sua grafia; as regras vêm aos poucos.</p>\n<p><strong>Pontuação.</strong> O ponto de interrogação grego é <strong>;</strong> e o ponto alto <strong>·</strong> funciona como os nossos dois-pontos ou ponto e vírgula.</p>\n<p><strong>Sílabas.</strong> Uma vogal ou ditongo por sílaba. Uma consoante sozinha entre vogais vai com a vogal seguinte (<span lang=\"grc\" class=\"greek\">Ὀ-δυσ-σεύς</span>: consoantes dobradas se separam).</p>",
+  "vocab": [
+    {
+      "gr": "Ὀδυσσεύς",
+      "en": "Odisseu",
+      "pos": "name",
+      "translit": "o-dus-SEUS",
+      "freq_tier": "extra",
+      "id": "m1-l0-v0"
+    },
+    {
+      "gr": "Κύκλωψ",
+      "en": "Ciclope",
+      "pos": "name",
+      "translit": "KÜ-klōps",
+      "freq_tier": "extra",
+      "id": "m1-l0-v1"
+    },
+    {
+      "gr": "Πολύφημος",
+      "en": "Polifemo",
+      "pos": "name",
+      "translit": "po-LÜ-phē-mos",
+      "freq_tier": "extra",
+      "id": "m1-l0-v2"
+    },
+    {
+      "gr": "Ζεύς",
+      "en": "Zeus",
+      "pos": "name",
+      "translit": "ZDEUS",
+      "freq_tier": "extra",
+      "id": "m1-l0-v3"
+    },
+    {
+      "gr": "Ἀθηνᾶ",
+      "en": "Atena",
+      "pos": "name",
+      "translit": "a-thē-NAA",
+      "freq_tier": "extra",
+      "id": "m1-l0-v4"
+    },
+    {
+      "gr": "Ποσειδῶν",
+      "en": "Posêidon",
+      "pos": "name",
+      "translit": "po-sei-DŌN",
+      "freq_tier": "extra",
+      "id": "m1-l0-v5"
+    },
+    {
+      "gr": "Τροία",
+      "en": "Troia",
+      "pos": "name",
+      "translit": "TROI-a",
+      "freq_tier": "extra",
+      "id": "m1-l0-v6"
+    },
+    {
+      "gr": "Ἰθάκη",
+      "en": "Ítaca",
+      "pos": "name",
+      "translit": "i-THA-kē",
+      "freq_tier": "extra",
+      "id": "m1-l0-v7"
+    },
+    {
+      "gr": "Πηνελόπη",
+      "en": "Penélope",
+      "pos": "name",
+      "translit": "pē-ne-LO-pē",
+      "freq_tier": "extra",
+      "id": "m1-l0-v8"
+    },
+    {
+      "gr": "Τηλέμαχος",
+      "en": "Telêmaco",
+      "pos": "name",
+      "translit": "tē-LE-ma-khos",
+      "freq_tier": "extra",
+      "id": "m1-l0-v9"
+    },
+    {
+      "gr": "Κίρκη",
+      "en": "Circe",
+      "pos": "name",
+      "translit": "KIR-kē",
+      "freq_tier": "extra",
+      "id": "m1-l0-v10"
+    },
+    {
+      "gr": "Καλυψώ",
+      "en": "Calipso",
+      "pos": "name",
+      "translit": "ka-lüp-SŌ",
+      "freq_tier": "extra",
+      "id": "m1-l0-v11"
+    },
+    {
+      "gr": "Ναυσικάα",
+      "en": "Nausícaa",
+      "pos": "name",
+      "translit": "nau-si-KA-a",
+      "freq_tier": "extra",
+      "id": "m1-l0-v12"
+    },
+    {
+      "gr": "Αἴολος",
+      "en": "Éolo",
+      "pos": "name",
+      "translit": "AI-o-los",
+      "freq_tier": "extra",
+      "id": "m1-l0-v13"
+    },
+    {
+      "gr": "Σειρῆνες",
+      "en": "as Sereias",
+      "pos": "name",
+      "translit": "sei-RĒ-nes",
+      "freq_tier": "extra",
+      "id": "m1-l0-v14"
+    },
+    {
+      "gr": "Σκύλλα",
+      "en": "Cila",
+      "pos": "name",
+      "translit": "SKÜL-la",
+      "freq_tier": "extra",
+      "id": "m1-l0-v15"
+    },
+    {
+      "gr": "Χάρυβδις",
+      "en": "Caríbdis",
+      "pos": "name",
+      "translit": "KHA-rüb-dis",
+      "freq_tier": "extra",
+      "id": "m1-l0-v16"
+    },
+    {
+      "gr": "Ὅμηρος",
+      "en": "Homero",
+      "pos": "name",
+      "translit": "HO-mē-ros",
+      "freq_tier": "extra",
+      "id": "m1-l0-v17"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m1l0-ex1",
+      "type": "match",
+      "title": "Nomes das letras",
+      "instructions": "Relacione cada letra ao seu nome.",
+      "generate_from": "alphabet_table"
+    },
+    {
+      "id": "m1l0-ex2",
+      "type": "translate_gr_en",
+      "title": "Letras gregas → grafia em português",
+      "instructions": "Leia cada nome em voz alta e digite a grafia usual em português.",
+      "mode": "autograde_exact_set",
+      "items": [
+        {
+          "gr": "Ζεύς",
+          "accepted": [
+            "Zeus"
+          ]
+        },
+        {
+          "gr": "Κίρκη",
+          "accepted": [
+            "Circe",
+            "Kirke"
+          ]
+        },
+        {
+          "gr": "Ἰθάκη",
+          "accepted": [
+            "Ítaca",
+            "Ithake",
+            "Ithaca"
+          ]
+        },
+        {
+          "gr": "Τροία",
+          "accepted": [
+            "Troia",
+            "Troy"
+          ]
+        },
+        {
+          "gr": "Σκύλλα",
+          "accepted": [
+            "Cila",
+            "Skylla",
+            "Scylla"
+          ]
+        },
+        {
+          "gr": "Πηνελόπη",
+          "accepted": [
+            "Penélope",
+            "Penelope"
+          ]
+        },
+        {
+          "gr": "Ἀθηνᾶ",
+          "accepted": [
+            "Atena",
+            "Athene",
+            "Athena"
+          ]
+        },
+        {
+          "gr": "Σειρῆνες",
+          "accepted": [
+            "Sereias",
+            "Seirenes",
+            "Sirens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex3",
+      "type": "translate_en_gr",
+      "title": "Português → letras gregas",
+      "instructions": "Escreva cada nome em letras gregas. Neste exercício, acentos e espíritos são opcionais.",
+      "grading": "marks_optional",
+      "items": [
+        {
+          "en": "Zeus",
+          "accepted": [
+            "Ζεύς"
+          ]
+        },
+        {
+          "en": "Circe",
+          "accepted": [
+            "Κίρκη"
+          ]
+        },
+        {
+          "en": "Troia",
+          "accepted": [
+            "Τροία"
+          ]
+        },
+        {
+          "en": "Homero",
+          "accepted": [
+            "Ὅμηρος"
+          ]
+        },
+        {
+          "en": "Ciclope",
+          "accepted": [
+            "Κύκλωψ"
+          ]
+        },
+        {
+          "en": "Posêidon",
+          "accepted": [
+            "Ποσειδῶν"
+          ]
+        },
+        {
+          "en": "Calipso",
+          "accepted": [
+            "Καλυψώ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex4",
+      "type": "mcq",
+      "title": "Ditongos e vogais longas",
+      "instructions": "Qual par de vogais está na parte sublinhada?",
+      "items": [
+        {
+          "q": "οἶνος: qual ditongo?",
+          "options": [
+            "αι",
+            "οι",
+            "ου",
+            "ει"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ναῦς: qual ditongo?",
+          "options": [
+            "αυ",
+            "ευ",
+            "ου",
+            "αι"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Ζεύς: qual ditongo?",
+          "options": [
+            "αυ",
+            "ευ",
+            "ου",
+            "ει"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ποσειδῶν: qual par forma um único som de 'e' longo, como em 'lei'?",
+          "options": [
+            "ει",
+            "οι",
+            "αι",
+            "ευ"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Αἴολος: qual ditongo?",
+          "options": [
+            "αι",
+            "οι",
+            "ει",
+            "αυ"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Σειρῆνες: qual par está no começo (depois do Σ)?",
+          "options": [
+            "ει",
+            "αι",
+            "ου",
+            "οι"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex5",
+      "type": "mcq",
+      "title": "Conte as sílabas",
+      "instructions": "Quantas sílabas? (Uma por vogal ou ditongo.)",
+      "items": [
+        {
+          "q": "Ὀδυσσεύς",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Κύκλωψ",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἑταῖρος",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        },
+        {
+          "q": "ἄνθρωπος",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ναυσικάα",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ποσειδῶν",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "m1l0-ex6",
+      "type": "mcq",
+      "title": "Espíritos",
+      "instructions": "A palavra começa com som de h aspirado?",
+      "items": [
+        {
+          "q": "ἑταῖρος",
+          "options": [
+            "sim (áspero)",
+            "não (brando)"
+          ],
+          "a": 0
+        },
+        {
+          "q": "ἄνθρωπος",
+          "options": [
+            "sim (áspero)",
+            "não (brando)"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Ὅμηρος",
+          "options": [
+            "sim (áspero)",
+            "não (brando)"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Ἰθάκη",
+          "options": [
+            "sim (áspero)",
+            "não (brando)"
+          ],
+          "a": 1
+        }
+      ]
+    }
+  ],
+  "nt": {
+    "ref": "João 1:1a",
+    "text": "Ἐν ἀρχῇ ἦν ὁ λόγος.",
+    "translit": "en ar-KHĒ ēn ho LO-gos",
+    "gloss": {
+      "ἐν": "em, no",
+      "ἀρχῇ": "princípio",
+      "ἦν": "era",
+      "ὁ": "o",
+      "λόγος": "palavra, Verbo"
+    },
+    "en": "No princípio era o Verbo.",
+    "task": "Leia em voz alta. Conte as sílabas de ἀρχῇ. Que sinal é esse embaixo do η?",
+    "mounce_chapters": "Cap. 3–4 (alfabeto, pontuação) — leitura complementar",
+    "source_text": "Westcott–Hort / SBLGNT (idênticos aqui)"
+  },
+  "culture": {
+    "title": "De onde vieram as letras",
+    "text": "Os gregos tomaram o alfabeto dos fenícios por volta de 800 a.C. e fizeram uma mudança brilhante: usaram alguns sinais de consoantes fenícios para representar vogais. Os nomes alfa e beta vêm das duas primeiras letras fenícias, aleph e beth. Os poemas de Homero foram feitos primeiro para serem ouvidos e recitados de memória; foram postos por escrito, talvez por volta de 700 a.C., quando o novo alfabeto já existia. Quando você aprende estas 24 letras, consegue ler os mesmos sinais que os primeiros escribas escreveram.\n"
+  },
+  "mastery_html": "<p>Faça os exercícios ex1–ex6 com 80%; leia os 18 nomes em voz alta (ou com a transliteração escondida).</p>",
+  "id": "m1-l0",
+  "title": "Letras e sons",
+  "greek_title": "Γράμματα",
+  "est_minutes": 60,
+  "story_context": "Antes de conhecer Odisseu, conhecemos o nome dele e os nomes das pessoas e lugares da sua história. Você vai aprender a lê-los e escrevê-los em letras gregas.\n",
+  "odyssey_ref": "Nomes ao longo do poema",
+  "caption": {
+    "gr": "Ὀδυσσεύς",
+    "en": "Odisseu",
+    "note": "Espaço para imagem: pintura de vaso em estilo retrato de Odisseu (domínio público). O aluno lê a palavra sozinha em voz alta."
+  }
+}
