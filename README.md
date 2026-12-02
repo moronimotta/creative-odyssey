@@ -17,12 +17,13 @@ backend/                         Go server (gin + gorm + pure-Go SQLite + bcrypt
   server/content.go              lesson data, dictionary, progress API
   server/forum.go                the Agora: threads, replies, libations (likes)
   server/server_test.go
+  content/dictionary.json        generated dictionary — public
+  content/module-1/*.json        generated lesson data — served only to logged-in users
+                                 (embedded in the server binary, so deploys need no extra files)
 content/
   greek-module-1-spec.md         source of truth for Module 1
   dictionary-origins.yaml        word origins + English derivatives for the dictionary
-  build/dictionary.json          generated dictionary — public
-  build/module-1/*.json          generated lesson data — served only to logged-in users
-tools/build_content.rb           spec → content/build (stock Ruby, no gems)
+tools/build_content.rb           spec → backend/content (stock Ruby, no gems)
 frontend/                        React + TypeScript + Vite single-page app
   src/main.tsx                   routes
   src/context/                   Auth, Progress (autosave), GreekKeyboard + GreekInput
@@ -102,7 +103,7 @@ file to start fresh).
 | `DATABASE_URL` | – | Postgres URL (e.g. Neon). When set, it's used instead of SQLite |
 | `DATABASE_PATH` | `odyssey.db` | SQLite file, used when `DATABASE_URL` isn't set |
 | `FRONTEND_DIR` | `../frontend/dist` | the built React app |
-| `CONTENT_DIR` | `../content/build` | lesson JSON, login required |
+| `CONTENT_DIR` | – | lesson JSON folder; by default the copy built into the server (`backend/content`) |
 | `COOKIE_SECURE` | `false` | **set `true` in production** (HTTPS) |
 | `PUBLIC_URL` | `http://localhost:$PORT` | the site's address; Stripe sends donors back here |
 | `RESEND_API_KEY` | – | [Resend](https://resend.com) key for emails; when unset, emails are printed to the server log (handy locally) |
@@ -179,6 +180,16 @@ On the host, set these as secrets/environment variables (never in git):
 
 The server listens on `$PORT` (8080 in the image). Admin commands use the same binary inside the container:
 `/app/server admin grant you@example.com`.
+
+### On Vercel
+
+`vercel.json` deploys two services from this repo: **frontend** (the Vite app, public at `/`) and **backend** (the Go
+server, public at `/api/*`). The browser calls `/api/...` on the same domain, so the services never call each other and
+no bindings are needed. On Vercel the server turns on secure cookies, release mode and the visitor-IP header by itself;
+set `DATABASE_URL`, `PUBLIC_URL`, `RESEND_API_KEY`, `EMAIL_FROM` and `STRIPE_SECRET_KEY` in the project's Environment
+Variables. Run admin commands from your own machine with `DATABASE_URL` pointing at the same database.
+
+Rate limits are kept in memory, so on Vercel each running instance counts separately (looser limits than on one server).
 
 ## Contributing and licences
 

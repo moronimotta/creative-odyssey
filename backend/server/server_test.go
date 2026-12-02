@@ -74,6 +74,7 @@ func (c *client) do(method, path string, body any, want int) map[string]any {
 func setup(t *testing.T, opts ...func(*config.Config)) (*client, string) {
 	t.Helper()
 	gin.SetMode(gin.TestMode)
+	forgotMinDuration = 0
 	dir := t.TempDir()
 	testTarget = testDatabase(t, dir)
 	database, err := db.Connect(testTarget)
@@ -393,5 +394,34 @@ func TestClientIPBehindProxy(t *testing.T) {
 	// Render/Railway style: X-Forwarded-For from a trusted proxy range.
 	if ip := ipOf(func(c *config.Config) { c.TrustedProxies = []string{"192.0.2.0/24"} }, spoof); ip != "6.6.6.6" {
 		t.Fatalf("trusted proxy ClientIP = %s", ip)
+	}
+}
+
+func TestAllowedOrigins(t *testing.T) {
+	c, _ := setup(t, func(cfg *config.Config) { cfg.AllowedOrigins = []string{"acreativeodyssey.com"} })
+	// The public domain is accepted even when the request's Host is an internal one…
+	if rec := c.send("POST", "/api/auth/signup", sailor, map[string]string{"Origin": "https://acreativeodyssey.com"}); rec.Code != 201 {
+		t.Fatalf("public origin: %d %s", rec.Code, rec.Body.String())
+	}
+	// …and any other site is still refused.
+	other := &client{t: t, router: c.router}
+	if rec := other.send("POST", "/api/auth/login", sailor, map[string]string{"Origin": "https://acreativeodyssey.com.evil.example"}); rec.Code != 403 {
+		t.Fatalf("lookalike origin: %d", rec.Code)
+	}
+}
+
+func TestEmbeddedLessonData(t *testing.T) {
+	c, _ := setup(t, func(cfg *config.Config) { cfg.ContentDir = "" }) // the copy built into the binary
+	if out := c.do("GET", "/api/dictionary", nil, 200); out == nil {
+		t.Fatal("no dictionary")
+	}
+	c.signupVerified(sailor)
+	rec := c.send("GET", "/api/modules/1/lesson-3.json", nil, nil)
+	if rec.Code != 200 || !strings.Contains(rec.Body.String(), "m1-l3") {
+		t.Fatalf("embedded lesson: %d", rec.Code)
+	}
+	again := c.send("GET", "/api/modules/1/lesson-3.json", nil, map[string]string{"If-None-Match": rec.Header().Get("ETag")})
+	if again.Code != 304 {
+		t.Fatalf("revalidation: %d", again.Code)
 	}
 }

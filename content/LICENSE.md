@@ -1,7 +1,7 @@
 # Course content licence
 
 The course content of **A Creative Odyssey** (everything in this `content/` folder: lessons, readings, exercises, tests,
-the dictionary and its word origins) is © 2026 Moroni Arthur Motta and contributors, licensed under
+the dictionary and its word origins, and the lesson data generated from it in `backend/content/`) is © 2026 Moroni Arthur Motta and contributors, licensed under
 **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.
 
 Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode

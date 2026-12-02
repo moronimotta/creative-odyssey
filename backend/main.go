@@ -14,6 +14,8 @@ import (
 	"os"
 	"time"
 
+	"github.com/gin-gonic/gin"
+
 	"creativeodyssey/config"
 	"creativeodyssey/db"
 	"creativeodyssey/server"
@@ -21,6 +23,9 @@ import (
 
 func main() {
 	cfg := config.Load()
+	if cfg.OnVercel && os.Getenv("GIN_MODE") == "" {
+		gin.SetMode(gin.ReleaseMode)
+	}
 
 	database, err := db.Connect(cfg.Database)
 	if err != nil {

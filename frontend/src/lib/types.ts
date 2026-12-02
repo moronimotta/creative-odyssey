@@ -1,4 +1,4 @@
-// Shapes of the generated lesson data (content/build/module-1/*.json, see tools/build_content.rb).
+// Shapes of the generated lesson data (backend/content/module-1/*.json, see tools/build_content.rb).
 
 export type GradingMode = "strict" | "accents_optional" | "marks_optional";
 

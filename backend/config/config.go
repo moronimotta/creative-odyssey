@@ -2,6 +2,7 @@ package config
 
 import (
 	"log"
+	"net/url"
 	"os"
 	"strconv"
 	"strings"
@@ -14,7 +15,7 @@ type Config struct {
 	Database string
 	// Built React app (frontend/dist, from `npm run build`).
 	FrontendDir string
-	// Generated lesson JSON (tools/build_content.rb). Served only to logged-in users.
+	// Lesson JSON folder. Empty (the default) = the copy embedded in the binary (backend/content).
 	ContentDir string
 	// Set true in production (HTTPS) so the session cookie is never sent over plain HTTP.
 	CookieSecure bool
@@ -34,6 +35,11 @@ type Config struct {
 	// TrustedProxies lists proxy addresses/CIDRs whose X-Forwarded-For is believed (Render, Railway, nginx…).
 	ClientIPHeader string
 	TrustedProxies []string
+	// Hosts whose pages may send POST/PUT/DELETE to the API, besides the request's own Host:
+	// PUBLIC_URL's host, plus this deployment's Vercel URLs when running on Vercel.
+	AllowedOrigins []string
+	// OnVercel is true when Vercel runs the server (it sets VERCEL=1).
+	OnVercel bool
 }
 
 func Load() Config {
@@ -41,8 +47,8 @@ func Load() Config {
 		Port:         env("PORT", "8090"),
 		Database:     env("DATABASE_URL", env("DATABASE_PATH", "odyssey.db")),
 		FrontendDir:  env("FRONTEND_DIR", "../frontend/dist"),
-		ContentDir:   env("CONTENT_DIR", "../content/build"),
-		CookieSecure: envBool("COOKIE_SECURE", false),
+		ContentDir:   os.Getenv("CONTENT_DIR"),
+		CookieSecure: envBool("COOKIE_SECURE", os.Getenv("VERCEL") == "1"), // Vercel is always HTTPS
 		SessionTTL:   30 * 24 * time.Hour,
 	}
 	cfg.PublicURL = strings.TrimRight(env("PUBLIC_URL", "http://localhost:"+cfg.Port), "/")
@@ -50,7 +56,19 @@ func Load() Config {
 	cfg.StripeAPIBase = "https://api.stripe.com"
 	cfg.ResendAPIKey = strings.TrimSpace(os.Getenv("RESEND_API_KEY"))
 	cfg.EmailFrom = env("EMAIL_FROM", "A Creative Odyssey <onboarding@resend.dev>")
+	cfg.OnVercel = os.Getenv("VERCEL") == "1"
 	cfg.ClientIPHeader = strings.TrimSpace(os.Getenv("CLIENT_IP_HEADER"))
+	if cfg.ClientIPHeader == "" && cfg.OnVercel {
+		cfg.ClientIPHeader = "X-Real-IP" // set by Vercel's edge to the visitor's IP
+	}
+	if u, err := url.Parse(cfg.PublicURL); err == nil && u.Host != "" {
+		cfg.AllowedOrigins = append(cfg.AllowedOrigins, u.Host)
+	}
+	for _, k := range []string{"VERCEL_URL", "VERCEL_BRANCH_URL", "VERCEL_PROJECT_PRODUCTION_URL"} {
+		if h := strings.TrimSpace(os.Getenv(k)); h != "" {
+			cfg.AllowedOrigins = append(cfg.AllowedOrigins, h)
+		}
+	}
 	for _, p := range strings.Split(os.Getenv("TRUSTED_PROXIES"), ",") {
 		if p = strings.TrimSpace(p); p != "" {
 			cfg.TrustedProxies = append(cfg.TrustedProxies, p)

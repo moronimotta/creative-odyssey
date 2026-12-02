@@ -329,12 +329,16 @@ func (s *Server) forgotPassword(c *gin.Context) {
 		errorJSON(c, http.StatusTooManyRequests, "Too many attempts. Please wait a while and try again.")
 		return
 	}
+	// Answer in the same time whether or not the account exists (sending an email takes a moment),
+	// so timing can't reveal who has an account.
+	start := time.Now()
 	var user db.User
 	if err := s.db.Where("email = ?", email).First(&user).Error; err == nil {
 		if err := s.sendPasswordReset(s.db, user); err != nil {
 			log.Printf("ERROR reset email for user %d: %v", user.ID, err)
 		}
 	}
+	padTo(start, forgotMinDuration)
 	c.JSON(http.StatusOK, gin.H{"message": "If an account uses that email, a reset link is on its way. It works for 1 hour."})
 }
 
@@ -399,4 +403,14 @@ func requireVerified(c *gin.Context) {
 		return
 	}
 	c.Next()
+}
+
+// forgotMinDuration is how long "forgot password" always takes (tests set it to 0).
+var forgotMinDuration = 1500 * time.Millisecond
+
+// padTo sleeps until at least d has passed since start.
+func padTo(start time.Time, d time.Duration) {
+	if left := d - time.Since(start); left > 0 {
+		time.Sleep(left)
+	}
 }
