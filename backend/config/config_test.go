@@ -18,7 +18,7 @@ func TestEnvForgivesPastedQuotes(t *testing.T) {
 
 func TestPublicURL(t *testing.T) {
 	clear := func() {
-		for _, k := range []string{"PUBLIC_URL", "VERCEL", "VERCEL_ENV", "VERCEL_URL", "VERCEL_BRANCH_URL", "VERCEL_PROJECT_PRODUCTION_URL", "VERCEL_REGION", "VERCEL_DEPLOYMENT_ID"} {
+		for _, k := range []string{"SITE_URL", "PUBLIC_URL", "VERCEL", "VERCEL_ENV", "VERCEL_URL", "VERCEL_BRANCH_URL", "VERCEL_PROJECT_PRODUCTION_URL", "VERCEL_REGION", "VERCEL_DEPLOYMENT_ID"} {
 			t.Setenv(k, "")
 		}
 	}
@@ -26,13 +26,14 @@ func TestPublicURL(t *testing.T) {
 	if got := publicURL("8090"); got != "http://localhost:8090" {
 		t.Fatalf("local = %s", got)
 	}
-	t.Setenv("PUBLIC_URL", "'https://www.acreativeodyssey.com/'")
+	t.Setenv("SITE_URL", "'https://www.acreativeodyssey.com/'")
 	if got := publicURL("8090"); got != "https://www.acreativeodyssey.com" {
-		t.Fatalf("PUBLIC_URL with quotes and slash = %s", got)
+		t.Fatalf("SITE_URL with quotes and slash = %s", got)
 	}
+	t.Setenv("SITE_URL", "")
 	t.Setenv("PUBLIC_URL", "acreativeodyssey.com")
 	if got := publicURL("8090"); got != "https://acreativeodyssey.com" {
-		t.Fatalf("PUBLIC_URL without scheme = %s", got)
+		t.Fatalf("old name PUBLIC_URL without scheme = %s", got)
 	}
 	clear()
 	t.Setenv("VERCEL", "1")

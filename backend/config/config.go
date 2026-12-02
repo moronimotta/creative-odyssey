@@ -36,7 +36,7 @@ type Config struct {
 	ClientIPHeader string
 	TrustedProxies []string
 	// Hosts whose pages may send POST/PUT/DELETE to the API, besides the request's own Host:
-	// PUBLIC_URL's host, plus this deployment's Vercel URLs when running on Vercel.
+	// SITE_URL's host, plus this deployment's Vercel URLs when running on Vercel.
 	AllowedOrigins []string
 	// OnVercel is true when Vercel runs the server (it sets VERCEL=1).
 	OnVercel bool
@@ -116,10 +116,11 @@ func env(key, fallback string) string {
 }
 
 // publicURL is the site's address for links in emails and Stripe's return links.
-// PUBLIC_URL wins; on Vercel without it, the production domain (or this preview's own URL)
+// SITE_URL wins (PUBLIC_URL is read too, its old name; Vercel won't let PUBLIC_* variables be
+// marked sensitive, which confused things). On Vercel without it, the production domain (or this preview's own URL)
 // is used, so links never point at localhost.
 func publicURL(port string) string {
-	if v := env("PUBLIC_URL", ""); v != "" {
+	if v := env("SITE_URL", env("PUBLIC_URL", "")); v != "" {
 		if !strings.Contains(v, "://") {
 			v = "https://" + v // "acreativeodyssey.com" → "https://acreativeodyssey.com"
 		}
