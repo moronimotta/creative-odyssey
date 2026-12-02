@@ -425,3 +425,24 @@ func TestEmbeddedLessonData(t *testing.T) {
 		t.Fatalf("revalidation: %d", again.Code)
 	}
 }
+
+// On Vercel each request can hit a fresh process; the limit must still hold.
+func TestRateLimitSharedAcrossProcesses(t *testing.T) {
+	setup(t)
+	a, err := db.Connect(testTarget)
+	if err != nil {
+		t.Fatal(err)
+	}
+	b, err := db.Connect(testTarget) // a second "process"
+	if err != nil {
+		t.Fatal(err)
+	}
+	la, lb := newRateLimiter(a, "ip", 3, 60), newRateLimiter(b, "ip", 3, 60)
+	got := []bool{la.allow("login:9.9.9.9"), lb.allow("login:9.9.9.9"), la.allow("login:9.9.9.9"), lb.allow("login:9.9.9.9")}
+	if got[0] != true || got[1] != true || got[2] != true || got[3] != false {
+		t.Fatalf("allow sequence = %v, want [true true true false]", got)
+	}
+	if !lb.allow("login:8.8.8.8") {
+		t.Fatal("another IP must not be limited")
+	}
+}

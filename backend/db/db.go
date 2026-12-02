@@ -92,10 +92,32 @@ type Libation struct {
 	PostID uint   `gorm:"primaryKey;index"`
 }
 
-// Connect opens the database and migrates the schema. target is either a Postgres URL
+// RateHit counts attempts per key (e.g. "login:1.2.3.4") in a fixed time window. Kept in the
+// database, not memory, so limits hold when the host runs many short-lived server processes (Vercel).
+type RateHit struct {
+	Bucket      string    `gorm:"primaryKey;size:200"`
+	WindowStart int64     `gorm:"primaryKey;autoIncrement:false"`
+	Hits        int       `gorm:"not null"`
+	ExpiresAt   time.Time `gorm:"index;not null"`
+}
+
+// Connect opens the database and brings the tables up to date. target is either a Postgres URL
 // (postgres://… or postgresql://…, e.g. Neon) or a SQLite file path (local development, tests).
 func Connect(target string) (*gorm.DB, error) {
-	cfg := &gorm.Config{Logger: logger.New(log.New(os.Stdout, "\r\n", log.LstdFlags), logger.Config{
+	gdb, err := Open(target)
+	if err != nil {
+		return nil, err
+	}
+	if err := Migrate(gdb); err != nil {
+		return nil, err
+	}
+	return gdb, nil
+}
+
+// Open connects without touching the tables. For Postgres it doesn't even contact the server
+// until the first query, so a cold start can begin serving at once (Neon may take seconds to wake).
+func Open(target string) (*gorm.DB, error) {
+	cfg := &gorm.Config{DisableAutomaticPing: true, Logger: logger.New(log.New(os.Stdout, "\r\n", log.LstdFlags), logger.Config{
 		SlowThreshold: 500 * time.Millisecond, LogLevel: logger.Warn, IgnoreRecordNotFoundError: true,
 	})}
 	var gdb *gorm.DB
@@ -121,17 +143,22 @@ func Connect(target string) (*gorm.DB, error) {
 			return nil, fmt.Errorf("open %s: %w", target, err)
 		}
 	}
+	return gdb, nil
+}
+
+// Migrate creates missing tables and columns (it never drops anything).
+func Migrate(gdb *gorm.DB) error {
 	// Accounts made before email confirmation existed are treated as confirmed (grandfathered).
 	grandfather := gdb.Migrator().HasTable(&User{}) && !gdb.Migrator().HasColumn(&User{}, "EmailVerifiedAt")
-	if err := gdb.AutoMigrate(&User{}, &Session{}, &Progress{}, &Thread{}, &Reply{}, &Libation{}, &EmailToken{}); err != nil {
-		return nil, fmt.Errorf("migrate: %w", err)
+	if err := gdb.AutoMigrate(&User{}, &Session{}, &Progress{}, &Thread{}, &Reply{}, &Libation{}, &EmailToken{}, &RateHit{}); err != nil {
+		return fmt.Errorf("migrate: %w", err)
 	}
 	if grandfather {
 		if err := gdb.Exec("UPDATE users SET email_verified_at = created_at WHERE email_verified_at IS NULL").Error; err != nil {
-			return nil, fmt.Errorf("migrate: %w", err)
+			return fmt.Errorf("migrate: %w", err)
 		}
 	}
-	return gdb, nil
+	return nil
 }
 
 // IsPostgres reports whether target is a Postgres connection URL rather than a SQLite file.

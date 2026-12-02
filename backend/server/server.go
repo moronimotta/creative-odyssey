@@ -41,7 +41,9 @@ func New(database *gorm.DB, cfg config.Config) *Server {
 	}
 	return &Server{
 		db: database, cfg: cfg, mailer: mailer, content: lessons,
-		limiter: newRateLimiter(10, 15*60), postLimiter: newRateLimiter(20, 10*60), emailLimiter: newRateLimiter(3, 60*60),
+		limiter:      newRateLimiter(database, "ip", 10, 15*60),
+		postLimiter:  newRateLimiter(database, "post", 20, 10*60),
+		emailLimiter: newRateLimiter(database, "email", 3, 60*60),
 	}
 }
 
