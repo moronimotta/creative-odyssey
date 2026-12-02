@@ -25,9 +25,9 @@ SOFTWARE.
 This MIT License covers the software: the code in backend/, frontend/ and tools/.
 
 The course content (everything in content/, including the lessons, readings,
-exercises, the dictionary and its word origins) is licensed separately under
-Creative Commons Attribution-ShareAlike 4.0 International. See
-content/LICENSE.md.
+exercises, the dictionary and its word origins, and the lesson data generated
+from it in backend/content/) is licensed separately under Creative Commons
+Attribution-ShareAlike 4.0 International. See content/LICENSE.md.
 
 The photo frontend/public/images/moroni.jpg is not covered by either licence:
 all rights reserved.

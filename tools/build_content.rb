@@ -2,9 +2,9 @@
 # frozen_string_literal: true
 #
 # Turns content/greek-module-1-spec.md into JSON the site can load:
-#   content/build/module-1/module.json      module meta, lesson summaries, all paradigms
-#   content/build/module-1/lesson-N.json    one file per lesson
-#   content/build/module-1/test.json        module test
+#   backend/content/module-1/module.json    module meta, lesson summaries, all paradigms
+#   backend/content/module-1/lesson-N.json  one file per lesson
+#   backend/content/module-1/test.json      module test
 #
 # The spec stays the single source of truth: edit the Markdown, re-run this script.
 #   ruby tools/build_content.rb
@@ -18,7 +18,7 @@ require "fileutils"
 
 ROOT = File.expand_path("..", __dir__)
 SRC  = File.join(ROOT, "content", "greek-module-1-spec.md")
-OUT  = File.join(ROOT, "content", "build", "module-1")  # served only via the API, behind login
+OUT  = File.join(ROOT, "backend", "content", "module-1")  # embedded in the Go server; served only via the API, behind login
 
 # ---------- tiny Markdown → HTML (only what the spec uses) ----------
 
@@ -207,6 +207,6 @@ entries.each_value do |e|
   e["english"] = o["english"] || []
 end
 
-DICT = File.join(ROOT, "content", "build", "dictionary.json")
+DICT = File.join(ROOT, "backend", "content", "dictionary.json")
 File.write(DICT, JSON.pretty_generate(entries.values))
 puts "Dictionary: #{entries.size} headwords → #{DICT}"

@@ -1,6 +1,7 @@
 package server
 
 import (
+	"io/fs"
 	"log"
 	"net/http"
 	"net/url"
@@ -13,6 +14,7 @@ import (
 	"gorm.io/gorm"
 
 	"creativeodyssey/config"
+	"creativeodyssey/content"
 )
 
 type Server struct {
@@ -24,6 +26,8 @@ type Server struct {
 	// emailLimiter caps emails per person (confirmation resends, password resets).
 	emailLimiter *rateLimiter
 	mailer       Mailer
+	// content is the lesson data: embedded in the binary, or CONTENT_DIR if set (tests, editing locally).
+	content fs.FS
 }
 
 func New(database *gorm.DB, cfg config.Config) *Server {
@@ -31,8 +35,12 @@ func New(database *gorm.DB, cfg config.Config) *Server {
 	if cfg.ResendAPIKey != "" {
 		mailer = newResendMailer(cfg.ResendAPIKey, cfg.EmailFrom)
 	}
+	var lessons fs.FS = content.FS
+	if cfg.ContentDir != "" {
+		lessons = os.DirFS(cfg.ContentDir)
+	}
 	return &Server{
-		db: database, cfg: cfg, mailer: mailer,
+		db: database, cfg: cfg, mailer: mailer, content: lessons,
 		limiter: newRateLimiter(10, 15*60), postLimiter: newRateLimiter(20, 10*60), emailLimiter: newRateLimiter(3, 60*60),
 	}
 }
@@ -47,7 +55,7 @@ func (s *Server) Router() *gin.Engine {
 		log.Fatalf("TRUSTED_PROXIES: %v", err)
 	}
 
-	api := r.Group("/api", sameOriginWrites())
+	api := r.Group("/api", sameOriginWrites(s.cfg.AllowedOrigins))
 	api.GET("/me", s.me)
 	api.POST("/auth/signup", s.signup)
 	api.POST("/auth/login", s.login)
@@ -129,7 +137,11 @@ func (s *Server) static(c *gin.Context) {
 // must be JSON (which a plain cross-site form cannot send) and, when the browser says
 // where they come from, must come from this site. SameSite=Lax on the cookie is the
 // second layer.
-func sameOriginWrites() gin.HandlerFunc {
+func sameOriginWrites(allowed []string) gin.HandlerFunc {
+	ok := map[string]bool{}
+	for _, h := range allowed {
+		ok[strings.ToLower(h)] = true
+	}
 	return func(c *gin.Context) {
 		if c.Request.Method == http.MethodGet || c.Request.Method == http.MethodHead {
 			c.Next()
@@ -141,7 +153,9 @@ func sameOriginWrites() gin.HandlerFunc {
 		}
 		if origin := c.GetHeader("Origin"); origin != "" {
 			u, err := url.Parse(origin)
-			if err != nil || u.Host != c.Request.Host {
+			// This site's own pages: same host as the request, or one of our public addresses
+			// (behind Vercel's routing the request's Host may not be the public one).
+			if err != nil || (u.Host != c.Request.Host && !ok[strings.ToLower(u.Host)]) {
 				errorJSON(c, http.StatusForbidden, "cross-site request refused")
 				return
 			}

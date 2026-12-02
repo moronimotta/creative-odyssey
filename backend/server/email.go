@@ -63,14 +63,13 @@ func (m *resendMailer) Send(e Email) error {
 	return nil
 }
 
-// sendLater sends in the background, so a slow mail service doesn't slow the page down
-// (and so "forgot password" answers in the same time whether or not the account exists).
-func (s *Server) sendLater(e Email) {
-	go func() {
-		if err := s.mailer.Send(e); err != nil {
-			log.Printf("ERROR email to %s (%q): %v", e.To, e.Subject, err)
-		}
-	}()
+// send delivers an email before the request finishes. (Not in a background goroutine: on serverless
+// hosts like Vercel the function can be frozen as soon as the response is sent.) Failures are logged,
+// not shown, so a mail outage never blocks signing up.
+func (s *Server) send(e Email) {
+	if err := s.mailer.Send(e); err != nil {
+		log.Printf("ERROR email to %s (%q): %v", e.To, e.Subject, err)
+	}
 }
 
 const (
@@ -145,7 +144,7 @@ func (s *Server) sendVerification(tx *gorm.DB, u db.User) error {
 	link := s.cfg.PublicURL + "/verify-email?token=" + token
 	intro := "Thanks for joining A Creative Odyssey. Please confirm this is your email address, so you can take part in the Agora and get back into your account if you forget your password."
 	outro := "The link works for 48 hours. If you didn't create an account, you can ignore this email."
-	s.sendLater(Email{
+	s.send(Email{
 		To:      u.Email,
 		Subject: "Confirm your email for A Creative Odyssey",
 		Text:    fmt.Sprintf("Χαῖρε, %s!\n\n%s\n\nConfirm your email: %s\n\n%s\n", firstName(u.Name), intro, link, outro),
@@ -162,7 +161,7 @@ func (s *Server) sendPasswordReset(tx *gorm.DB, u db.User) error {
 	link := s.cfg.PublicURL + "/reset-password?token=" + token
 	intro := "Someone (hopefully you) asked to reset the password for your A Creative Odyssey account. Use the link below to choose a new one."
 	outro := "The link works for 1 hour. If you didn't ask for this, ignore this email: your password stays the same."
-	s.sendLater(Email{
+	s.send(Email{
 		To:      u.Email,
 		Subject: "Reset your password for A Creative Odyssey",
 		Text:    fmt.Sprintf("Χαῖρε, %s,\n\n%s\n\nReset your password: %s\n\n%s\n", firstName(u.Name), intro, link, outro),

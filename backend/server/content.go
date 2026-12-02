@@ -1,14 +1,17 @@
 package server
 
 import (
+	"bytes"
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"io"
+	"io/fs"
 	"net/http"
-	"os"
-	"path/filepath"
 	"regexp"
 	"strings"
+	"time"
 
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
@@ -23,34 +26,34 @@ var (
 )
 
 // moduleContent serves generated lesson data to logged-in users only.
-// Both path parts are whitelisted, so nothing outside ContentDir can be reached.
+// Both path parts are whitelisted, so nothing outside the content folder can be reached.
 func (s *Server) moduleContent(c *gin.Context) {
 	mod, file := c.Param("module"), c.Param("file")
 	if !moduleID.MatchString(mod) || !contentFile.MatchString(file) {
 		errorJSON(c, http.StatusNotFound, "not found")
 		return
 	}
-	path := filepath.Join(s.cfg.ContentDir, "module-"+mod, file)
-	if _, err := os.Stat(path); err != nil {
-		errorJSON(c, http.StatusNotFound, "not found")
-		return
-	}
-	c.Header("Cache-Control", "private, no-cache")
-	c.Header("Content-Type", "application/json; charset=utf-8")
-	c.File(path)
+	s.serveContent(c, "module-"+mod+"/"+file, "private, no-cache", "not found")
 }
 
 // dictionary serves the generated word list (every vocab word with its meaning and origin).
 // It is public: looking up a word shouldn't need an account.
 func (s *Server) dictionary(c *gin.Context) {
-	path := filepath.Join(s.cfg.ContentDir, "dictionary.json")
-	if _, err := os.Stat(path); err != nil {
-		errorJSON(c, http.StatusNotFound, "The dictionary hasn't been built yet. Run ruby tools/build_content.rb.")
+	s.serveContent(c, "dictionary.json", "public, no-cache", "The dictionary hasn't been built yet. Run ruby tools/build_content.rb.")
+}
+
+// serveContent sends one JSON file from the lesson data, with an ETag so browsers can revalidate cheaply.
+func (s *Server) serveContent(c *gin.Context, name, cacheControl, notFound string) {
+	data, err := fs.ReadFile(s.content, name)
+	if err != nil {
+		errorJSON(c, http.StatusNotFound, notFound)
 		return
 	}
-	c.Header("Cache-Control", "public, no-cache")
+	sum := sha256.Sum256(data)
+	c.Header("ETag", `"`+hex.EncodeToString(sum[:8])+`"`)
+	c.Header("Cache-Control", cacheControl)
 	c.Header("Content-Type", "application/json; charset=utf-8")
-	c.File(path)
+	http.ServeContent(c.Writer, c.Request, name, time.Time{}, bytes.NewReader(data))
 }
 
 const maxProgressBytes = 256 << 10

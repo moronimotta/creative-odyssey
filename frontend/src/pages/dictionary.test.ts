@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { search, type DictEntry } from "./Dictionary";
-import data from "../../../content/build/dictionary.json";
+import data from "../../../backend/content/dictionary.json";
 
 const entries = data as DictEntry[];
 const top = (q: string) => search(entries, q)[0]?.headword;
